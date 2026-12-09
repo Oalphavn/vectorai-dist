@@ -1,0 +1,123 @@
+{
+  "format": "vectorai-pack-index",
+  "format_version": 1,
+  "updated": "2026-12-09",
+  "store": {
+    "name": "Kho VectorAI",
+    "url": "https://github.com/Oalphavn/vectorai-dist/tree/main/store"
+  },
+  "_doc": "Danh mục kho gói VectorAI (trang Store đọc thẳng). Dựng bằng tools/store/build_store.py của VectorAI OS, không sửa tay. Nguồn và giấy phép từng gói: THIRD-PARTY-NOTICES.md.",
+  "packs": [
+    {
+      "id": "vectorai.crm",
+      "kind": "bundle",
+      "name": {
+        "vi": "Quản lý khách hàng (CRM)",
+        "en": "Customer management (CRM)"
+      },
+      "description": {
+        "vi": "Sổ khách hàng đặt lên trang Hội thoại: khách từ Telegram, Zalo Bot, Zalo cá nhân; hồ sơ và lịch sử từng người, gắn tag, ghi chú, khách chờ trả lời, thống kê, xuất Excel. Kèm trợ lý CSKH và quy trình rà soát mỗi ngày. Cần VectorAI 0.440.0 trở lên.",
+        "en": "A customer book on top of the Conversations page: customers from Telegram, Zalo Bot and personal Zalo; per-person profile and history, tags, notes, unanswered queue, stats, Excel export. Ships a support agent and a daily review workflow. Needs VectorAI 0.440.0 or newer."
+      },
+      "version": "1.1.0",
+      "author": {
+        "name": "VectorAI"
+      },
+      "category": "ban-hang",
+      "category_label": {
+        "vi": "Bán hàng",
+        "en": "Sales"
+      },
+      "tier": "code",
+      "verified": true,
+      "updated": "2026-11-02",
+      "homepage": "https://github.com/Oalphavn/vectorai-dist/tree/main/store/packs/vectorai.crm",
+      "replaces": [
+        "vectorai.khach-hang-crm"
+      ],
+      "download": {
+        "url": "dist/vectorai-crm-1.1.0.zip",
+        "sha256": "1dfe1166786fc64692e3ea91bdc8dd1c402ca869683c064d708e86eb6ff89a3a",
+        "size": 14922
+      },
+      "icon": "packs/vectorai.crm/assets/crm.png"
+    },
+    {
+      "id": "vectorai.whatsapp",
+      "kind": "connector",
+      "name": {
+        "vi": "WhatsApp cá nhân",
+        "en": "WhatsApp personal"
+      },
+      "description": {
+        "vi": "Đăng nhập WhatsApp cá nhân bằng quét mã QR: khách nhắn vào Hộp thư của VectorAI, bot trả lời bằng chính số của bạn, bạn tiếp quản khi cần. KHÔNG chính thức (thư viện Baileys): WhatsApp có thể khoá số, nên dùng số phụ. Không giới hạn số tin gửi: gửi nhiều hay nhắn người lạ càng dễ bị khoá, nên bắt đầu chậm. Đọc cảnh báo trước khi cài.",
+        "en": "Sign in to your personal WhatsApp by QR code: customers land in the VectorAI inbox, a bot answers from your own number, you take over when needed. UNOFFICIAL (Baileys library): WhatsApp may ban the number, so use a spare one. No cap on messages sent: sending a lot, or to strangers, raises the ban risk, so start slow. Read the warnings before installing."
+      },
+      "version": "1.1.1",
+      "author": {
+        "name": "VectorAI"
+      },
+      "category": "nhan-tin",
+      "category_label": {
+        "vi": "Nhắn tin"
+      },
+      "tier": "code",
+      "verified": true,
+      "updated": "2026-12-09",
+      "homepage": "https://github.com/Oalphavn/vectorai-dist/blob/main/store/huong-dan/whatsapp-ca-nhan.md",
+      "provides": {
+        "connectors": [
+          "whatsapp-personal"
+        ],
+        "channels": [
+          "whatsapp_personal"
+        ],
+        "plugins": [
+          "whatsapp-inbox"
+        ]
+      },
+      "download": {
+        "url": "dist/vectorai-whatsapp-1.1.1.zip",
+        "sha256": "72c3661df19af7dc54796a241359e202f76f80d051868de3dc4bdec0006cd496",
+        "size": 37754
+      },
+      "icon": "packs/vectorai.whatsapp/assets/whatsapp.png"
+    },
+    {
+      "id": "vectorai.zalo",
+      "kind": "tool",
+      "name": {
+        "vi": "Zalo mở rộng",
+        "en": "Zalo extras"
+      },
+      "description": {
+        "vi": "Đi kèm kết nối Zalo: gửi ảnh và file, tag đúng người trong nhóm, tạo ghi chú, đọc và sửa ghi chú ghim (giữ nguyên ghim), nhắc hẹn, poll, đọc ảnh người ta gửi trong nhóm (ChatGPT trên gói của bạn tả lại nội dung ảnh cho mọi bộ não), và kết bạn: tìm người theo số điện thoại hay tên bạn bè, xem lời mời chờ duyệt và đã gửi, gửi, nhận, từ chối, rút lại lời mời, và đổi tên khách bằng tên gợi nhớ. Cần VectorAI 0.73.0 trở lên và đã quét QR Zalo ở trang Kết nối.",
+        "en": "Goes with the Zalo connection: send images and files, tag the right people in a group, create notes, read and edit pinned notes (the pin stays), reminders and polls, read the images people post in a group (ChatGPT on your plan describes them for every brain), and handle friends: find people by phone or by a friend's name, see pending and sent requests, send, accept, reject and withdraw requests, and rename a contact with a nickname. Needs VectorAI 0.73.0 or newer and Zalo scanned on the Connections page."
+      },
+      "version": "2.0.3",
+      "author": {
+        "name": "VectorAI"
+      },
+      "category": "nhan-tin",
+      "category_label": {
+        "vi": "Nhắn tin",
+        "en": "Messaging"
+      },
+      "tier": "code",
+      "verified": true,
+      "updated": "2026-12-02",
+      "homepage": "https://github.com/Oalphavn/vectorai-dist/tree/main/store/packs/vectorai.zalo",
+      "provides": {
+        "plugins": [
+          "zalo-extras"
+        ]
+      },
+      "download": {
+        "url": "dist/vectorai-zalo-2.0.3.zip",
+        "sha256": "49707dd300819d1dc0344abe77c56712230c73d081eeca559a753c42df76dd4e",
+        "size": 46138
+      },
+      "icon": "packs/vectorai.zalo/assets/zalo.png"
+    }
+  ]
+}

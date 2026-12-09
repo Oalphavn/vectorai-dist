@@ -1,0 +1,51 @@
+# Gói WhatsApp cá nhân.
+#
+# 1.0.0 (2026-11-30): đăng nhập WhatsApp bằng quét mã QR, qua cổng đăng nhập QR cho gói của VectorAI OS
+# (`server/qr_login.py`). Phần nói chuyện với WhatsApp là CLI `javis-whatsapp` của kho (mcp-nguon/javis-whatsapp),
+# chạy trên thư viện Baileys KHÔNG chính thức. Lõi VectorAI vẫn không tự đăng nhập WhatsApp cá nhân: ai muốn thì tự cài
+# gói này, đọc cảnh báo trên màn quét QR và tự nhận rủi ro.
+#
+# Ba phần: kết nối (VectorAI đọc và gửi khi được bảo), kênh Hộp thư `whatsapp_personal` (khách nhắn vào Hộp thư, bot
+# trả lời, chủ trả lời tay từ Hộp thư hay từ điện thoại thì bot nhường), và plugin `whatsapp-inbox` (một route cho
+# ô chọn tài khoản trên form của kênh). Kênh đọc tin qua chính phiên MCP của kết nối, nên mỗi số vẫn chỉ một kết nối
+# tới WhatsApp. Chưa có: nhóm.
+#
+# 1.0.1 (2026-11-30): chỉ sửa điều kiện cài thành VectorAI từ 0.681.0, bản có cổng QR cho gói. 1.0.0 ghi 0.678.0, nhưng
+# 0.678.0 tới 0.681.0 phát hành trước khi cổng vào lõi nên thiếu nó.
+#
+# 1.0.2 (2026-11-30): ô chọn số trên form của kênh có nút Mở Kết nối (VectorAI 0.684.0 trở lên):
+# chưa quét QR thì bấm sang trang Kết nối. VectorAI cũ hơn bỏ qua nút đó.
+#
+# 1.0.4 (2026-12-08): chỉ sửa chữ. Mô tả của gói và của thẻ kết nối nói thẳng gói làm gì, không so với kênh khác.
+#
+# 1.1.0 (2026-12-09): nhóm, và file ở tin trước. Lấy từ PR Oalphavn/vectorai-os#2194 (đã đóng), viết lại trên CLI ghim
+# sẵn của kho. Nhóm tắt sẵn ở từng tài khoản (cài đặt `groups`); bật thì tin nhóm tới bot kèm tên nhóm và tên người
+# gửi, nhóm hiện ở thẻ bot chờ chủ Cho phép (bot trả lời "Mọi cuộc chat trên kênh" thì khỏi cho phép), và bot chỉ nói
+# khi được gọi ("@số này" hoặc trả lời vào câu trả lời của bot). Trong nhóm: không câu soạn sẵn nào, bot tránh nhóm 10
+# phút sau khi chủ nhắn ở đó (tay, Hộp thư hay trợ lý), tối đa 6 câu trả lời mỗi nhóm trong 10 phút, câu trả lời trích
+# tin được hỏi.
+# Khách trả lời vào một tin có ảnh hay file kênh đã tải về thì ảnh hay file đó vào lượt trả lời. CLI không tải ảnh
+# trong nhóm và không báo ai được tag, nên ảnh nhóm tới bot là "[image]" và tag bằng LID không nhận ra.
+#
+# 1.1.1 (2026-12-09): bỏ trần gửi tin. CLI javis-whatsapp 1.0.1 không còn chặn ở 6 tin mỗi phút, 20 câu trả lời mỗi
+# phút, 300 tin mỗi ngày hay 5 người mới mỗi ngày; máy nào muốn trần thì tự đặt qua biến môi trường. Vẫn giữ nhịp gửi
+# (cách nhau ít nhất 3 giây, "đang soạn tin" trước mỗi tin) và việc phải bảo rõ mới nhắn người mới. Cảnh báo thôi nêu
+# con số, nói rõ gửi nhiều hay nhắn người lạ càng dễ bị khoá, và khuyên bắt đầu chậm. Trong nhóm, mức cũ 6 câu trả lời
+# mỗi 10 phút thành một chốt chống vòng lặp 20 câu mỗi 10 phút (hai số VectorAI chung nhóm trả lời nhau mãi), không phải
+# trần gửi tin.
+format: vectorai-pack
+spec: 1
+id: vectorai.whatsapp
+version: 1.1.1
+name: {vi: "WhatsApp cá nhân", en: "WhatsApp personal"}
+description: {vi: "Đăng nhập WhatsApp cá nhân bằng quét mã QR: khách nhắn vào Hộp thư của VectorAI, bot trả lời bằng chính số của bạn, bạn tiếp quản khi cần; VectorAI cũng đọc và gửi tin khi được bảo. KHÔNG chính thức (thư viện Baileys): WhatsApp có thể khoá số, nên dùng số phụ. Không giới hạn số tin gửi: gửi nhiều hay nhắn người lạ càng dễ bị khoá, nên bắt đầu chậm. Cần VectorAI 0.681.0 trở lên và Node.js 20+.", en: "Sign in to your personal WhatsApp by QR code: customers land in the VectorAI inbox, a bot answers from your own number, you take over when needed; VectorAI also reads and sends when asked. UNOFFICIAL (Baileys library): WhatsApp may ban the number, so use a spare one. No cap on messages sent: sending a lot, or to strangers, raises the ban risk, so start slow. Needs VectorAI 0.681.0 or newer and Node.js 20+."}
+author: {name: VectorAI}
+license: MIT
+homepage: "https://github.com/Oalphavn/vectorai-dist/blob/main/store/huong-dan/whatsapp-ca-nhan.md"
+# The QR sign-in for packs (auth.login) arrives in VectorAI OS 0.681.0. An older VectorAI refuses the connector with a
+# readable reason instead of half-working.
+compat: {app: ">=0.681.0"}
+provides:
+  connectors: [connectors/whatsapp-personal.json]
+  channels: [channels/whatsapp_personal.py]
+  plugins: [plugins/whatsapp-inbox]
