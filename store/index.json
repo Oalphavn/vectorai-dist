@@ -78,7 +78,7 @@
       },
       "download": {
         "url": "dist/vectorai-whatsapp-1.1.1.zip",
-        "sha256": "72c3661df19af7dc54796a241359e202f76f80d051868de3dc4bdec0006cd496",
+        "sha256": "93e9722d666ffe461e57134f49f8933024265d5f13ae2149a4c7c072410ff282",
         "size": 37754
       },
       "icon": "packs/vectorai.whatsapp/assets/whatsapp.png"

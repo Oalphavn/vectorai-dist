@@ -18,7 +18,7 @@
 #
 # 1.0.4 (2026-12-08): chỉ sửa chữ. Mô tả của gói và của thẻ kết nối nói thẳng gói làm gì, không so với kênh khác.
 #
-# 1.1.0 (2026-12-09): nhóm, và file ở tin trước. Lấy từ PR Oalphavn/vectorai-os#2194 (đã đóng), viết lại trên CLI ghim
+# 1.1.0 (2026-12-09): nhóm, và file ở tin trước. Lấy từ PR upstream #2194 (đã đóng), viết lại trên CLI ghim
 # sẵn của kho. Nhóm tắt sẵn ở từng tài khoản (cài đặt `groups`); bật thì tin nhóm tới bot kèm tên nhóm và tên người
 # gửi, nhóm hiện ở thẻ bot chờ chủ Cho phép (bot trả lời "Mọi cuộc chat trên kênh" thì khỏi cho phép), và bot chỉ nói
 # khi được gọi ("@số này" hoặc trả lời vào câu trả lời của bot). Trong nhóm: không câu soạn sẵn nào, bot tránh nhóm 10

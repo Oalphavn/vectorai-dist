@@ -11,7 +11,7 @@ Từ đó:
 > **Đây là đường KHÔNG chính thức.** Gói chạy trên [Baileys](https://github.com/WhiskeySockets/Baileys), thư viện của
 > cộng đồng giả làm WhatsApp Web. WhatsApp có thể khoá số bạn dùng với nó. Đọc hết mục **Cảnh báo** trước khi cài.
 > Cần nhắn khách số lượng lớn thì dùng WhatsApp Business API chính thức có sẵn trong VectorAI
-> ([hướng dẫn](https://github.com/Oalphavn/vectorai-os/blob/main/docs/29-slack-whatsapp.md)).
+> ([hướng dẫn](https://www.vectorai.vn/vi/huong-dan/29-slack-whatsapp)).
 
 Cần VectorAI 0.681.0 trở lên và Node.js 20+ trên máy chạy VectorAI.
 
