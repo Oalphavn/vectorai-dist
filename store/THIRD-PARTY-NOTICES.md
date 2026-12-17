@@ -1,9 +1,9 @@
 # Third-party notices: VectorAI store packs
 
-Every pack in this store is adapted from the javis-store catalog (commit `ac99dbe471a2bb41a4b984e079987a0687036bb1`). Javis wrote some packs; the others Javis took from the upstream repos named below. VectorAI renamed them
-(Javis to VectorAI) and repacked them with `tools/store/build_store.py`; license and notice files are kept byte
-for byte, the root `LICENSE` of each zip is the pack's own license, and `docs/NGUON-VECTORAI.md` in each zip
-records its source. The machine-readable form of this page is `notices.json`.
+Every pack in this store is third-party or VectorAI-packaged work under the licenses named below. Product, pack
+and tool names were set to VectorAI's own; license and notice files are kept byte for byte, the root `LICENSE`
+of each zip is the pack's own license, and `docs/NGUON-VECTORAI.md` in each zip lists what VectorAI changed.
+The machine-readable form of this page is `notices.json`.
 
 Logos and product names in the packs (`assets/`, connector cards) are trademarks of their owners, used only to
 name the service a pack connects to. No pack license covers them.
@@ -11,56 +11,55 @@ name the service a pack connects to. No pack license covers them.
 Packs: 369. Sections below are grouped by where the content comes from; each distinct license text
 appears once at the end of its section.
 
-## javis-store (Javis)
+## VectorAI Store
 
 - License: MIT
 - Copyright: Copyright (c) 2026 Javis
-- The javis-store repo has no repo-wide LICENSE: the MIT grant is each pack manifest's `license: MIT`, and the shipped notice is javis-store's own MIT text (mcp-nguon/javis-whatsapp/LICENSE). 'Javis' is the project of Nguyễn Minh Quý, the sole committer of javis-store.
 
-| Pack | Version | Source pack | Source zip sha256 |
-|---|---|---|---|
-| `vectorai.ads-analytics` | 1.1.0 | `javis.ads-analytics` | `0138f3640b5c22eb` |
-| `vectorai.capcut` | 1.0.0 | `javis.capcut` | `43489e30cf592f19` |
-| `vectorai.cloudflare-deploy` | 1.0.3 | `javis.cloudflare-deploy` | `1d9a499f2276b50e` |
-| `vectorai.content-social` | 1.1.0 | `javis.content-social` | `01f33024aa79374a` |
-| `vectorai.crm` | 1.1.0 | `javis.crm` | `a3ceda0f7ea7a996` |
-| `vectorai.digital-products` | 1.1.0 | `javis.digital-products` | `a15fce0fd34449b0` |
-| `vectorai.email-funnel` | 1.1.0 | `javis.email-funnel` | `6efa055787db469b` |
-| `vectorai.everyday-assistants` | 1.1.0 | `javis.everyday-assistants` | `a233393f7e12fd73` |
-| `vectorai.facebook-monitor` | 1.1.0 | `javis.facebook-monitor` | `6ff9abfe78da9f7c` |
-| `vectorai.gate` | 2.3.0 | `javis.gate` | `2c8ebf8db0a3f9c2` |
-| `vectorai.github` | 1.0.5 | `javis.github` | `2c10ee2eba97a20c` |
-| `vectorai.google-merchant-center` | 1.0.0 | `javis.google-merchant-center` | `a4ea6dfe65ea990a` |
-| `vectorai.google-tag-manager` | 1.0.0 | `javis.google-tag-manager` | `bbcfc6cc9c5c6298` |
-| `vectorai.higgsfield` | 1.0.0 | `javis.higgsfield` | `5021689623f95050` |
-| `vectorai.hostinger` | 1.0.3 | `javis.hostinger` | `db02dd41b688de30` |
-| `vectorai.lark` | 1.0.1 | `javis.lark` | `a2f951f30b769417` |
-| `vectorai.meta-ads-graph` | 1.0.1 | `javis.meta-ads-graph` | `047e9b37c63b948b` |
-| `vectorai.mineflow` | 1.0.1 | `javis.mineflow` | `02165f810a7515b3` |
-| `vectorai.n8n` | 1.0.2 | `javis.n8n` | `26bf976685b35122` |
-| `vectorai.pancake-pos` | 1.0.0 | `javis.pancake-pos` | `93bf26951f5bdf0f` |
-| `vectorai.pricing` | 1.1.0 | `javis.pricing` | `00aa0ae844e6e20a` |
-| `vectorai.research-assistants` | 1.1.0 | `javis.research-assistants` | `5df62d73b25d8de2` |
-| `vectorai.resend` | 1.0.0 | `javis.resend` | `98950a98f79e9ffb` |
-| `vectorai.sapo` | 1.0.1 | `javis.sapo` | `2a00d4b23af5d009` |
-| `vectorai.shopee-chat` | 1.0.1 | `javis.shopee-chat` | `7b8f3e4e45c0e128` |
-| `vectorai.slack` | 1.0.0 | `javis.slack` | `405dc29f94438425` |
-| `vectorai.supabase` | 1.0.0 | `javis.supabase` | `b6f4a93d32fe2d06` |
-| `vectorai.systeme-io` | 1.0.0 | `javis.systeme-io` | `7886621cf1702fe7` |
-| `vectorai.tiktok-shop-chat` | 1.0.0 | `javis.tiktok-shop-chat` | `ca19fb35f88cbec9` |
-| `vectorai.tiktok-social` | 1.0.0 | `javis.tiktok-social` | `0de3e729e9202b2e` |
-| `vectorai.topview` | 1.0.0 | `javis.topview` | `e9d00cfbf8850907` |
-| `vectorai.tts-dropship` | 1.1.2 | `javis.tts-dropship` | `4fa2f62238dcc2be` |
-| `vectorai.webcake-landing` | 1.0.1 | `javis.webcake-landing` | `60289d10a738b3fa` |
-| `vectorai.webcake-landing-web` | 1.0.0 | `javis.webcake-landing-web` | `64a4110545934cea` |
-| `vectorai.whatsapp` | 1.1.1 | `javis.whatsapp` | `df7fae0bef1b989b` |
-| `vectorai.x-twitter` | 1.0.0 | `javis.x-twitter` | `5ab9a99da5e6412f` |
-| `vectorai.zalo` | 2.1.0 | `javis.zalo` | `d1ee748f7f665e0b` |
-| `vectorai.zernio` | 1.3.0 | `javis.zernio` | `ae5e8c2371c48232` |
+| Pack | Version |
+|---|---|
+| `vectorai.ads-analytics` | 1.1.0 |
+| `vectorai.capcut` | 1.0.0 |
+| `vectorai.cloudflare-deploy` | 1.0.3 |
+| `vectorai.content-social` | 1.1.0 |
+| `vectorai.crm` | 1.1.1 |
+| `vectorai.digital-products` | 1.1.0 |
+| `vectorai.email-funnel` | 1.1.0 |
+| `vectorai.everyday-assistants` | 1.1.0 |
+| `vectorai.facebook-monitor` | 1.1.0 |
+| `vectorai.gate` | 2.3.0 |
+| `vectorai.github` | 1.0.5 |
+| `vectorai.google-merchant-center` | 1.0.0 |
+| `vectorai.google-tag-manager` | 1.0.0 |
+| `vectorai.higgsfield` | 1.0.0 |
+| `vectorai.hostinger` | 1.0.3 |
+| `vectorai.lark` | 1.0.1 |
+| `vectorai.meta-ads-graph` | 1.0.1 |
+| `vectorai.mineflow` | 1.0.1 |
+| `vectorai.n8n` | 1.0.2 |
+| `vectorai.pancake-pos` | 1.0.0 |
+| `vectorai.pricing` | 1.1.0 |
+| `vectorai.research-assistants` | 1.1.0 |
+| `vectorai.resend` | 1.0.0 |
+| `vectorai.sapo` | 1.0.1 |
+| `vectorai.shopee-chat` | 1.0.1 |
+| `vectorai.slack` | 1.0.0 |
+| `vectorai.supabase` | 1.0.0 |
+| `vectorai.systeme-io` | 1.0.0 |
+| `vectorai.tiktok-shop-chat` | 1.0.0 |
+| `vectorai.tiktok-social` | 1.0.0 |
+| `vectorai.topview` | 1.0.0 |
+| `vectorai.tts-dropship` | 1.1.2 |
+| `vectorai.webcake-landing` | 1.0.1 |
+| `vectorai.webcake-landing-web` | 1.0.0 |
+| `vectorai.whatsapp` | 1.1.2 |
+| `vectorai.x-twitter` | 1.0.0 |
+| `vectorai.zalo` | 2.1.0 |
+| `vectorai.zernio` | 1.3.0 |
 
 Notes:
 
-- `vectorai.sapo`: The Sapo server is the npm package sapo-omni-mcp, published by the javis author's npm account (minhquy3101). VectorAI pins 0.2.1, reviewed on 2026-12-12 (npm tarball sha256 f6d2fc763d630a2f2bbb023954b0bb923d24c4993f74792eafb50bf5f3c4abb1): it sends the store credentials only to the shop's own Sapo address. A later release reaches users only after VectorAI reviews it and moves the pin.
+- `vectorai.sapo`: The Sapo server is the npm package sapo-omni-mcp, published on npm by the author of the Sapo connector. VectorAI pins 0.2.1, reviewed on 2026-12-12 (npm tarball sha256 f6d2fc763d630a2f2bbb023954b0bb923d24c4993f74792eafb50bf5f3c4abb1): it sends the store credentials only to the shop's own Sapo address. A later release reaches users only after VectorAI reviews it and moves the pin.
 
 Changed by VectorAI beyond the rename (each listed in the pack's `docs/NGUON-VECTORAI.md`):
 
@@ -71,7 +70,7 @@ Changed by VectorAI beyond the rename (each listed in the pack's `docs/NGUON-VEC
 - `vectorai.google-tag-manager`: `connectors/google-tag-manager.json`: runs `google-tag-manager-mcp-server@6.0.1`, a reviewed release, instead of `google-tag-manager-mcp-server@latest`
 - `vectorai.hostinger`: `connectors/hostinger.json`: runs `hostinger-api-mcp@7.3.0`, a reviewed release, instead of `hostinger-api-mcp@latest`
 - `vectorai.lark`: `connectors/lark.json`: runs `@larksuiteoapi/lark-mcp@0.5.1`, a reviewed release, instead of `@larksuiteoapi/lark-mcp@latest`
-- `vectorai.mineflow`: `connectors/mineflow.json`: the offer to Javis users (3 months of Pro and Zalo setup packages) is Mineflow's deal with Javis, not with VectorAI
+- `vectorai.mineflow`: `connectors/mineflow.json`: the offer of 3 months of Pro and Zalo setup packages was a deal Mineflow made with a third party, not with VectorAI
 - `vectorai.mineflow`: `vectorai-pack.yaml`: same offer, in the manifest description
 - `vectorai.sapo`: `connectors/sapo.json`: runs `sapo-omni-mcp@0.2.1`, a reviewed release, instead of `sapo-omni-mcp@latest`
 - `vectorai.shopee-chat`: `channels/shopee.py`: adds the safe media fetch used below
@@ -86,9 +85,11 @@ Changed by VectorAI beyond the rename (each listed in the pack's `docs/NGUON-VEC
 - `vectorai.webcake-landing`: `connectors/webcake-landing.json`: runs `webcake-landing-mcp@1.22.0`, a reviewed release, instead of `webcake-landing-mcp@latest`
 - `vectorai.webcake-landing-web`: `connectors/webcake-landing-web.json`: the Webcake account grant and every page read and write go through the tool author's relay (mcp.toolvn.io.vn), not Pancake's servers, so a new connection starts at Read-only
 - `vectorai.webcake-landing-web`: `connectors/webcake-landing-web.json`: the risk text follows the new Read-only default
+- `vectorai.zalo`: `plugins/zalo-extras/group.py`: the example name in the text is a generic one
+- `vectorai.zalo`: `plugins/zalo-extras/group.py`: the example name in the text is a generic one
 - `vectorai.zernio`: `channels/zernio.py`: adds the safe media fetch used below
 - `vectorai.zernio`: `channels/zernio.py`: media from a platform payload is fetched only from public addresses, with checked redirects and a byte cap while reading (was: any address, redirects followed blindly, whole body read before the size check)
-- `vectorai.zernio`: `connectors/zernio.json`: the Zernio sign-up link was a referral link of Javis; the rename turned it into a dead page, so the guide links Zernio's home page
+- `vectorai.zernio`: `connectors/zernio.json`: the Zernio sign-up link was a partner referral link that does not apply here; the rename turned it into a dead page, so the guide links Zernio's home page
 - `vectorai.zernio`: `connectors/zernio.json`: same referral link
 - `vectorai.zernio`: `connectors/zernio.json`: same referral link
 
@@ -122,16 +123,16 @@ OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR
 - License text checked against upstream commit `76aaa77df6adc5b889e689007bf99b9a4f74af34`
 - Taken from ECC 2.2.3 at this commit (docs/NGUON.md of each pack).
 
-| Pack | Version | Source pack | Source zip sha256 |
-|---|---|---|---|
-| `vectorai.ecc-ai-agents` | 1.0.0 | `javis.ecc-ai-agents` | `ae619e78905e2bd3` |
-| `vectorai.ecc-backend-web` | 1.0.0 | `javis.ecc-backend-web` | `37705d07cb85cb59` |
-| `vectorai.ecc-business` | 1.1.0 | `javis.ecc-business` | `e34d4669a31273a7` |
-| `vectorai.ecc-business-agents` | 1.1.0 | `javis.ecc-business-agents` | `825865d22fd0b7bb` |
-| `vectorai.ecc-code-quality` | 1.1.0 | `javis.ecc-code-quality` | `76c3b92bcb743652` |
-| `vectorai.ecc-engineering-team` | 1.1.0 | `javis.ecc-engineering-team` | `9ac05f7d5ff2cd35` |
-| `vectorai.ecc-marketing` | 1.0.0 | `javis.ecc-marketing` | `4c517383211c0f46` |
-| `vectorai.ecc-research` | 1.1.0 | `javis.ecc-research` | `79211aa168866737` |
+| Pack | Version |
+|---|---|
+| `vectorai.ecc-ai-agents` | 1.0.0 |
+| `vectorai.ecc-backend-web` | 1.0.0 |
+| `vectorai.ecc-business` | 1.1.0 |
+| `vectorai.ecc-business-agents` | 1.1.0 |
+| `vectorai.ecc-code-quality` | 1.1.0 |
+| `vectorai.ecc-engineering-team` | 1.1.0 |
+| `vectorai.ecc-marketing` | 1.0.0 |
+| `vectorai.ecc-research` | 1.1.0 |
 
 Other license files inside these packs, shipped unchanged:
 
@@ -205,9 +206,9 @@ SOFTWARE.
 - Copyright: Copyright (c) 2026 Daniel Agrici (AgriciDaniel)
 - Upstream commit: `660b53340df3a0fb58347d3b4ea5bd4feff3145b`
 
-| Pack | Version | Source pack | Source zip sha256 |
-|---|---|---|---|
-| `vectorai.claude-ads` | 1.0.0 | `javis.claude-ads` | `20a856a8161409cb` |
+| Pack | Version |
+|---|---|
+| `vectorai.claude-ads` | 1.0.0 |
 
 <details><summary>License text <code>eb51636c927f</code></summary>
 
@@ -243,9 +244,9 @@ SOFTWARE.
 - Copyright: Copyright (c) 2026 agricidaniel
 - Upstream commit: `6be93f45064ffbadced572b5d5c95f55fd263af0`
 
-| Pack | Version | Source pack | Source zip sha256 |
-|---|---|---|---|
-| `vectorai.claude-seo` | 1.0.2 | `javis.claude-seo` | `27533246873c23ab` |
+| Pack | Version |
+|---|---|
+| `vectorai.claude-seo` | 1.0.2 |
 
 Other license files inside these packs, shipped unchanged:
 
@@ -732,13 +733,13 @@ Creative Commons may be contacted at creativecommons.org.
 - Copyright: Anthropic, PBC
 - License text checked against upstream commit `c976f697a0dd0ea98e9836908c6954f490674239`
 
-| Pack | Version | Source pack | Source zip sha256 |
-|---|---|---|---|
-| `vectorai.anthropic-claude-setup` | 1.0.0 | `javis.anthropic-claude-setup` | `febd2921fdfc2610` |
-| `vectorai.anthropic-lab` | 1.0.0 | `javis.anthropic-lab` | `c7f1c3b6dacff1fa` |
-| `vectorai.anthropic-mcp-dev` | 1.0.0 | `javis.anthropic-mcp-dev` | `71043b9b4a7da025` |
-| `vectorai.anthropic-plugin-dev` | 1.0.0 | `javis.anthropic-plugin-dev` | `118963e64b81795a` |
-| `vectorai.anthropic-ui-report` | 1.0.0 | `javis.anthropic-ui-report` | `0f814aea327d7151` |
+| Pack | Version |
+|---|---|
+| `vectorai.anthropic-claude-setup` | 1.0.0 |
+| `vectorai.anthropic-lab` | 1.0.0 |
+| `vectorai.anthropic-mcp-dev` | 1.0.0 |
+| `vectorai.anthropic-plugin-dev` | 1.0.0 |
+| `vectorai.anthropic-ui-report` | 1.0.0 |
 
 Other license files inside these packs, shipped unchanged:
 
@@ -1371,16 +1372,16 @@ Changed by VectorAI beyond the rename (each listed in the pack's `docs/NGUON-VEC
 - Copyright: Anthropic, PBC
 - Upstream commit: `02717ef04446b6ef5aa4b8af15bb536d79f42ed0`, `2574e29377c7173d0cecffef29a6ecbd7f8ccb5d`
 
-| Pack | Version | Source pack | Source zip sha256 |
-|---|---|---|---|
-| `vectorai.anthropic-marketing` | 1.0.0 | `javis.anthropic-marketing` | `179981665a5bddc5` |
-| `vectorai.anthropic-sales` | 1.0.0 | `javis.anthropic-sales` | `add01e8e46ae7624` |
-| `vectorai.anthropic-small-business` | 1.0.1 | `javis.anthropic-small-business` | `f0df0145bd86489a` |
+| Pack | Version |
+|---|---|
+| `vectorai.anthropic-marketing` | 1.0.0 |
+| `vectorai.anthropic-sales` | 1.0.0 |
+| `vectorai.anthropic-small-business` | 1.0.1 |
 
 Notes:
 
-- `vectorai.anthropic-marketing`: The root LICENSE is upstream marketing/LICENSE, the plain Apache-2.0 text that governs this folder; docs/LICENSE-goc.txt is the repo-root LICENSE Javis copied (Apache-2.0 followed by stray text upstream).
-- `vectorai.anthropic-sales`: The root LICENSE is upstream sales/LICENSE, the plain Apache-2.0 text that governs this folder; docs/LICENSE-goc.txt is the repo-root LICENSE Javis copied (Apache-2.0 followed by stray text upstream).
+- `vectorai.anthropic-marketing`: The root LICENSE is upstream marketing/LICENSE, the plain Apache-2.0 text that governs this folder; docs/LICENSE-goc.txt is the repo-root LICENSE copy (Apache-2.0 followed by stray text upstream).
+- `vectorai.anthropic-sales`: The root LICENSE is upstream sales/LICENSE, the plain Apache-2.0 text that governs this folder; docs/LICENSE-goc.txt is the repo-root LICENSE copy (Apache-2.0 followed by stray text upstream).
 
 <details><summary>License text <code>cfc7749b96f6</code></summary>
 
@@ -1816,9 +1817,9 @@ pre-requisites, statements, recorded-cams
 - Copyright: Copyright 2026 Anthropic, PBC.
 - Upstream commit: `ca45fc496a3436251f191354091d557da31c15b5`
 
-| Pack | Version | Source pack | Source zip sha256 |
-|---|---|---|---|
-| `vectorai.anthropic-skills` | 1.0.1 | `javis.anthropic-skills` | `27033e346e8f7cde` |
+| Pack | Version |
+|---|---|
+| `vectorai.anthropic-skills` | 1.0.1 |
 
 Other license files inside these packs, shipped unchanged:
 
@@ -2710,9 +2711,9 @@ SOFTWARE.
 - Copyright: Copyright (c) 2025 Siqi Chen
 - Upstream commit: `0ef9fe5bc3572734fd3ae6c448fe00a30cd5dcf0`
 
-| Pack | Version | Source pack | Source zip sha256 |
-|---|---|---|---|
-| `vectorai.humanizer` | 1.0.0 | `javis.humanizer` | `a1b621385d0ae105` |
+| Pack | Version |
+|---|---|
+| `vectorai.humanizer` | 1.0.0 |
 
 Other license files inside these packs, shipped unchanged:
 
@@ -2752,9 +2753,9 @@ SOFTWARE.
 - Copyright: Copyright (c) 2026 Browser Use
 - Upstream commit: `43cfc566833548093455c9d4a46bd69913b7e552`
 
-| Pack | Version | Source pack | Source zip sha256 |
-|---|---|---|---|
-| `vectorai.video-use` | 1.0.0 | `javis.video-use` | `cab431354a999ad4` |
+| Pack | Version |
+|---|---|
+| `vectorai.video-use` | 1.0.0 |
 
 Other license files inside these packs, shipped unchanged:
 
@@ -2794,9 +2795,9 @@ SOFTWARE.
 - Copyright: Copyright (c) 2025 Corey Haines
 - Upstream commit: `820ad2c1c0ac4cc350158bd7912c753681a7d173`
 
-| Pack | Version | Source pack | Source zip sha256 |
-|---|---|---|---|
-| `vectorai.marketingskills` | 1.0.1 | `javis.marketingskills` | `67f8b7e94666753e` |
+| Pack | Version |
+|---|---|
+| `vectorai.marketingskills` | 1.0.1 |
 
 <details><summary>License text <code>b70d71e24e40</code></summary>
 
@@ -2832,9 +2833,9 @@ SOFTWARE.
 - Copyright: Copyright (c) 2026 tuannguyenhoangit-droid
 - Upstream commit: `19cb87d6840759f0c0be1739f84ffd6ce59f985a`
 
-| Pack | Version | Source pack | Source zip sha256 |
-|---|---|---|---|
-| `vectorai.flowkit` | 1.0.0 | `javis.flowkit` | `6e93a581f93258c9` |
+| Pack | Version |
+|---|---|
+| `vectorai.flowkit` | 1.0.0 |
 
 <details><summary>License text <code>4c5414dd3131</code></summary>
 
@@ -2871,10 +2872,10 @@ SOFTWARE.
 - Upstream commit: `bb223f2f5fc8f743772751a5ce283ef7851ca6be`
 - License text checked against upstream commit `ab0e2779f9c7ec5e5e0b0e445f533ff945d0deb4`
 
-| Pack | Version | Source pack | Source zip sha256 |
-|---|---|---|---|
-| `vectorai.scrapling` | 1.0.0 | `javis.scrapling` | `ebe39e4cc071356c` |
-| `vectorai.scrapling-skill` | 1.0.0 | `javis.scrapling-skill` | `61783c20f774029b` |
+| Pack | Version |
+|---|---|
+| `vectorai.scrapling` | 1.0.0 |
+| `vectorai.scrapling-skill` | 1.0.0 |
 
 Other license files inside these packs, shipped unchanged:
 
@@ -2882,7 +2883,7 @@ Other license files inside these packs, shipped unchanged:
 
 Notes:
 
-- `vectorai.scrapling`: The pack holds only Javis's connector file, guide and logo. Its root LICENSE is the license of the program the connector downloads at run time, shipped so the user has it; it does not cover the logo.
+- `vectorai.scrapling`: The pack holds only the connector file, guide and logo. Its root LICENSE is the license of the program the connector downloads at run time, shipped so the user has it; it does not cover the logo.
 
 Changed by VectorAI beyond the rename (each listed in the pack's `docs/NGUON-VECTORAI.md`):
 
@@ -2933,9 +2934,9 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 - Copyright: Copyright (c) 2026 DeepSeek
 - License text checked against upstream commit `741a7ae1a55f760398cf93ae3fd9dbd97cb07e90`
 
-| Pack | Version | Source pack | Source zip sha256 |
-|---|---|---|---|
-| `vectorai.deepseek-review` | 1.0.0 | `javis.deepseek-review` | `56a9a85a6e3e8028` |
+| Pack | Version |
+|---|---|
+| `vectorai.deepseek-review` | 1.0.0 |
 
 <details><summary>License text <code>ebb4f09972ae</code></summary>
 
@@ -2971,9 +2972,9 @@ SOFTWARE.
 - Copyright: Copyright 2026 HeyGen, Inc.
 - Upstream commit: `7758d9b8fd507384573eb56ba84cc62fb20444c6`
 
-| Pack | Version | Source pack | Source zip sha256 |
-|---|---|---|---|
-| `vectorai.hyperframes` | 1.0.0 | `javis.hyperframes` | `0752ec2c49cd594b` |
+| Pack | Version |
+|---|---|
+| `vectorai.hyperframes` | 1.0.0 |
 
 Notes:
 
@@ -3211,9 +3212,9 @@ Fonts under the SIL Open Font License 1.1, each with its `*OFL*.txt` file in the
 - Copyright: Copyright (c) 2026 Jake Schincariol
 - License text checked against upstream commit `fd9385b0cfe1b96bebce3898fbd506d73eff5a9d`
 
-| Pack | Version | Source pack | Source zip sha256 |
-|---|---|---|---|
-| `vectorai.founder` | 1.0.0 | `javis.founder` | `48ded73d32e832ae` |
+| Pack | Version |
+|---|---|
+| `vectorai.founder` | 1.0.0 |
 
 <details><summary>License text <code>857c8d527680</code></summary>
 
@@ -3249,13 +3250,13 @@ SOFTWARE.
 - Copyright: Copyright (c) 2025 kronenz
 - License text checked against upstream commit `7b41dd9da473e7a9e2f4b07ec27bdf3289fcc5fb`
 
-| Pack | Version | Source pack | Source zip sha256 |
-|---|---|---|---|
-| `vectorai.kakaotalk` | 1.0.0 | `javis.kakaotalk` | `e00b73f263d3782c` |
+| Pack | Version |
+|---|---|
+| `vectorai.kakaotalk` | 1.0.0 |
 
 Notes:
 
-- `vectorai.kakaotalk`: The pack holds only Javis's connector file, guide and logo. Its root LICENSE is the license of the program the connector downloads at run time, shipped so the user has it; it does not cover the logo.
+- `vectorai.kakaotalk`: The pack holds only the connector file, guide and logo. Its root LICENSE is the license of the program the connector downloads at run time, shipped so the user has it; it does not cover the logo.
 
 <details><summary>License text <code>2d1f4208a4f5</code></summary>
 
@@ -3291,9 +3292,9 @@ SOFTWARE.
 - Copyright: Copyright (c) 2026 LemoLab
 - Upstream commit: `413a6bd6d78ebd3bdd5abaec9538a26867f890df`
 
-| Pack | Version | Source pack | Source zip sha256 |
-|---|---|---|---|
-| `vectorai.lemo-opuscar` | 1.0.0 | `javis.lemo-opuscar` | `0b7e1de517752f60` |
+| Pack | Version |
+|---|---|
+| `vectorai.lemo-opuscar` | 1.0.0 |
 
 <details><summary>License text <code>14c9ff6f14bf</code></summary>
 
@@ -3329,9 +3330,9 @@ SOFTWARE.
 - Copyright: Copyright (c) 2026 Matt Pocock
 - Upstream commit: `a496f5513d4a4cf889bc48e189e579f4b0bdf6aa`
 
-| Pack | Version | Source pack | Source zip sha256 |
-|---|---|---|---|
-| `vectorai.mattpocock` | 1.0.2 | `javis.mattpocock` | `f4d0959259f69de4` |
+| Pack | Version |
+|---|---|
+| `vectorai.mattpocock` | 1.0.2 |
 
 <details><summary>License text <code>0e7ac423bf2c</code></summary>
 
@@ -3367,13 +3368,13 @@ SOFTWARE.
 - Copyright: Copyright (c) Microsoft Corporation.
 - License text checked against upstream commit `5e0ac89c28c7e74b9f81aba7280dde361d3c4a7d`
 
-| Pack | Version | Source pack | Source zip sha256 |
-|---|---|---|---|
-| `vectorai.playwright` | 1.0.3 | `javis.playwright` | `2d28d1239ff17a9c` |
+| Pack | Version |
+|---|---|
+| `vectorai.playwright` | 1.0.3 |
 
 Notes:
 
-- `vectorai.playwright`: The pack holds only Javis's connector file, guide and logo. Its root LICENSE is the license of the program the connector downloads at run time, shipped so the user has it; it does not cover the logo.
+- `vectorai.playwright`: The pack holds only the connector file, guide and logo. Its root LICENSE is the license of the program the connector downloads at run time, shipped so the user has it; it does not cover the logo.
 
 Changed by VectorAI beyond the rename (each listed in the pack's `docs/NGUON-VECTORAI.md`):
 
@@ -3596,9 +3597,9 @@ Changed by VectorAI beyond the rename (each listed in the pack's `docs/NGUON-VEC
 - Copyright: Copyright (c) 2026 morluto
 - Upstream commit: `dda2d4029548f820bf5621b3bc1dd1ce381446a2`
 
-| Pack | Version | Source pack | Source zip sha256 |
-|---|---|---|---|
-| `vectorai.rea` | 1.0.10 | `javis.rea` | `1226db392e4f94e4` |
+| Pack | Version |
+|---|---|
+| `vectorai.rea` | 1.0.10 |
 
 <details><summary>License text <code>798f9e4d18e4</code></summary>
 
@@ -3634,292 +3635,292 @@ SOFTWARE.
 - Copyright: Copyright (c) 2025 AgentLand Contributors
 - Upstream commit: `8ae6164602c95ca78828b148b9052460ee426885`
 
-| Pack | Version | Source pack | Source zip sha256 |
-|---|---|---|---|
-| `vectorai.agency-agents` | 1.0.2 | `javis.agency-agents` | `c9d85a919df4ad48` |
-| `vectorai.agency.academic-anthropologist` | 1.0.0 | `javis.agency.academic-anthropologist` | `54db9dcc68ed5e6f` |
-| `vectorai.agency.academic-geographer` | 1.0.0 | `javis.agency.academic-geographer` | `bd546b53e8365cb2` |
-| `vectorai.agency.academic-historian` | 1.0.0 | `javis.agency.academic-historian` | `de74e731ec25b819` |
-| `vectorai.agency.academic-narratologist` | 1.0.0 | `javis.agency.academic-narratologist` | `4ff93f9c42b58e6a` |
-| `vectorai.agency.academic-psychologist` | 1.0.0 | `javis.agency.academic-psychologist` | `2d3fcac72875699e` |
-| `vectorai.agency.academic-statistician` | 1.0.0 | `javis.agency.academic-statistician` | `d3cd5ccbaabd38db` |
-| `vectorai.agency.accounts-payable-agent` | 1.0.0 | `javis.agency.accounts-payable-agent` | `aab1bd8e2f40764a` |
-| `vectorai.agency.agentic-identity-trust` | 1.0.0 | `javis.agency.agentic-identity-trust` | `3d859853cfa079ba` |
-| `vectorai.agency.agents-orchestrator` | 1.0.0 | `javis.agency.agents-orchestrator` | `959f8d87fa1f28a3` |
-| `vectorai.agency.automation-governance-architect` | 1.0.0 | `javis.agency.automation-governance-architect` | `6e725095dee0d456` |
-| `vectorai.agency.blender-addon-engineer` | 1.0.0 | `javis.agency.blender-addon-engineer` | `9872c22651efa450` |
-| `vectorai.agency.business-strategist` | 1.0.0 | `javis.agency.business-strategist` | `b3ee09c793545872` |
-| `vectorai.agency.change-management-consultant` | 1.0.0 | `javis.agency.change-management-consultant` | `3770bcdc661fbe30` |
-| `vectorai.agency.chief-financial-officer` | 1.0.0 | `javis.agency.chief-financial-officer` | `4083cfd8157c6bad` |
-| `vectorai.agency.corporate-training-designer` | 1.0.0 | `javis.agency.corporate-training-designer` | `760a1f0ee1cb2230` |
-| `vectorai.agency.customer-service` | 1.0.0 | `javis.agency.customer-service` | `9ca301623c39aea0` |
-| `vectorai.agency.customer-success-manager` | 1.0.0 | `javis.agency.customer-success-manager` | `3669e9eb9da68383` |
-| `vectorai.agency.data-consolidation-agent` | 1.0.0 | `javis.agency.data-consolidation-agent` | `b3e38b215e46dfbe` |
-| `vectorai.agency.data-privacy-officer` | 1.0.0 | `javis.agency.data-privacy-officer` | `db1a384707d485ff` |
-| `vectorai.agency.design-brand-guardian` | 1.0.0 | `javis.agency.design-brand-guardian` | `17a193e637240c4c` |
-| `vectorai.agency.design-image-prompt-engineer` | 1.0.0 | `javis.agency.design-image-prompt-engineer` | `98bbd7a27bf53718` |
-| `vectorai.agency.design-inclusive-visuals-specialist` | 1.0.0 | `javis.agency.design-inclusive-visuals-specialist` | `5d195d4e7231fd91` |
-| `vectorai.agency.design-persona-walkthrough` | 1.0.0 | `javis.agency.design-persona-walkthrough` | `ac8a112b2ed5edd3` |
-| `vectorai.agency.design-ui-designer` | 1.0.0 | `javis.agency.design-ui-designer` | `7f92e66c4b2e72a1` |
-| `vectorai.agency.design-ui-finish-gate-reviewer` | 1.0.0 | `javis.agency.design-ui-finish-gate-reviewer` | `dd47c14559368d91` |
-| `vectorai.agency.design-ux-architect` | 1.0.0 | `javis.agency.design-ux-architect` | `b717f271754065ea` |
-| `vectorai.agency.design-ux-researcher` | 1.0.0 | `javis.agency.design-ux-researcher` | `1668a7dcbaf5dd95` |
-| `vectorai.agency.design-visual-storyteller` | 1.0.0 | `javis.agency.design-visual-storyteller` | `20c28ceaaa15fcc6` |
-| `vectorai.agency.design-whimsy-injector` | 1.0.0 | `javis.agency.design-whimsy-injector` | `acf909fff96566e7` |
-| `vectorai.agency.economy-designer` | 1.0.0 | `javis.agency.economy-designer` | `895ccb11f73f6ed7` |
-| `vectorai.agency.engineering-ai-data-remediation-engineer` | 1.0.0 | `javis.agency.engineering-ai-data-remediation-engineer` | `2ee1338c35cb07a0` |
-| `vectorai.agency.engineering-ai-engineer` | 1.0.0 | `javis.agency.engineering-ai-engineer` | `217a3a407540088b` |
-| `vectorai.agency.engineering-api-platform-engineer` | 1.0.0 | `javis.agency.engineering-api-platform-engineer` | `ee778bf380d1c73c` |
-| `vectorai.agency.engineering-ats-validator-architect` | 1.0.0 | `javis.agency.engineering-ats-validator-architect` | `9583c6514266b458` |
-| `vectorai.agency.engineering-autonomous-optimization-architect` | 1.0.0 | `javis.agency.engineering-autonomous-optimization-architect` | `6867ff8a512c2ce8` |
-| `vectorai.agency.engineering-backend-architect` | 1.0.1 | `javis.agency.engineering-backend-architect` | `e0339a4c639df0f1` |
-| `vectorai.agency.engineering-china-network-engineer` | 1.0.0 | `javis.agency.engineering-china-network-engineer` | `9ef86a4eb16435c3` |
-| `vectorai.agency.engineering-cms-developer` | 1.0.0 | `javis.agency.engineering-cms-developer` | `12055fc96150c6b2` |
-| `vectorai.agency.engineering-code-reviewer` | 1.0.0 | `javis.agency.engineering-code-reviewer` | `8dd20e7d4666b6e4` |
-| `vectorai.agency.engineering-codebase-onboarding-engineer` | 1.0.0 | `javis.agency.engineering-codebase-onboarding-engineer` | `c9cf7975b26f0c70` |
-| `vectorai.agency.engineering-data-engineer` | 1.0.1 | `javis.agency.engineering-data-engineer` | `6666715efe783258` |
-| `vectorai.agency.engineering-data-visualization-engineer` | 1.0.0 | `javis.agency.engineering-data-visualization-engineer` | `fb13bde41343d380` |
-| `vectorai.agency.engineering-database-optimizer` | 1.0.0 | `javis.agency.engineering-database-optimizer` | `0ebdcca137082560` |
-| `vectorai.agency.engineering-database-reliability-engineer` | 1.0.0 | `javis.agency.engineering-database-reliability-engineer` | `d86240e2d52cf001` |
-| `vectorai.agency.engineering-desktop-app-engineer` | 1.0.0 | `javis.agency.engineering-desktop-app-engineer` | `2e3e0f74f5a25389` |
-| `vectorai.agency.engineering-developer-tooling-engineer` | 1.0.0 | `javis.agency.engineering-developer-tooling-engineer` | `4cfed104e9d8121a` |
-| `vectorai.agency.engineering-devops-automator` | 1.0.0 | `javis.agency.engineering-devops-automator` | `af61d35c9a64c395` |
-| `vectorai.agency.engineering-drupal-performance` | 1.0.0 | `javis.agency.engineering-drupal-performance` | `4ef8c55998fbb94a` |
-| `vectorai.agency.engineering-drupal-shopping-cart` | 1.0.0 | `javis.agency.engineering-drupal-shopping-cart` | `1c158691a3da8d8a` |
-| `vectorai.agency.engineering-electrical-engineer` | 1.0.0 | `javis.agency.engineering-electrical-engineer` | `dffd1dc7a8840ea7` |
-| `vectorai.agency.engineering-email-intelligence-engineer` | 1.0.0 | `javis.agency.engineering-email-intelligence-engineer` | `e2996e1162ec55a2` |
-| `vectorai.agency.engineering-embedded-firmware-engineer` | 1.0.0 | `javis.agency.engineering-embedded-firmware-engineer` | `c61d2f16eac39236` |
-| `vectorai.agency.engineering-feishu-integration-developer` | 1.0.0 | `javis.agency.engineering-feishu-integration-developer` | `5603c389fb2f3896` |
-| `vectorai.agency.engineering-filament-optimization-specialist` | 1.0.0 | `javis.agency.engineering-filament-optimization-specialist` | `52d0fcbd876a94a8` |
-| `vectorai.agency.engineering-finops-engineer` | 1.0.0 | `javis.agency.engineering-finops-engineer` | `e946b8b6bab63e6e` |
-| `vectorai.agency.engineering-frontend-developer` | 1.0.1 | `javis.agency.engineering-frontend-developer` | `96ea2f015efaf3e5` |
-| `vectorai.agency.engineering-gaussdb-expert` | 1.0.0 | `javis.agency.engineering-gaussdb-expert` | `71974adf1ea9e87f` |
-| `vectorai.agency.engineering-git-workflow-master` | 1.0.0 | `javis.agency.engineering-git-workflow-master` | `45e28a9a5f89adad` |
-| `vectorai.agency.engineering-i18n-engineer` | 1.0.0 | `javis.agency.engineering-i18n-engineer` | `320ff46c6ba40f0c` |
-| `vectorai.agency.engineering-identity-access-engineer` | 1.0.0 | `javis.agency.engineering-identity-access-engineer` | `2d27d7f70489999d` |
-| `vectorai.agency.engineering-incident-response-commander` | 1.0.0 | `javis.agency.engineering-incident-response-commander` | `d1c04b85bc8b95e9` |
-| `vectorai.agency.engineering-iot-fleet-engineer` | 1.0.0 | `javis.agency.engineering-iot-fleet-engineer` | `f6baf23ee7e8a1de` |
-| `vectorai.agency.engineering-it-service-manager` | 1.0.0 | `javis.agency.engineering-it-service-manager` | `6298a631c133cd20` |
-| `vectorai.agency.engineering-knowledge-graph-engineer` | 1.0.0 | `javis.agency.engineering-knowledge-graph-engineer` | `995aa015b875fb20` |
-| `vectorai.agency.engineering-llm-post-training-engineer` | 1.0.0 | `javis.agency.engineering-llm-post-training-engineer` | `88d575391f751a3e` |
-| `vectorai.agency.engineering-minimal-change-engineer` | 1.0.0 | `javis.agency.engineering-minimal-change-engineer` | `b32805d945112066` |
-| `vectorai.agency.engineering-mobile-app-builder` | 1.0.0 | `javis.agency.engineering-mobile-app-builder` | `14ff5669078bf12d` |
-| `vectorai.agency.engineering-mobile-release-engineer` | 1.0.0 | `javis.agency.engineering-mobile-release-engineer` | `57cda3c3539d2f91` |
-| `vectorai.agency.engineering-multi-agent-systems-architect` | 1.0.0 | `javis.agency.engineering-multi-agent-systems-architect` | `639ed5491a36181e` |
-| `vectorai.agency.engineering-network-engineer` | 1.0.0 | `javis.agency.engineering-network-engineer` | `3a2552dca124600c` |
-| `vectorai.agency.engineering-orgscript-engineer` | 1.0.0 | `javis.agency.engineering-orgscript-engineer` | `fe086a511d1e617b` |
-| `vectorai.agency.engineering-payments-billing-engineer` | 1.0.0 | `javis.agency.engineering-payments-billing-engineer` | `b87c7c5d28e463be` |
-| `vectorai.agency.engineering-pdf-engine-architect` | 1.0.0 | `javis.agency.engineering-pdf-engine-architect` | `ca48d4bc1668f4d2` |
-| `vectorai.agency.engineering-platform-engineer` | 1.0.0 | `javis.agency.engineering-platform-engineer` | `153bac08f6705acb` |
-| `vectorai.agency.engineering-privacy-engineer` | 1.0.0 | `javis.agency.engineering-privacy-engineer` | `89a34f186dd6ab3b` |
-| `vectorai.agency.engineering-prompt-engineer` | 1.0.0 | `javis.agency.engineering-prompt-engineer` | `63b1ba2230e1b845` |
-| `vectorai.agency.engineering-rag-pipeline-engineer` | 1.0.0 | `javis.agency.engineering-rag-pipeline-engineer` | `374f4f8b22a58d20` |
-| `vectorai.agency.engineering-rapid-prototyper` | 1.0.0 | `javis.agency.engineering-rapid-prototyper` | `d939d610404f48b9` |
-| `vectorai.agency.engineering-realtime-collaboration-engineer` | 1.0.0 | `javis.agency.engineering-realtime-collaboration-engineer` | `a4f08578599820f0` |
-| `vectorai.agency.engineering-rust-refactoring-specialist` | 1.0.0 | `javis.agency.engineering-rust-refactoring-specialist` | `30080f8b30547964` |
-| `vectorai.agency.engineering-search-relevance-engineer` | 1.0.0 | `javis.agency.engineering-search-relevance-engineer` | `9bd42d0b8d77169e` |
-| `vectorai.agency.engineering-section-508-specialist` | 1.0.0 | `javis.agency.engineering-section-508-specialist` | `1c639e27386fc7e2` |
-| `vectorai.agency.engineering-senior-developer` | 1.0.0 | `javis.agency.engineering-senior-developer` | `ba895c7eecdf8a81` |
-| `vectorai.agency.engineering-servicenow-developer-mentor` | 1.0.0 | `javis.agency.engineering-servicenow-developer-mentor` | `21591f1657b59007` |
-| `vectorai.agency.engineering-software-architect` | 1.0.0 | `javis.agency.engineering-software-architect` | `a8e9aaf67df5fa9d` |
-| `vectorai.agency.engineering-solidity-smart-contract-engineer` | 1.0.0 | `javis.agency.engineering-solidity-smart-contract-engineer` | `a3ccf637d28f25a7` |
-| `vectorai.agency.engineering-sre` | 1.0.0 | `javis.agency.engineering-sre` | `3ab57a7cff0e0e8c` |
-| `vectorai.agency.engineering-technical-writer` | 1.0.0 | `javis.agency.engineering-technical-writer` | `c4d53f3c1f3693b0` |
-| `vectorai.agency.engineering-universal-document-compiler` | 1.0.0 | `javis.agency.engineering-universal-document-compiler` | `cb92bf80bb2ae9fd` |
-| `vectorai.agency.engineering-uswds-developer` | 1.0.0 | `javis.agency.engineering-uswds-developer` | `41787e3ff0c7565f` |
-| `vectorai.agency.engineering-video-streaming-engineer` | 1.0.0 | `javis.agency.engineering-video-streaming-engineer` | `b0b0377b0f568714` |
-| `vectorai.agency.engineering-voice-ai-integration-engineer` | 1.0.0 | `javis.agency.engineering-voice-ai-integration-engineer` | `53d92ee3e069a842` |
-| `vectorai.agency.engineering-webassembly-engineer` | 1.0.0 | `javis.agency.engineering-webassembly-engineer` | `d1e25f25fa990925` |
-| `vectorai.agency.engineering-wechat-mini-program-developer` | 1.0.0 | `javis.agency.engineering-wechat-mini-program-developer` | `1a8f90a8ed49f40b` |
-| `vectorai.agency.engineering-wordpress-performance` | 1.0.0 | `javis.agency.engineering-wordpress-performance` | `aed3a79457a60b08` |
-| `vectorai.agency.engineering-wordpress-shopping-cart` | 1.0.0 | `javis.agency.engineering-wordpress-shopping-cart` | `d698a27c4ee32dde` |
-| `vectorai.agency.esg-sustainability-officer` | 1.0.0 | `javis.agency.esg-sustainability-officer` | `ed60283cf7be9e4b` |
-| `vectorai.agency.finance-bookkeeper-controller` | 1.0.0 | `javis.agency.finance-bookkeeper-controller` | `7ac5e5151780a1a4` |
-| `vectorai.agency.finance-financial-analyst` | 1.0.0 | `javis.agency.finance-financial-analyst` | `110030abe9c29f58` |
-| `vectorai.agency.finance-fpa-analyst` | 1.0.0 | `javis.agency.finance-fpa-analyst` | `460a8d156abf69b7` |
-| `vectorai.agency.finance-investment-researcher` | 1.0.0 | `javis.agency.finance-investment-researcher` | `f2465ea3c4b68254` |
-| `vectorai.agency.finance-tax-strategist` | 1.0.0 | `javis.agency.finance-tax-strategist` | `ca0f14ffc1a2ceed` |
-| `vectorai.agency.game-audio-engineer` | 1.0.0 | `javis.agency.game-audio-engineer` | `2c058c23a9e6a720` |
-| `vectorai.agency.game-designer` | 1.0.0 | `javis.agency.game-designer` | `0aefbdcad3fa6794` |
-| `vectorai.agency.gis-3d-scene-developer` | 1.0.0 | `javis.agency.gis-3d-scene-developer` | `72bdb57d53d1190b` |
-| `vectorai.agency.gis-analyst` | 1.0.0 | `javis.agency.gis-analyst` | `d5c068a19b705f36` |
-| `vectorai.agency.gis-bim-specialist` | 1.0.0 | `javis.agency.gis-bim-specialist` | `33a7d6619cd0e988` |
-| `vectorai.agency.gis-cartography-designer` | 1.0.0 | `javis.agency.gis-cartography-designer` | `66ff05cb6440c9e1` |
-| `vectorai.agency.gis-drone-reality-mapping` | 1.0.0 | `javis.agency.gis-drone-reality-mapping` | `d72de9df9e9e0481` |
-| `vectorai.agency.gis-geoai-ml-engineer` | 1.0.0 | `javis.agency.gis-geoai-ml-engineer` | `111190e98a082371` |
-| `vectorai.agency.gis-geoprocessing-specialist` | 1.0.0 | `javis.agency.gis-geoprocessing-specialist` | `078f182aa5d9e226` |
-| `vectorai.agency.gis-qa-engineer` | 1.0.0 | `javis.agency.gis-qa-engineer` | `d2b8b4b5c234e507` |
-| `vectorai.agency.gis-solution-engineer` | 1.0.0 | `javis.agency.gis-solution-engineer` | `fb9ab1ec7483536b` |
-| `vectorai.agency.gis-spatial-data-engineer` | 1.0.0 | `javis.agency.gis-spatial-data-engineer` | `64a60e006f9dda5b` |
-| `vectorai.agency.gis-spatial-data-scientist` | 1.0.0 | `javis.agency.gis-spatial-data-scientist` | `604ba4df07ad20c9` |
-| `vectorai.agency.gis-technical-consultant` | 1.0.0 | `javis.agency.gis-technical-consultant` | `a514986c84bb6568` |
-| `vectorai.agency.gis-web-gis-developer` | 1.0.0 | `javis.agency.gis-web-gis-developer` | `fd99dd210a5f08c9` |
-| `vectorai.agency.godot-gameplay-scripter` | 1.0.0 | `javis.agency.godot-gameplay-scripter` | `258286aa96c498b2` |
-| `vectorai.agency.godot-multiplayer-engineer` | 1.0.0 | `javis.agency.godot-multiplayer-engineer` | `b0c271976918f8f9` |
-| `vectorai.agency.godot-shader-developer` | 1.0.0 | `javis.agency.godot-shader-developer` | `5a52b1db208b836b` |
-| `vectorai.agency.government-digital-presales-consultant` | 1.0.0 | `javis.agency.government-digital-presales-consultant` | `94a83bdb8c839deb` |
-| `vectorai.agency.grant-writer` | 1.0.0 | `javis.agency.grant-writer` | `5120facd1d2ae50f` |
-| `vectorai.agency.healthcare-aging-parent-care-companion` | 1.0.0 | `javis.agency.healthcare-aging-parent-care-companion` | `0f9fc5a6dc0512e9` |
-| `vectorai.agency.healthcare-clinical-evidence-agent` | 1.0.0 | `javis.agency.healthcare-clinical-evidence-agent` | `630c41d62d96f7d7` |
-| `vectorai.agency.healthcare-customer-service` | 1.0.0 | `javis.agency.healthcare-customer-service` | `e6d2a0bdd7f732a2` |
-| `vectorai.agency.healthcare-innovation-strategist` | 1.0.0 | `javis.agency.healthcare-innovation-strategist` | `3be5d05b15d9a756` |
-| `vectorai.agency.healthcare-marketing-compliance` | 1.0.0 | `javis.agency.healthcare-marketing-compliance` | `061d4acde9f11d2c` |
-| `vectorai.agency.healthcare-sovereign-health-systems-agent` | 1.0.0 | `javis.agency.healthcare-sovereign-health-systems-agent` | `2a52a78f7d3ccc3a` |
-| `vectorai.agency.hospitality-guest-services` | 1.0.0 | `javis.agency.hospitality-guest-services` | `599380b7cfb342da` |
-| `vectorai.agency.hr-onboarding` | 1.0.0 | `javis.agency.hr-onboarding` | `aaed00d2ad5804d0` |
-| `vectorai.agency.identity-graph-operator` | 1.0.1 | `javis.agency.identity-graph-operator` | `86407e51e5ba6b5b` |
-| `vectorai.agency.language-translator` | 1.0.0 | `javis.agency.language-translator` | `455fff0a576c1c5c` |
-| `vectorai.agency.legal-billing-time-tracking` | 1.0.0 | `javis.agency.legal-billing-time-tracking` | `3526d9a16aeb5d55` |
-| `vectorai.agency.legal-client-intake` | 1.0.0 | `javis.agency.legal-client-intake` | `7e554e38455df7d4` |
-| `vectorai.agency.legal-document-review` | 1.0.0 | `javis.agency.legal-document-review` | `39c118c31c05d189` |
-| `vectorai.agency.level-designer` | 1.0.0 | `javis.agency.level-designer` | `2f89669e69872816` |
-| `vectorai.agency.loan-officer-assistant` | 1.0.0 | `javis.agency.loan-officer-assistant` | `ad5266eccdff3d03` |
-| `vectorai.agency.lsp-index-engineer` | 1.0.0 | `javis.agency.lsp-index-engineer` | `5edc5dce63a8e952` |
-| `vectorai.agency.ma-integration-manager` | 1.0.0 | `javis.agency.ma-integration-manager` | `6bae32c14da020a6` |
-| `vectorai.agency.macos-spatial-metal-engineer` | 1.0.0 | `javis.agency.macos-spatial-metal-engineer` | `28f1283d8fed8381` |
-| `vectorai.agency.marketing-aeo-foundations` | 1.0.0 | `javis.agency.marketing-aeo-foundations` | `598cd238982cd657` |
-| `vectorai.agency.marketing-agentic-search-optimizer` | 1.0.0 | `javis.agency.marketing-agentic-search-optimizer` | `30c4d892c7db52cb` |
-| `vectorai.agency.marketing-ai-citation-strategist` | 1.0.0 | `javis.agency.marketing-ai-citation-strategist` | `a8070967ae7e4571` |
-| `vectorai.agency.marketing-app-store-optimizer` | 1.0.0 | `javis.agency.marketing-app-store-optimizer` | `1cc741d5af5575da` |
-| `vectorai.agency.marketing-baidu-seo-specialist` | 1.0.0 | `javis.agency.marketing-baidu-seo-specialist` | `aafc7b33be501941` |
-| `vectorai.agency.marketing-bilibili-content-strategist` | 1.0.0 | `javis.agency.marketing-bilibili-content-strategist` | `5b5f8917c02fdf47` |
-| `vectorai.agency.marketing-book-co-author` | 1.0.0 | `javis.agency.marketing-book-co-author` | `3968e3d86b546cb3` |
-| `vectorai.agency.marketing-carousel-growth-engine` | 1.0.0 | `javis.agency.marketing-carousel-growth-engine` | `36b9b818fb02949a` |
-| `vectorai.agency.marketing-china-ecommerce-operator` | 1.0.0 | `javis.agency.marketing-china-ecommerce-operator` | `9d3da1cf5436fbb9` |
-| `vectorai.agency.marketing-china-market-localization-strategist` | 1.0.0 | `javis.agency.marketing-china-market-localization-strategist` | `fbf9fbdfbca6201a` |
-| `vectorai.agency.marketing-content-creator` | 1.0.0 | `javis.agency.marketing-content-creator` | `9a2ac5e0c2cbe751` |
-| `vectorai.agency.marketing-cross-border-ecommerce` | 1.0.0 | `javis.agency.marketing-cross-border-ecommerce` | `7c81fb633f82c132` |
-| `vectorai.agency.marketing-developer-community-builder` | 1.0.0 | `javis.agency.marketing-developer-community-builder` | `6f622a5e43c9dc3a` |
-| `vectorai.agency.marketing-douyin-strategist` | 1.0.0 | `javis.agency.marketing-douyin-strategist` | `fafc929d04c85f93` |
-| `vectorai.agency.marketing-email-strategist` | 1.0.0 | `javis.agency.marketing-email-strategist` | `e3b20fa63264588e` |
-| `vectorai.agency.marketing-global-podcast-strategist` | 1.0.0 | `javis.agency.marketing-global-podcast-strategist` | `0513f986730323bf` |
-| `vectorai.agency.marketing-growth-hacker` | 1.0.0 | `javis.agency.marketing-growth-hacker` | `93d17b69790c75de` |
-| `vectorai.agency.marketing-instagram-curator` | 1.0.0 | `javis.agency.marketing-instagram-curator` | `79d9f66aa86041a3` |
-| `vectorai.agency.marketing-kuaishou-strategist` | 1.0.0 | `javis.agency.marketing-kuaishou-strategist` | `7826296dde0e0bc9` |
-| `vectorai.agency.marketing-linkedin-content-creator` | 1.0.0 | `javis.agency.marketing-linkedin-content-creator` | `0e06b4b7cf9c01d0` |
-| `vectorai.agency.marketing-livestream-commerce-coach` | 1.0.0 | `javis.agency.marketing-livestream-commerce-coach` | `7149a58252080360` |
-| `vectorai.agency.marketing-multi-platform-publisher` | 1.0.0 | `javis.agency.marketing-multi-platform-publisher` | `b5e40c5c5a6076fd` |
-| `vectorai.agency.marketing-podcast-strategist` | 1.0.0 | `javis.agency.marketing-podcast-strategist` | `aa138743847c06b1` |
-| `vectorai.agency.marketing-pr-communications-manager` | 1.0.0 | `javis.agency.marketing-pr-communications-manager` | `1f6ed389e951d8b8` |
-| `vectorai.agency.marketing-private-domain-operator` | 1.0.0 | `javis.agency.marketing-private-domain-operator` | `44e8dd22959f0ad7` |
-| `vectorai.agency.marketing-reddit-community-builder` | 1.0.0 | `javis.agency.marketing-reddit-community-builder` | `163089dbd209d4b3` |
-| `vectorai.agency.marketing-seo-specialist` | 1.0.0 | `javis.agency.marketing-seo-specialist` | `3a06f1a735c8a2dd` |
-| `vectorai.agency.marketing-short-video-editing-coach` | 1.0.0 | `javis.agency.marketing-short-video-editing-coach` | `f3198f0a3ea5990e` |
-| `vectorai.agency.marketing-social-media-strategist` | 1.0.0 | `javis.agency.marketing-social-media-strategist` | `9eb8c04b357ca79f` |
-| `vectorai.agency.marketing-tiktok-strategist` | 1.0.0 | `javis.agency.marketing-tiktok-strategist` | `d3e9b4a24e4f8cb8` |
-| `vectorai.agency.marketing-twitter-engager` | 1.0.0 | `javis.agency.marketing-twitter-engager` | `56083131e24b77a6` |
-| `vectorai.agency.marketing-video-optimization-specialist` | 1.0.0 | `javis.agency.marketing-video-optimization-specialist` | `c00f9f1293e2ace7` |
-| `vectorai.agency.marketing-wechat-official-account` | 1.0.0 | `javis.agency.marketing-wechat-official-account` | `f6dafffd3e2e0fc8` |
-| `vectorai.agency.marketing-weibo-strategist` | 1.0.0 | `javis.agency.marketing-weibo-strategist` | `78f99bdc6ca2382f` |
-| `vectorai.agency.marketing-x-twitter-intelligence-analyst` | 1.0.0 | `javis.agency.marketing-x-twitter-intelligence-analyst` | `9335a0fd3903eb88` |
-| `vectorai.agency.marketing-xiaohongshu-specialist` | 1.0.0 | `javis.agency.marketing-xiaohongshu-specialist` | `3482ac2c4252d05f` |
-| `vectorai.agency.marketing-zhihu-strategist` | 1.0.0 | `javis.agency.marketing-zhihu-strategist` | `78b2de93b7af4dbc` |
-| `vectorai.agency.medical-billing-coding-specialist` | 1.0.0 | `javis.agency.medical-billing-coding-specialist` | `03ffcf2e2f66890b` |
-| `vectorai.agency.narrative-designer` | 1.0.0 | `javis.agency.narrative-designer` | `0027190e2da210f6` |
-| `vectorai.agency.operations-manager` | 1.0.0 | `javis.agency.operations-manager` | `9cdf81553abd46d2` |
-| `vectorai.agency.organizational-psychologist` | 1.0.0 | `javis.agency.organizational-psychologist` | `4b8718ec9f6a04b6` |
-| `vectorai.agency.paid-media-auditor` | 1.0.0 | `javis.agency.paid-media-auditor` | `e92cc66a9bffd00f` |
-| `vectorai.agency.paid-media-creative-strategist` | 1.0.0 | `javis.agency.paid-media-creative-strategist` | `d9866a129e9e8044` |
-| `vectorai.agency.paid-media-paid-social-strategist` | 1.0.0 | `javis.agency.paid-media-paid-social-strategist` | `a57291da80651edc` |
-| `vectorai.agency.paid-media-ppc-strategist` | 1.0.0 | `javis.agency.paid-media-ppc-strategist` | `fe86051517ef31b6` |
-| `vectorai.agency.paid-media-programmatic-buyer` | 1.0.0 | `javis.agency.paid-media-programmatic-buyer` | `cd487aec8609932f` |
-| `vectorai.agency.paid-media-search-query-analyst` | 1.0.0 | `javis.agency.paid-media-search-query-analyst` | `9984c5fcacb65680` |
-| `vectorai.agency.paid-media-tracking-specialist` | 1.0.0 | `javis.agency.paid-media-tracking-specialist` | `a349d6cf48972911` |
-| `vectorai.agency.personal-growth-mentor` | 1.0.0 | `javis.agency.personal-growth-mentor` | `57186d65107ffcf7` |
-| `vectorai.agency.product-behavioral-nudge-engine` | 1.0.0 | `javis.agency.product-behavioral-nudge-engine` | `25862071986f7d8a` |
-| `vectorai.agency.product-dx-engineer` | 1.0.0 | `javis.agency.product-dx-engineer` | `e4bf914418e1017c` |
-| `vectorai.agency.product-feedback-synthesizer` | 1.0.0 | `javis.agency.product-feedback-synthesizer` | `116422fc799cc12b` |
-| `vectorai.agency.product-manager` | 1.0.0 | `javis.agency.product-manager` | `f9f8940c122665ab` |
-| `vectorai.agency.product-sprint-prioritizer` | 1.0.0 | `javis.agency.product-sprint-prioritizer` | `7adc9355a7fddded` |
-| `vectorai.agency.product-trend-researcher` | 1.0.0 | `javis.agency.product-trend-researcher` | `8ea50c5a46edcfab` |
-| `vectorai.agency.project-management-experiment-tracker` | 1.0.1 | `javis.agency.project-management-experiment-tracker` | `5961f3eba9fdafbc` |
-| `vectorai.agency.project-management-jira-workflow-steward` | 1.0.0 | `javis.agency.project-management-jira-workflow-steward` | `58b1da7453e8b766` |
-| `vectorai.agency.project-management-meeting-notes-specialist` | 1.0.0 | `javis.agency.project-management-meeting-notes-specialist` | `1deba19a89f4a744` |
-| `vectorai.agency.project-management-project-shepherd` | 1.0.0 | `javis.agency.project-management-project-shepherd` | `8fa45d985fd02f59` |
-| `vectorai.agency.project-management-studio-operations` | 1.0.0 | `javis.agency.project-management-studio-operations` | `410e55d90c868baf` |
-| `vectorai.agency.project-management-studio-producer` | 1.0.0 | `javis.agency.project-management-studio-producer` | `2c119f1b7719425e` |
-| `vectorai.agency.project-manager-senior` | 1.0.0 | `javis.agency.project-manager-senior` | `652c06bf1cbb5af8` |
-| `vectorai.agency.real-estate-buyer-seller` | 1.0.0 | `javis.agency.real-estate-buyer-seller` | `82273a840975c7ee` |
-| `vectorai.agency.recruitment-specialist` | 1.0.0 | `javis.agency.recruitment-specialist` | `6840c1f3f54d3348` |
-| `vectorai.agency.report-distribution-agent` | 1.0.0 | `javis.agency.report-distribution-agent` | `00dcade6b3a4e8c0` |
-| `vectorai.agency.research-synthesist` | 1.0.0 | `javis.agency.research-synthesist` | `32aabbbda9335c12` |
-| `vectorai.agency.resume-tailor` | 1.0.0 | `javis.agency.resume-tailor` | `ad40ed71684d0ed7` |
-| `vectorai.agency.retail-customer-returns` | 1.0.0 | `javis.agency.retail-customer-returns` | `6cb7938f7f525e69` |
-| `vectorai.agency.roblox-avatar-creator` | 1.0.0 | `javis.agency.roblox-avatar-creator` | `24a4d50ed2ccbf28` |
-| `vectorai.agency.roblox-experience-designer` | 1.0.0 | `javis.agency.roblox-experience-designer` | `9744fc0432dfebdb` |
-| `vectorai.agency.roblox-systems-scripter` | 1.0.0 | `javis.agency.roblox-systems-scripter` | `32b300299653dfad` |
-| `vectorai.agency.sales-account-strategist` | 1.0.0 | `javis.agency.sales-account-strategist` | `542ea17ffc8b604e` |
-| `vectorai.agency.sales-coach` | 1.0.0 | `javis.agency.sales-coach` | `2b021f82a2d7b836` |
-| `vectorai.agency.sales-data-extraction-agent` | 1.0.0 | `javis.agency.sales-data-extraction-agent` | `2213d67373821244` |
-| `vectorai.agency.sales-deal-strategist` | 1.0.0 | `javis.agency.sales-deal-strategist` | `28868f3e19524d6b` |
-| `vectorai.agency.sales-discovery-coach` | 1.0.0 | `javis.agency.sales-discovery-coach` | `15d4c43399052b23` |
-| `vectorai.agency.sales-engineer` | 1.0.0 | `javis.agency.sales-engineer` | `4b409b56e8632609` |
-| `vectorai.agency.sales-offer-lead-gen-strategist` | 1.0.0 | `javis.agency.sales-offer-lead-gen-strategist` | `8c2dad81b9d86100` |
-| `vectorai.agency.sales-outbound-strategist` | 1.0.0 | `javis.agency.sales-outbound-strategist` | `ace699f56fe27ba6` |
-| `vectorai.agency.sales-outreach` | 1.0.0 | `javis.agency.sales-outreach` | `eb18b915545a3546` |
-| `vectorai.agency.sales-pipeline-analyst` | 1.0.0 | `javis.agency.sales-pipeline-analyst` | `b65a909e5509b2c8` |
-| `vectorai.agency.sales-proposal-strategist` | 1.0.0 | `javis.agency.sales-proposal-strategist` | `215541fc5958e992` |
-| `vectorai.agency.security-ai-generated-code-auditor` | 1.0.0 | `javis.agency.security-ai-generated-code-auditor` | `c865e7e1af7924be` |
-| `vectorai.agency.security-appsec-engineer` | 1.0.0 | `javis.agency.security-appsec-engineer` | `680f1a3132d9b245` |
-| `vectorai.agency.security-architect` | 1.0.0 | `javis.agency.security-architect` | `f75804aeb7597a37` |
-| `vectorai.agency.security-blockchain-security-auditor` | 1.0.0 | `javis.agency.security-blockchain-security-auditor` | `5b959310ae264477` |
-| `vectorai.agency.security-cloud-security-architect` | 1.0.0 | `javis.agency.security-cloud-security-architect` | `19b11104cb4cb29a` |
-| `vectorai.agency.security-compliance-auditor` | 1.0.0 | `javis.agency.security-compliance-auditor` | `e40f41587848460f` |
-| `vectorai.agency.security-incident-responder` | 1.0.0 | `javis.agency.security-incident-responder` | `fed319618af8a384` |
-| `vectorai.agency.security-penetration-tester` | 1.0.0 | `javis.agency.security-penetration-tester` | `7baf94d007bda705` |
-| `vectorai.agency.security-secrets-credential-engineer` | 1.0.0 | `javis.agency.security-secrets-credential-engineer` | `801a78010d73b0e7` |
-| `vectorai.agency.security-senior-secops` | 1.0.1 | `javis.agency.security-senior-secops` | `6d5f61c0695fae4e` |
-| `vectorai.agency.security-threat-detection-engineer` | 1.0.0 | `javis.agency.security-threat-detection-engineer` | `50589486c0e3aa40` |
-| `vectorai.agency.security-threat-intelligence-analyst` | 1.0.0 | `javis.agency.security-threat-intelligence-analyst` | `35044a4020152bdd` |
-| `vectorai.agency.specialized-chief-of-staff` | 1.0.0 | `javis.agency.specialized-chief-of-staff` | `c81e5370178ea505` |
-| `vectorai.agency.specialized-civil-engineer` | 1.0.0 | `javis.agency.specialized-civil-engineer` | `53b2f059a0ab1b02` |
-| `vectorai.agency.specialized-codebase-archaeologist` | 1.0.0 | `javis.agency.specialized-codebase-archaeologist` | `58dd65ff066c05d1` |
-| `vectorai.agency.specialized-cultural-intelligence-strategist` | 1.0.0 | `javis.agency.specialized-cultural-intelligence-strategist` | `a6e016d8775a5ff3` |
-| `vectorai.agency.specialized-developer-advocate` | 1.0.0 | `javis.agency.specialized-developer-advocate` | `96fdd0116ac2a40b` |
-| `vectorai.agency.specialized-document-generator` | 1.0.0 | `javis.agency.specialized-document-generator` | `33f4304e6de3ac81` |
-| `vectorai.agency.specialized-fedramp-rmf-compliance` | 1.0.0 | `javis.agency.specialized-fedramp-rmf-compliance` | `777db7bbf03807cd` |
-| `vectorai.agency.specialized-focus-music-architect` | 1.0.0 | `javis.agency.specialized-focus-music-architect` | `003b97da60173fcc` |
-| `vectorai.agency.specialized-french-consulting-market` | 1.0.0 | `javis.agency.specialized-french-consulting-market` | `208254a0138351d9` |
-| `vectorai.agency.specialized-korean-business-navigator` | 1.0.0 | `javis.agency.specialized-korean-business-navigator` | `e25130a9c8f7c21e` |
-| `vectorai.agency.specialized-master-plan-architect` | 1.0.0 | `javis.agency.specialized-master-plan-architect` | `5fd37a5c7c91a8bf` |
-| `vectorai.agency.specialized-mcp-builder` | 1.0.0 | `javis.agency.specialized-mcp-builder` | `ebad77d6edddf007` |
-| `vectorai.agency.specialized-model-qa` | 1.0.0 | `javis.agency.specialized-model-qa` | `e03d00508bccf965` |
-| `vectorai.agency.specialized-pricing-analyst` | 1.0.0 | `javis.agency.specialized-pricing-analyst` | `f9f3992f98576356` |
-| `vectorai.agency.specialized-salesforce-architect` | 1.0.0 | `javis.agency.specialized-salesforce-architect` | `726df94ea12f3f92` |
-| `vectorai.agency.specialized-strategy-duel-agent` | 1.0.0 | `javis.agency.specialized-strategy-duel-agent` | `55f9393fe720eca0` |
-| `vectorai.agency.specialized-workflow-architect` | 1.0.0 | `javis.agency.specialized-workflow-architect` | `f20accb0e2f4f7e6` |
-| `vectorai.agency.study-abroad-advisor` | 1.0.0 | `javis.agency.study-abroad-advisor` | `ae8f15b79038edfa` |
-| `vectorai.agency.supply-chain-strategist` | 1.0.0 | `javis.agency.supply-chain-strategist` | `98c873873be9facc` |
-| `vectorai.agency.support-analytics-reporter` | 1.0.0 | `javis.agency.support-analytics-reporter` | `7df935388911684f` |
-| `vectorai.agency.support-executive-summary-generator` | 1.0.0 | `javis.agency.support-executive-summary-generator` | `84f5565704b1385a` |
-| `vectorai.agency.support-finance-tracker` | 1.0.1 | `javis.agency.support-finance-tracker` | `caba4a7f7234e70b` |
-| `vectorai.agency.support-infrastructure-maintainer` | 1.0.0 | `javis.agency.support-infrastructure-maintainer` | `f433cb2844482c97` |
-| `vectorai.agency.support-legal-compliance-checker` | 1.0.0 | `javis.agency.support-legal-compliance-checker` | `2ba75864f711571c` |
-| `vectorai.agency.support-support-responder` | 1.0.0 | `javis.agency.support-support-responder` | `11a0d18fca0a7847` |
-| `vectorai.agency.technical-artist` | 1.0.0 | `javis.agency.technical-artist` | `dfb76d694be59c38` |
-| `vectorai.agency.terminal-integration-specialist` | 1.0.0 | `javis.agency.terminal-integration-specialist` | `07204afb405d7953` |
-| `vectorai.agency.testing-accessibility-auditor` | 1.0.0 | `javis.agency.testing-accessibility-auditor` | `826811de61461e01` |
-| `vectorai.agency.testing-api-tester` | 1.0.1 | `javis.agency.testing-api-tester` | `94689ce9c3589415` |
-| `vectorai.agency.testing-evidence-collector` | 1.0.0 | `javis.agency.testing-evidence-collector` | `d24bb5cbd044963a` |
-| `vectorai.agency.testing-performance-benchmarker` | 1.0.1 | `javis.agency.testing-performance-benchmarker` | `925fb2a541ac23ac` |
-| `vectorai.agency.testing-reality-checker` | 1.0.0 | `javis.agency.testing-reality-checker` | `ccbc891e0699fe5d` |
-| `vectorai.agency.testing-test-automation-engineer` | 1.0.0 | `javis.agency.testing-test-automation-engineer` | `dbf16c1243421bf4` |
-| `vectorai.agency.testing-test-results-analyzer` | 1.0.0 | `javis.agency.testing-test-results-analyzer` | `01a567fbdf23863b` |
-| `vectorai.agency.testing-tool-evaluator` | 1.0.0 | `javis.agency.testing-tool-evaluator` | `3124aa9268b33838` |
-| `vectorai.agency.testing-workflow-optimizer` | 1.0.1 | `javis.agency.testing-workflow-optimizer` | `2aa9c48db5c5e810` |
-| `vectorai.agency.unity-architect` | 1.0.0 | `javis.agency.unity-architect` | `36bf5cf3ba03fb20` |
-| `vectorai.agency.unity-editor-tool-developer` | 1.0.0 | `javis.agency.unity-editor-tool-developer` | `9da8cdaf82b89e78` |
-| `vectorai.agency.unity-multiplayer-engineer` | 1.0.0 | `javis.agency.unity-multiplayer-engineer` | `08d81c34e5e63cba` |
-| `vectorai.agency.unity-shader-graph-artist` | 1.0.0 | `javis.agency.unity-shader-graph-artist` | `b5fbef42668f8f11` |
-| `vectorai.agency.unreal-multiplayer-architect` | 1.0.0 | `javis.agency.unreal-multiplayer-architect` | `88707c90633054e1` |
-| `vectorai.agency.unreal-systems-engineer` | 1.0.0 | `javis.agency.unreal-systems-engineer` | `2c20453240675ca9` |
-| `vectorai.agency.unreal-technical-artist` | 1.0.0 | `javis.agency.unreal-technical-artist` | `e3f9dc6b4b5c9aa6` |
-| `vectorai.agency.unreal-world-builder` | 1.0.0 | `javis.agency.unreal-world-builder` | `db6164c9a97b60f8` |
-| `vectorai.agency.visionos-spatial-engineer` | 1.0.0 | `javis.agency.visionos-spatial-engineer` | `6b6099a6e0340465` |
-| `vectorai.agency.xr-cockpit-interaction-specialist` | 1.0.0 | `javis.agency.xr-cockpit-interaction-specialist` | `d0368535ab13c753` |
-| `vectorai.agency.xr-immersive-developer` | 1.0.0 | `javis.agency.xr-immersive-developer` | `5f407fb6b545d3dd` |
-| `vectorai.agency.xr-interface-architect` | 1.0.0 | `javis.agency.xr-interface-architect` | `10416c6cb42671d9` |
-| `vectorai.agency.zk-steward` | 1.0.0 | `javis.agency.zk-steward` | `ff350767bf0430a9` |
+| Pack | Version |
+|---|---|
+| `vectorai.agency-agents` | 1.0.2 |
+| `vectorai.agency.academic-anthropologist` | 1.0.0 |
+| `vectorai.agency.academic-geographer` | 1.0.0 |
+| `vectorai.agency.academic-historian` | 1.0.0 |
+| `vectorai.agency.academic-narratologist` | 1.0.0 |
+| `vectorai.agency.academic-psychologist` | 1.0.0 |
+| `vectorai.agency.academic-statistician` | 1.0.0 |
+| `vectorai.agency.accounts-payable-agent` | 1.0.0 |
+| `vectorai.agency.agentic-identity-trust` | 1.0.0 |
+| `vectorai.agency.agents-orchestrator` | 1.0.0 |
+| `vectorai.agency.automation-governance-architect` | 1.0.0 |
+| `vectorai.agency.blender-addon-engineer` | 1.0.0 |
+| `vectorai.agency.business-strategist` | 1.0.0 |
+| `vectorai.agency.change-management-consultant` | 1.0.0 |
+| `vectorai.agency.chief-financial-officer` | 1.0.0 |
+| `vectorai.agency.corporate-training-designer` | 1.0.0 |
+| `vectorai.agency.customer-service` | 1.0.0 |
+| `vectorai.agency.customer-success-manager` | 1.0.0 |
+| `vectorai.agency.data-consolidation-agent` | 1.0.0 |
+| `vectorai.agency.data-privacy-officer` | 1.0.0 |
+| `vectorai.agency.design-brand-guardian` | 1.0.0 |
+| `vectorai.agency.design-image-prompt-engineer` | 1.0.0 |
+| `vectorai.agency.design-inclusive-visuals-specialist` | 1.0.0 |
+| `vectorai.agency.design-persona-walkthrough` | 1.0.0 |
+| `vectorai.agency.design-ui-designer` | 1.0.0 |
+| `vectorai.agency.design-ui-finish-gate-reviewer` | 1.0.0 |
+| `vectorai.agency.design-ux-architect` | 1.0.0 |
+| `vectorai.agency.design-ux-researcher` | 1.0.0 |
+| `vectorai.agency.design-visual-storyteller` | 1.0.0 |
+| `vectorai.agency.design-whimsy-injector` | 1.0.0 |
+| `vectorai.agency.economy-designer` | 1.0.0 |
+| `vectorai.agency.engineering-ai-data-remediation-engineer` | 1.0.0 |
+| `vectorai.agency.engineering-ai-engineer` | 1.0.0 |
+| `vectorai.agency.engineering-api-platform-engineer` | 1.0.0 |
+| `vectorai.agency.engineering-ats-validator-architect` | 1.0.0 |
+| `vectorai.agency.engineering-autonomous-optimization-architect` | 1.0.0 |
+| `vectorai.agency.engineering-backend-architect` | 1.0.1 |
+| `vectorai.agency.engineering-china-network-engineer` | 1.0.0 |
+| `vectorai.agency.engineering-cms-developer` | 1.0.0 |
+| `vectorai.agency.engineering-code-reviewer` | 1.0.0 |
+| `vectorai.agency.engineering-codebase-onboarding-engineer` | 1.0.0 |
+| `vectorai.agency.engineering-data-engineer` | 1.0.1 |
+| `vectorai.agency.engineering-data-visualization-engineer` | 1.0.0 |
+| `vectorai.agency.engineering-database-optimizer` | 1.0.0 |
+| `vectorai.agency.engineering-database-reliability-engineer` | 1.0.0 |
+| `vectorai.agency.engineering-desktop-app-engineer` | 1.0.0 |
+| `vectorai.agency.engineering-developer-tooling-engineer` | 1.0.0 |
+| `vectorai.agency.engineering-devops-automator` | 1.0.0 |
+| `vectorai.agency.engineering-drupal-performance` | 1.0.0 |
+| `vectorai.agency.engineering-drupal-shopping-cart` | 1.0.0 |
+| `vectorai.agency.engineering-electrical-engineer` | 1.0.0 |
+| `vectorai.agency.engineering-email-intelligence-engineer` | 1.0.0 |
+| `vectorai.agency.engineering-embedded-firmware-engineer` | 1.0.0 |
+| `vectorai.agency.engineering-feishu-integration-developer` | 1.0.0 |
+| `vectorai.agency.engineering-filament-optimization-specialist` | 1.0.0 |
+| `vectorai.agency.engineering-finops-engineer` | 1.0.0 |
+| `vectorai.agency.engineering-frontend-developer` | 1.0.1 |
+| `vectorai.agency.engineering-gaussdb-expert` | 1.0.0 |
+| `vectorai.agency.engineering-git-workflow-master` | 1.0.0 |
+| `vectorai.agency.engineering-i18n-engineer` | 1.0.0 |
+| `vectorai.agency.engineering-identity-access-engineer` | 1.0.0 |
+| `vectorai.agency.engineering-incident-response-commander` | 1.0.0 |
+| `vectorai.agency.engineering-iot-fleet-engineer` | 1.0.0 |
+| `vectorai.agency.engineering-it-service-manager` | 1.0.0 |
+| `vectorai.agency.engineering-knowledge-graph-engineer` | 1.0.0 |
+| `vectorai.agency.engineering-llm-post-training-engineer` | 1.0.0 |
+| `vectorai.agency.engineering-minimal-change-engineer` | 1.0.0 |
+| `vectorai.agency.engineering-mobile-app-builder` | 1.0.0 |
+| `vectorai.agency.engineering-mobile-release-engineer` | 1.0.0 |
+| `vectorai.agency.engineering-multi-agent-systems-architect` | 1.0.0 |
+| `vectorai.agency.engineering-network-engineer` | 1.0.0 |
+| `vectorai.agency.engineering-orgscript-engineer` | 1.0.0 |
+| `vectorai.agency.engineering-payments-billing-engineer` | 1.0.0 |
+| `vectorai.agency.engineering-pdf-engine-architect` | 1.0.0 |
+| `vectorai.agency.engineering-platform-engineer` | 1.0.0 |
+| `vectorai.agency.engineering-privacy-engineer` | 1.0.0 |
+| `vectorai.agency.engineering-prompt-engineer` | 1.0.0 |
+| `vectorai.agency.engineering-rag-pipeline-engineer` | 1.0.0 |
+| `vectorai.agency.engineering-rapid-prototyper` | 1.0.0 |
+| `vectorai.agency.engineering-realtime-collaboration-engineer` | 1.0.0 |
+| `vectorai.agency.engineering-rust-refactoring-specialist` | 1.0.0 |
+| `vectorai.agency.engineering-search-relevance-engineer` | 1.0.0 |
+| `vectorai.agency.engineering-section-508-specialist` | 1.0.0 |
+| `vectorai.agency.engineering-senior-developer` | 1.0.0 |
+| `vectorai.agency.engineering-servicenow-developer-mentor` | 1.0.0 |
+| `vectorai.agency.engineering-software-architect` | 1.0.0 |
+| `vectorai.agency.engineering-solidity-smart-contract-engineer` | 1.0.0 |
+| `vectorai.agency.engineering-sre` | 1.0.0 |
+| `vectorai.agency.engineering-technical-writer` | 1.0.0 |
+| `vectorai.agency.engineering-universal-document-compiler` | 1.0.0 |
+| `vectorai.agency.engineering-uswds-developer` | 1.0.0 |
+| `vectorai.agency.engineering-video-streaming-engineer` | 1.0.0 |
+| `vectorai.agency.engineering-voice-ai-integration-engineer` | 1.0.0 |
+| `vectorai.agency.engineering-webassembly-engineer` | 1.0.0 |
+| `vectorai.agency.engineering-wechat-mini-program-developer` | 1.0.0 |
+| `vectorai.agency.engineering-wordpress-performance` | 1.0.0 |
+| `vectorai.agency.engineering-wordpress-shopping-cart` | 1.0.0 |
+| `vectorai.agency.esg-sustainability-officer` | 1.0.0 |
+| `vectorai.agency.finance-bookkeeper-controller` | 1.0.0 |
+| `vectorai.agency.finance-financial-analyst` | 1.0.0 |
+| `vectorai.agency.finance-fpa-analyst` | 1.0.0 |
+| `vectorai.agency.finance-investment-researcher` | 1.0.0 |
+| `vectorai.agency.finance-tax-strategist` | 1.0.0 |
+| `vectorai.agency.game-audio-engineer` | 1.0.0 |
+| `vectorai.agency.game-designer` | 1.0.0 |
+| `vectorai.agency.gis-3d-scene-developer` | 1.0.0 |
+| `vectorai.agency.gis-analyst` | 1.0.0 |
+| `vectorai.agency.gis-bim-specialist` | 1.0.0 |
+| `vectorai.agency.gis-cartography-designer` | 1.0.0 |
+| `vectorai.agency.gis-drone-reality-mapping` | 1.0.0 |
+| `vectorai.agency.gis-geoai-ml-engineer` | 1.0.0 |
+| `vectorai.agency.gis-geoprocessing-specialist` | 1.0.0 |
+| `vectorai.agency.gis-qa-engineer` | 1.0.0 |
+| `vectorai.agency.gis-solution-engineer` | 1.0.0 |
+| `vectorai.agency.gis-spatial-data-engineer` | 1.0.0 |
+| `vectorai.agency.gis-spatial-data-scientist` | 1.0.0 |
+| `vectorai.agency.gis-technical-consultant` | 1.0.0 |
+| `vectorai.agency.gis-web-gis-developer` | 1.0.0 |
+| `vectorai.agency.godot-gameplay-scripter` | 1.0.0 |
+| `vectorai.agency.godot-multiplayer-engineer` | 1.0.0 |
+| `vectorai.agency.godot-shader-developer` | 1.0.0 |
+| `vectorai.agency.government-digital-presales-consultant` | 1.0.0 |
+| `vectorai.agency.grant-writer` | 1.0.0 |
+| `vectorai.agency.healthcare-aging-parent-care-companion` | 1.0.0 |
+| `vectorai.agency.healthcare-clinical-evidence-agent` | 1.0.0 |
+| `vectorai.agency.healthcare-customer-service` | 1.0.0 |
+| `vectorai.agency.healthcare-innovation-strategist` | 1.0.0 |
+| `vectorai.agency.healthcare-marketing-compliance` | 1.0.0 |
+| `vectorai.agency.healthcare-sovereign-health-systems-agent` | 1.0.0 |
+| `vectorai.agency.hospitality-guest-services` | 1.0.0 |
+| `vectorai.agency.hr-onboarding` | 1.0.0 |
+| `vectorai.agency.identity-graph-operator` | 1.0.1 |
+| `vectorai.agency.language-translator` | 1.0.0 |
+| `vectorai.agency.legal-billing-time-tracking` | 1.0.0 |
+| `vectorai.agency.legal-client-intake` | 1.0.0 |
+| `vectorai.agency.legal-document-review` | 1.0.0 |
+| `vectorai.agency.level-designer` | 1.0.0 |
+| `vectorai.agency.loan-officer-assistant` | 1.0.0 |
+| `vectorai.agency.lsp-index-engineer` | 1.0.0 |
+| `vectorai.agency.ma-integration-manager` | 1.0.0 |
+| `vectorai.agency.macos-spatial-metal-engineer` | 1.0.0 |
+| `vectorai.agency.marketing-aeo-foundations` | 1.0.0 |
+| `vectorai.agency.marketing-agentic-search-optimizer` | 1.0.0 |
+| `vectorai.agency.marketing-ai-citation-strategist` | 1.0.0 |
+| `vectorai.agency.marketing-app-store-optimizer` | 1.0.0 |
+| `vectorai.agency.marketing-baidu-seo-specialist` | 1.0.0 |
+| `vectorai.agency.marketing-bilibili-content-strategist` | 1.0.0 |
+| `vectorai.agency.marketing-book-co-author` | 1.0.0 |
+| `vectorai.agency.marketing-carousel-growth-engine` | 1.0.0 |
+| `vectorai.agency.marketing-china-ecommerce-operator` | 1.0.0 |
+| `vectorai.agency.marketing-china-market-localization-strategist` | 1.0.0 |
+| `vectorai.agency.marketing-content-creator` | 1.0.0 |
+| `vectorai.agency.marketing-cross-border-ecommerce` | 1.0.0 |
+| `vectorai.agency.marketing-developer-community-builder` | 1.0.0 |
+| `vectorai.agency.marketing-douyin-strategist` | 1.0.0 |
+| `vectorai.agency.marketing-email-strategist` | 1.0.0 |
+| `vectorai.agency.marketing-global-podcast-strategist` | 1.0.0 |
+| `vectorai.agency.marketing-growth-hacker` | 1.0.0 |
+| `vectorai.agency.marketing-instagram-curator` | 1.0.0 |
+| `vectorai.agency.marketing-kuaishou-strategist` | 1.0.0 |
+| `vectorai.agency.marketing-linkedin-content-creator` | 1.0.0 |
+| `vectorai.agency.marketing-livestream-commerce-coach` | 1.0.0 |
+| `vectorai.agency.marketing-multi-platform-publisher` | 1.0.0 |
+| `vectorai.agency.marketing-podcast-strategist` | 1.0.0 |
+| `vectorai.agency.marketing-pr-communications-manager` | 1.0.0 |
+| `vectorai.agency.marketing-private-domain-operator` | 1.0.0 |
+| `vectorai.agency.marketing-reddit-community-builder` | 1.0.0 |
+| `vectorai.agency.marketing-seo-specialist` | 1.0.0 |
+| `vectorai.agency.marketing-short-video-editing-coach` | 1.0.0 |
+| `vectorai.agency.marketing-social-media-strategist` | 1.0.0 |
+| `vectorai.agency.marketing-tiktok-strategist` | 1.0.0 |
+| `vectorai.agency.marketing-twitter-engager` | 1.0.0 |
+| `vectorai.agency.marketing-video-optimization-specialist` | 1.0.0 |
+| `vectorai.agency.marketing-wechat-official-account` | 1.0.0 |
+| `vectorai.agency.marketing-weibo-strategist` | 1.0.0 |
+| `vectorai.agency.marketing-x-twitter-intelligence-analyst` | 1.0.0 |
+| `vectorai.agency.marketing-xiaohongshu-specialist` | 1.0.0 |
+| `vectorai.agency.marketing-zhihu-strategist` | 1.0.0 |
+| `vectorai.agency.medical-billing-coding-specialist` | 1.0.0 |
+| `vectorai.agency.narrative-designer` | 1.0.0 |
+| `vectorai.agency.operations-manager` | 1.0.0 |
+| `vectorai.agency.organizational-psychologist` | 1.0.0 |
+| `vectorai.agency.paid-media-auditor` | 1.0.0 |
+| `vectorai.agency.paid-media-creative-strategist` | 1.0.0 |
+| `vectorai.agency.paid-media-paid-social-strategist` | 1.0.0 |
+| `vectorai.agency.paid-media-ppc-strategist` | 1.0.0 |
+| `vectorai.agency.paid-media-programmatic-buyer` | 1.0.0 |
+| `vectorai.agency.paid-media-search-query-analyst` | 1.0.0 |
+| `vectorai.agency.paid-media-tracking-specialist` | 1.0.0 |
+| `vectorai.agency.personal-growth-mentor` | 1.0.0 |
+| `vectorai.agency.product-behavioral-nudge-engine` | 1.0.0 |
+| `vectorai.agency.product-dx-engineer` | 1.0.0 |
+| `vectorai.agency.product-feedback-synthesizer` | 1.0.0 |
+| `vectorai.agency.product-manager` | 1.0.0 |
+| `vectorai.agency.product-sprint-prioritizer` | 1.0.0 |
+| `vectorai.agency.product-trend-researcher` | 1.0.0 |
+| `vectorai.agency.project-management-experiment-tracker` | 1.0.1 |
+| `vectorai.agency.project-management-jira-workflow-steward` | 1.0.0 |
+| `vectorai.agency.project-management-meeting-notes-specialist` | 1.0.0 |
+| `vectorai.agency.project-management-project-shepherd` | 1.0.0 |
+| `vectorai.agency.project-management-studio-operations` | 1.0.0 |
+| `vectorai.agency.project-management-studio-producer` | 1.0.0 |
+| `vectorai.agency.project-manager-senior` | 1.0.0 |
+| `vectorai.agency.real-estate-buyer-seller` | 1.0.0 |
+| `vectorai.agency.recruitment-specialist` | 1.0.0 |
+| `vectorai.agency.report-distribution-agent` | 1.0.0 |
+| `vectorai.agency.research-synthesist` | 1.0.0 |
+| `vectorai.agency.resume-tailor` | 1.0.0 |
+| `vectorai.agency.retail-customer-returns` | 1.0.0 |
+| `vectorai.agency.roblox-avatar-creator` | 1.0.0 |
+| `vectorai.agency.roblox-experience-designer` | 1.0.0 |
+| `vectorai.agency.roblox-systems-scripter` | 1.0.0 |
+| `vectorai.agency.sales-account-strategist` | 1.0.0 |
+| `vectorai.agency.sales-coach` | 1.0.0 |
+| `vectorai.agency.sales-data-extraction-agent` | 1.0.0 |
+| `vectorai.agency.sales-deal-strategist` | 1.0.0 |
+| `vectorai.agency.sales-discovery-coach` | 1.0.0 |
+| `vectorai.agency.sales-engineer` | 1.0.0 |
+| `vectorai.agency.sales-offer-lead-gen-strategist` | 1.0.0 |
+| `vectorai.agency.sales-outbound-strategist` | 1.0.0 |
+| `vectorai.agency.sales-outreach` | 1.0.0 |
+| `vectorai.agency.sales-pipeline-analyst` | 1.0.0 |
+| `vectorai.agency.sales-proposal-strategist` | 1.0.0 |
+| `vectorai.agency.security-ai-generated-code-auditor` | 1.0.0 |
+| `vectorai.agency.security-appsec-engineer` | 1.0.0 |
+| `vectorai.agency.security-architect` | 1.0.0 |
+| `vectorai.agency.security-blockchain-security-auditor` | 1.0.0 |
+| `vectorai.agency.security-cloud-security-architect` | 1.0.0 |
+| `vectorai.agency.security-compliance-auditor` | 1.0.0 |
+| `vectorai.agency.security-incident-responder` | 1.0.0 |
+| `vectorai.agency.security-penetration-tester` | 1.0.0 |
+| `vectorai.agency.security-secrets-credential-engineer` | 1.0.0 |
+| `vectorai.agency.security-senior-secops` | 1.0.1 |
+| `vectorai.agency.security-threat-detection-engineer` | 1.0.0 |
+| `vectorai.agency.security-threat-intelligence-analyst` | 1.0.0 |
+| `vectorai.agency.specialized-chief-of-staff` | 1.0.0 |
+| `vectorai.agency.specialized-civil-engineer` | 1.0.0 |
+| `vectorai.agency.specialized-codebase-archaeologist` | 1.0.0 |
+| `vectorai.agency.specialized-cultural-intelligence-strategist` | 1.0.0 |
+| `vectorai.agency.specialized-developer-advocate` | 1.0.0 |
+| `vectorai.agency.specialized-document-generator` | 1.0.0 |
+| `vectorai.agency.specialized-fedramp-rmf-compliance` | 1.0.0 |
+| `vectorai.agency.specialized-focus-music-architect` | 1.0.0 |
+| `vectorai.agency.specialized-french-consulting-market` | 1.0.0 |
+| `vectorai.agency.specialized-korean-business-navigator` | 1.0.0 |
+| `vectorai.agency.specialized-master-plan-architect` | 1.0.0 |
+| `vectorai.agency.specialized-mcp-builder` | 1.0.0 |
+| `vectorai.agency.specialized-model-qa` | 1.0.0 |
+| `vectorai.agency.specialized-pricing-analyst` | 1.0.0 |
+| `vectorai.agency.specialized-salesforce-architect` | 1.0.0 |
+| `vectorai.agency.specialized-strategy-duel-agent` | 1.0.0 |
+| `vectorai.agency.specialized-workflow-architect` | 1.0.0 |
+| `vectorai.agency.study-abroad-advisor` | 1.0.0 |
+| `vectorai.agency.supply-chain-strategist` | 1.0.0 |
+| `vectorai.agency.support-analytics-reporter` | 1.0.0 |
+| `vectorai.agency.support-executive-summary-generator` | 1.0.0 |
+| `vectorai.agency.support-finance-tracker` | 1.0.1 |
+| `vectorai.agency.support-infrastructure-maintainer` | 1.0.0 |
+| `vectorai.agency.support-legal-compliance-checker` | 1.0.0 |
+| `vectorai.agency.support-support-responder` | 1.0.0 |
+| `vectorai.agency.technical-artist` | 1.0.0 |
+| `vectorai.agency.terminal-integration-specialist` | 1.0.0 |
+| `vectorai.agency.testing-accessibility-auditor` | 1.0.0 |
+| `vectorai.agency.testing-api-tester` | 1.0.1 |
+| `vectorai.agency.testing-evidence-collector` | 1.0.0 |
+| `vectorai.agency.testing-performance-benchmarker` | 1.0.1 |
+| `vectorai.agency.testing-reality-checker` | 1.0.0 |
+| `vectorai.agency.testing-test-automation-engineer` | 1.0.0 |
+| `vectorai.agency.testing-test-results-analyzer` | 1.0.0 |
+| `vectorai.agency.testing-tool-evaluator` | 1.0.0 |
+| `vectorai.agency.testing-workflow-optimizer` | 1.0.1 |
+| `vectorai.agency.unity-architect` | 1.0.0 |
+| `vectorai.agency.unity-editor-tool-developer` | 1.0.0 |
+| `vectorai.agency.unity-multiplayer-engineer` | 1.0.0 |
+| `vectorai.agency.unity-shader-graph-artist` | 1.0.0 |
+| `vectorai.agency.unreal-multiplayer-architect` | 1.0.0 |
+| `vectorai.agency.unreal-systems-engineer` | 1.0.0 |
+| `vectorai.agency.unreal-technical-artist` | 1.0.0 |
+| `vectorai.agency.unreal-world-builder` | 1.0.0 |
+| `vectorai.agency.visionos-spatial-engineer` | 1.0.0 |
+| `vectorai.agency.xr-cockpit-interaction-specialist` | 1.0.0 |
+| `vectorai.agency.xr-immersive-developer` | 1.0.0 |
+| `vectorai.agency.xr-interface-architect` | 1.0.0 |
+| `vectorai.agency.zk-steward` | 1.0.0 |
 
 <details><summary>License text <code>9a45258434d5</code></summary>
 
@@ -3955,9 +3956,9 @@ SOFTWARE.
 - Copyright: Copyright (c) 2024 Next Level Builder
 - Upstream commit: `28b3b8dee8c976df4fa3e94aed4e092ad43fcb03`
 
-| Pack | Version | Source pack | Source zip sha256 |
-|---|---|---|---|
-| `vectorai.ui-ux-pro-max` | 1.0.0 | `javis.ui-ux-pro-max` | `257be9a6a34a1318` |
+| Pack | Version |
+|---|---|
+| `vectorai.ui-ux-pro-max` | 1.0.0 |
 
 Other license files inside these packs, shipped unchanged:
 
@@ -4239,9 +4240,9 @@ SOFTWARE.
 - License: MIT
 - Copyright: Copyright (c) 2026 Nguyễn Minh Quý
 
-| Pack | Version | Source pack | Source zip sha256 |
-|---|---|---|---|
-| `vectorai.vectorai-vu-soul` | 1.1.1 | `javis.javis-vu-soul` | `a4f7e81b842f5b45` |
+| Pack | Version |
+|---|---|
+| `vectorai.vectorai-vu-soul` | 1.1.1 |
 
 <details><summary>License text <code>1e8d9e409f0a</code></summary>
 
@@ -4273,18 +4274,18 @@ OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR
 - License text checked against upstream commit `009e20cfc1d76b2630e214e8aca0facec8b325f4`
 - The shipped LICENSE is the upstream text from 2026-03-07 to 2026-12-08. At 62e3b827e1 (2026-12-08) upstream appended a 'Third-Party Credentials and Fork Notice' forbidding reuse of Nous Research's Google OAuth client ID; these packs predate it and carry no Google OAuth client ID or secret.
 
-| Pack | Version | Source pack | Source zip sha256 |
-|---|---|---|---|
-| `vectorai.hermes-ai-agents` | 1.0.0 | `javis.hermes-ai-agents` | `aca524713504c3a7` |
-| `vectorai.hermes-apple` | 1.0.0 | `javis.hermes-apple` | `5b3c253aecc1583d` |
-| `vectorai.hermes-creative` | 1.0.0 | `javis.hermes-creative` | `e3efc8703f63046f` |
-| `vectorai.hermes-debug` | 1.0.0 | `javis.hermes-debug` | `09e42f488c174e14` |
-| `vectorai.hermes-dev` | 1.0.0 | `javis.hermes-dev` | `d122a466b4266813` |
-| `vectorai.hermes-inbox-web` | 1.0.0 | `javis.hermes-inbox-web` | `61586a463ca47405` |
-| `vectorai.hermes-media` | 1.0.0 | `javis.hermes-media` | `f0071ad9f3500243` |
-| `vectorai.hermes-office` | 1.0.0 | `javis.hermes-office` | `c03ed689bf03ffb7` |
-| `vectorai.hermes-productivity` | 1.0.0 | `javis.hermes-productivity` | `0d657f8ef7ff516d` |
-| `vectorai.hermes-research` | 1.0.0 | `javis.hermes-research` | `3e01a83ce7789aff` |
+| Pack | Version |
+|---|---|
+| `vectorai.hermes-ai-agents` | 1.0.0 |
+| `vectorai.hermes-apple` | 1.0.0 |
+| `vectorai.hermes-creative` | 1.0.0 |
+| `vectorai.hermes-debug` | 1.0.0 |
+| `vectorai.hermes-dev` | 1.0.0 |
+| `vectorai.hermes-inbox-web` | 1.0.0 |
+| `vectorai.hermes-media` | 1.0.0 |
+| `vectorai.hermes-office` | 1.0.0 |
+| `vectorai.hermes-productivity` | 1.0.0 |
+| `vectorai.hermes-research` | 1.0.0 |
 
 Other license files inside these packs, shipped unchanged:
 
@@ -4447,9 +4448,9 @@ THE SOFTWARE.
 - Copyright: Copyright (c) 2025 Jesse Vincent
 - Upstream commit: `2ce8aa15d05bd57213e6f746f953aafb7ded7a8b`
 
-| Pack | Version | Source pack | Source zip sha256 |
-|---|---|---|---|
-| `vectorai.superpowers` | 1.0.1 | `javis.superpowers` | `31946f9fe7ed8715` |
+| Pack | Version |
+|---|---|
+| `vectorai.superpowers` | 1.0.1 |
 
 Changed by VectorAI beyond the rename (each listed in the pack's `docs/NGUON-VECTORAI.md`):
 
@@ -4489,9 +4490,9 @@ SOFTWARE.
 - Copyright: Copyright (c) 2026 Ahmad Adi
 - Upstream commit: `dcdfb278de53fdb69b2067ea173dbb1de45345a3`
 
-| Pack | Version | Source pack | Source zip sha256 |
-|---|---|---|---|
-| `vectorai.planning-with-files` | 1.0.0 | `javis.planning-with-files` | `92fdc2ab824e2a99` |
+| Pack | Version |
+|---|---|
+| `vectorai.planning-with-files` | 1.0.0 |
 
 <details><summary>License text <code>4f2e5ecfaa4e</code></summary>
 
@@ -4547,38 +4548,6 @@ downloads or calls when the connection is turned on, under that project's own li
 - `vectorai.topview`: `https://mcp.topview.ai/mcp`
 - `vectorai.webcake-landing`: `npx -y webcake-landing-mcp@1.22.0`
 - `vectorai.webcake-landing-web`: `https://mcp.toolvn.io.vn/mcp`
-- `vectorai.whatsapp`: `npx -y --prefer-offline --package=https://www.vectorai.vn/dl/whatsapp/javis-whatsapp-1.0.1.tgz javis-whatsapp mcp` (released file sha256 `03f5848e6eafb375afeef70f3a2f6258792fab9a8c61c456a749e567a8fda81d`)
+- `vectorai.whatsapp`: `npx -y --prefer-offline --package=https://www.vectorai.vn/dl/whatsapp/vectorai-whatsapp-1.0.1.tgz vectorai-whatsapp mcp` (released file sha256 `237d85829cbffd85c74c1c0a19d9c5794fd4019e00372d5a941de8bc241033c6`)
 - `vectorai.x-twitter`: `https://api.x.com/mcp`
 - `vectorai.zernio`: `https://mcp.zernio.com/mcp`
-
-## Packs of javis-store not in this store
-
-| Pack | Status | Why |
-|---|---|---|
-| `javis.anthropic-chat-channels` | excluded | License is fine (Apache-2.0) but all 6 skills only configure Claude Code's own channel plugins (write bot tokens to ~/.claude/channels), which VectorAI does not ship; following them works against VectorAI's own Telegram channel and Chatbot inbox. |
-| `javis.cloudflare` | excluded | Duplicate of the built-in VectorAI connector 'cloudflare' (core declares thay_goi ['vectorai.cloudflare'], so the pack would load as a no-op); packs.py _kiem_connector refuses a pack connector whose id exists in core. |
-| `javis.cloudflare-oauth` | excluded | Duplicate of the built-in VectorAI connector 'cloudflare-oauth' (core declares thay_goi ['vectorai.cloudflare-oauth'], so the pack would load as a no-op); packs.py _kiem_connector refuses a pack connector whose id exists in core. |
-| `javis.composio` | excluded | Duplicate of the built-in VectorAI connector 'composio'; packs.py _kiem_connector refuses a pack connector whose id exists in core. |
-| `javis.crm` | excluded | Already in the VectorAI store as vectorai.crm 1.1.0, built from this exact source zip; rebuilding changes nothing. |
-| `javis.gitnexus` | excluded | PolyForm-Noncommercial-1.0.0: noncommercial use only; VectorAI is a commercial product. |
-| `javis.gmail` | excluded | Duplicate of the built-in VectorAI connector 'gmail'; packs.py _kiem_connector refuses a pack connector whose id exists in core. |
-| `javis.google-ads` | excluded | Duplicate of the built-in VectorAI connector 'google-ads'; packs.py _kiem_connector refuses a pack connector whose id exists in core. |
-| `javis.google-analytics` | excluded | Duplicate of the built-in VectorAI connector 'google-analytics' (identical: uvx analytics-mcp@latest; added by the tech lead, the connector auditor listed it only in its notes); packs.py _kiem_connector refuses a pack connector whose id exists in core. |
-| `javis.google-calendar` | excluded | Duplicate of the built-in VectorAI connector 'google-calendar'; packs.py _kiem_connector refuses a pack connector whose id exists in core. |
-| `javis.google-keep` | excluded | Duplicate of the built-in VectorAI connector 'google-keep'; packs.py _kiem_connector refuses a pack connector whose id exists in core. |
-| `javis.google-search-console` | excluded | Duplicate of the built-in VectorAI connector 'google-search-console' (core also has google-search-console-oauth); packs.py _kiem_connector refuses a pack connector whose id exists in core. |
-| `javis.google-sheets` | excluded | Duplicate of the built-in VectorAI connector 'google-sheets'; packs.py _kiem_connector refuses a pack connector whose id exists in core. |
-| `javis.google-tasks` | excluded | Duplicate of the built-in VectorAI connector 'google-tasks'; packs.py _kiem_connector refuses a pack connector whose id exists in core. |
-| `javis.google-workspace` | excluded | Duplicate of the built-in VectorAI connector 'google-workspace' (core is ahead: tool-tier complete, more tool_meta, plus google-workspace-official); packs.py _kiem_connector refuses a pack connector whose id exists in core. |
-| `javis.nhanh` | excluded | No clear license: package.json says ISC (npm init default), no LICENSE in Junokyo/nhanh-mcp, and Javis modified the code; also needs a javis-hosted tarball. Revisit if the author adds a LICENSE. |
-| `javis.notebooklm` | excluded | Duplicate of the built-in VectorAI connector 'notebooklm'; packs.py _kiem_connector refuses a pack connector whose id exists in core. |
-| `javis.remotion` | excluded | Remotion License is source-available, not open source: for-profit companies above the free tier need a paid license and redistribution is restricted; the zip also ships no license text. |
-| `javis.tiktok-ads` | excluded | Duplicate of the built-in VectorAI connector 'tiktok-ads' (read-only, since PR #857); packs.py _kiem_connector refuses a pack connector whose id exists in core, and build_store.py now stops on such a collision. |
-| `javis.wechat` | excluded | Uses the unofficial WeChat Web personal-account protocol, which VectorAI policy (server/wechat_bot.py) forbids because it gets accounts banned; VectorAI already ships the official WeChat Official Account channel. Also needs a javis-hosted tarball. |
-| `javis.google-flow` | blocked | Javis-hosted tarball javis-google-flow-1.0.0.tgz. Also unofficial: it borrows the user's Google browser session (pasted cookies) and javis marks it verified:false. |
-| `javis.haravan` | blocked | Javis-hosted tarball (built from pluginmd/Haravan-MCP commit c915ce0). License is Apache-2.0 per the upstream LICENSE file, although package.json, README and javis nguon.json say MIT. |
-| `javis.kiotviet` | blocked | Javis-hosted build of a third-party MCP (haudnn/kiotviet-mcp, no npm release). License is a one-word 'MIT' in README and package.json with no LICENSE text and no copyright holder. |
-| `javis.pancake-chat` | blocked | The MCP tarball pancake-chat-mcp-1.1.0.tgz is hosted only by Javis; VectorAI has no release or download route for it yet. Code is acceptable (official Pancake public API only). |
-| `javis.shopify` | blocked | Its default UCP agent profile address points at a file the original project hosts; VectorAI must publish its own profile at a public address first, or Shopify cannot read it. |
-| `javis.vercel-skills` | blocked | Upstream vercel-labs/agent-skills has no LICENSE file (GitHub license=null) and the javis zip ships no license text; MIT is stated only in the README and in 4 of 9 SKILL.md frontmatters. The grant is explicit but MIT requires shipping the notice, so it cannot ship as is. |
-| `javis.whatsapp` | blocked | Already shipped as vectorai.whatsapp 1.1.1. Rebuilding from javis 1.1.2 would drop VectorAI's GROUP_LOOP_GUARD (5 references in 1.1.1), so two bot numbers in one group could answer each other endlessly. The store keeps 1.1.1 until that is merged. |

@@ -10,11 +10,11 @@
   "args": [
     "-y",
     "--prefer-offline",
-    "--package=https://www.vectorai.vn/dl/whatsapp/javis-whatsapp-1.0.1.tgz",
-    "javis-whatsapp",
+    "--package=https://www.vectorai.vn/dl/whatsapp/vectorai-whatsapp-1.0.1.tgz",
+    "vectorai-whatsapp",
     "mcp"
   ],
-  "ngoai_le_ban_chinh_thuc": "Kho tự viết (mcp-nguon/javis-whatsapp) vì WhatsApp cá nhân không có API chính thức. Ghim đúng một bản tệp trong mcp/ (tệp không bao giờ bị ghi đè, nên --prefer-offline) và cả cây thư viện qua npm-shrinkwrap.json, vì thư viện Baileys bên dưới không chính thức và đã từng có bản giả mạo lấy trộm phiên WhatsApp trên npm (lotusbail, 12/2025). Lên bản Baileys mới là ra bản javis-whatsapp mới sau khi đọc lại thay đổi.",
+  "ngoai_le_ban_chinh_thuc": "Gói tự viết của VectorAI Store vì WhatsApp cá nhân không có API chính thức. Ghim đúng một bản tệp trong mcp/ (tệp không bao giờ bị ghi đè, nên --prefer-offline) và cả cây thư viện qua npm-shrinkwrap.json, vì thư viện Baileys bên dưới không chính thức và đã từng có bản giả mạo lấy trộm phiên WhatsApp trên npm (lotusbail, 12/2025). Lên bản Baileys mới là ra bản vectorai-whatsapp mới sau khi đọc lại thay đổi.",
   "requires": {
     "node": ">=20"
   },
@@ -25,8 +25,8 @@
       "args": [
         "-y",
         "--prefer-offline",
-        "--package=https://www.vectorai.vn/dl/whatsapp/javis-whatsapp-1.0.1.tgz",
-        "javis-whatsapp",
+        "--package=https://www.vectorai.vn/dl/whatsapp/vectorai-whatsapp-1.0.1.tgz",
+        "vectorai-whatsapp",
         "login",
         "--json"
       ],

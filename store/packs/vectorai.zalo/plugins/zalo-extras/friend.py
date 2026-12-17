@@ -5,10 +5,10 @@ cầu của người dùng, đừng tạo ra một tính năng fix cứng". Nên
 vào nhóm thì tự kết bạn", không tự nhận mọi lời mời). Ai được dùng tới đâu là việc của mức quyền chung của VectorAI: tool đọc chạy ở
 mọi mức, tool hành động là `min_mode: full` như `zalo_send_message`, vì lời mời đã gửi đi thì người kia thấy ngay dưới tên chủ.
 
-Cùng cách với phần nhóm (`group.py`): gọi lại chính CLI `javis-zalo` bằng phiên đã quét QR (`server/zalo_cli.py` của lõi), không đăng
+Cùng cách với phần nhóm (`group.py`): gọi lại chính CLI `vectorai-zalo` bằng phiên đã quét QR (`server/zalo_cli.py` của lõi), không đăng
 nhập lần hai, không gọi đi đâu ngoài Zalo. Lệnh dùng: `friend find`, `friend find-username`, `friend find-phones`,
 `friend search`, `friend request-status`, `friend recommendations`, `friend sent-requests`, `friend add`, `friend accept`,
-`friend reject`, `friend undo-request` (src/commands/friend.js của javis-zalo).
+`friend reject`, `friend undo-request` (src/commands/friend.js của vectorai-zalo).
 
 Gói 1.3.0 (chủ dự án 14/10/2026: làm nốt các lệnh kết bạn thành công cụ) thêm: tìm theo TÊN trong danh sách bạn bè, xem lời mời
 đang chờ mình duyệt và lời mời mình đã gửi, rút lại lời mời, tra nhiều số điện thoại một lượt. Tìm người LẠ theo tên thì Zalo
@@ -214,7 +214,7 @@ async def _search_friends(args, ctx):
         p = _nguoi(u)
         if p["user_id"]:
             u = u if isinstance(u, dict) else {}
-            # Tự chấm ở đây, không chờ javis-zalo: CLI cũ (trước 1.15.0) không trả `match`. CLI đã lọc nên ai cũng khớp ít
+            # Tự chấm ở đây, không chờ vectorai-zalo: CLI cũ (trước 1.15.0) không trả `match`. CLI đã lọc nên ai cũng khớp ít
             # nhất một mẩu; "partial" là chốt chặn khi cách chuẩn hoá hai bên lệch nhau.
             p["match"] = name_match(name, u.get("displayName"), u.get("zaloName"), p["name"]) or "partial"
             ds.append(p)

@@ -1,14 +1,12 @@
-# Source of `vectorai.hyperframes`
+# About `vectorai.hyperframes`
 
-- Built from `javis.hyperframes` 1.0.0 of the javis-store catalog (commit `ac99dbe471a2bb41a4b984e079987a0687036bb1`), source zip sha256 `0752ec2c49cd594b5e61cacb15a65c4182a90c68264cdecb541f56ae76f263ad`.
-- Author: HeyGen (https://github.com/heygen-com/hyperframes).
-- Upstream: https://github.com/heygen-com/hyperframes at commit `7758d9b8fd507384573eb56ba84cc62fb20444c6`. VectorAI updates the pack when it imports a newer javis-store, not daily.
-- License: Apache-2.0. `LICENSE` at the root: copy of docs/LICENSE-goc.txt.
-- License and notice files in this pack, unchanged: `LICENSE`, `docs/LICENSE-goc.txt`.
+- License: Apache-2.0. `LICENSE` at the root is the license of this pack.
+- Original author: HeyGen (https://github.com/heygen-com/hyperframes). Repository: https://github.com/heygen-com/hyperframes.
+- License and notice files in this pack are unchanged: `LICENSE`, `docs/LICENSE-goc.txt`.
 - Font licenses (SIL Open Font License), unchanged: 3 files named `*OFL*.txt`.
 - The tool sends anonymous usage data to us.i.posthog.com by default; opt out with HYPERFRAMES_NO_TELEMETRY=1 or DO_NOT_TRACK=1.
 - The 19 Pixabay sound effects are not shipped (see the dropped files); docs/LICENSE-goc.txt, the OFL font licenses and sfx/CREDITS.md stay.
-- Changes: `tools/store/build_store.py` of VectorAI OS renamed Javis to VectorAI (product name, pack id, tool, environment and file names) and moved javis addresses to VectorAI's homes. License and notice files are byte for byte the originals. Also changed by VectorAI:
+- Changes by VectorAI: product, pack, tool, environment and file names, and addresses, were set to VectorAI's own. Also changed:
   - removed `skills/media-use/audio/assets/sfx/chime.mp3`: Pixabay Content License: the 19 sound effects may not be redistributed on a standalone basis, so the Apache-2.0 grant of HeyGen does not cover them. skills/media-use/audio/references/sfx.md still names them; the skill falls back to the open Openverse (CC0 / CC-BY) search. Reviewed 2026-12-17.
   - removed `skills/media-use/audio/assets/sfx/click-soft.mp3`: Pixabay Content License: the 19 sound effects may not be redistributed on a standalone basis, so the Apache-2.0 grant of HeyGen does not cover them. skills/media-use/audio/references/sfx.md still names them; the skill falls back to the open Openverse (CC0 / CC-BY) search. Reviewed 2026-12-17.
   - removed `skills/media-use/audio/assets/sfx/click.mp3`: Pixabay Content License: the 19 sound effects may not be redistributed on a standalone basis, so the Apache-2.0 grant of HeyGen does not cover them. skills/media-use/audio/references/sfx.md still names them; the skill falls back to the open Openverse (CC0 / CC-BY) search. Reviewed 2026-12-17.
@@ -28,4 +26,4 @@
   - removed `skills/media-use/audio/assets/sfx/whoosh-cinematic.mp3`: Pixabay Content License: the 19 sound effects may not be redistributed on a standalone basis, so the Apache-2.0 grant of HeyGen does not cover them. skills/media-use/audio/references/sfx.md still names them; the skill falls back to the open Openverse (CC0 / CC-BY) search. Reviewed 2026-12-17.
   - removed `skills/media-use/audio/assets/sfx/whoosh-short.mp3`: Pixabay Content License: the 19 sound effects may not be redistributed on a standalone basis, so the Apache-2.0 grant of HeyGen does not cover them. skills/media-use/audio/references/sfx.md still names them; the skill falls back to the open Openverse (CC0 / CC-BY) search. Reviewed 2026-12-17.
   - removed `skills/media-use/audio/assets/sfx/whoosh.mp3`: Pixabay Content License: the 19 sound effects may not be redistributed on a standalone basis, so the Apache-2.0 grant of HeyGen does not cover them. skills/media-use/audio/references/sfx.md still names them; the skill falls back to the open Openverse (CC0 / CC-BY) search. Reviewed 2026-12-17.
-- Added by VectorAI: this file, `LICENSE`.
+

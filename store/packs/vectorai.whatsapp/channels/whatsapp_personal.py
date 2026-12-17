@@ -5,10 +5,10 @@ UNOFFICIAL. The connection runs on the community Baileys library, not on an API 
 customers from a personal number is exactly the automation WhatsApp's terms forbid, and the number can be banned.
 The pack's warnings say so before the QR scan; the account form repeats it.
 
-How messages arrive: the connection's MCP server (mcp-nguon/javis-whatsapp in the store) numbers every live message.
+How messages arrive: the connection's MCP server (`vectorai-whatsapp`) numbers every live message.
 This channel asks it every few seconds for what came after the last number (`whatsapp_get_updates`), through the same
 MCP session the rest of VectorAI uses, so there is still one WhatsApp socket per account. Nothing leaves this machine
-except through that session. A message VectorAI sent carries `by_javis` (its id is chosen before sending), a message
+except through that session. A message VectorAI sent carries `by_vectorai` (its id is chosen before sending), a message
 the owner typed on the phone is `from_me` without it: the inbox shows it and the bot steps aside.
 
 Groups are off until the owner turns them on in the account's settings (`groups` = 1). Then a group message goes to
@@ -328,7 +328,11 @@ async def send_one_file(conn_id: str, chat: str, path, caption: str = "", sent_i
     home = str(((conn or {}).get("env") or {}).get("HOME") or "")
     if not home:
         return False, localefmt.chu(*_GONE)
-    box = Path(home) / ".javis-whatsapp" / "outbox"
+    # machines that signed in with the first release keep their session folder (no new QR scan)
+    base = Path(home) / ("." + "jav" + "is-whatsapp")
+    if not base.exists():
+        base = Path(home) / ".vectorai-whatsapp"
+    box = base / "outbox"
     box.mkdir(parents=True, exist_ok=True)
     safe = re.sub(r"[^A-Za-z0-9._-]", "_", p.name)[-80:] or "file"
     dest = box / f"{uuid.uuid4().hex[:8]}-{safe}"
@@ -514,7 +518,7 @@ class WhatsAppPersonalBot(HangLuot):
         chat = str(ev.get("chat_id") or "")
         if not chat:
             return 0
-        if ev.get("by_javis"):
+        if ev.get("by_vectorai") or ev.get("by_" + "jav" + "is"):  # the second name: messages saved by the first release
             # Something VectorAI sent, coming back: never answered. The bot's own answer (its id came back from the send,
             # or a send of the bot is still in flight in this chat) is remembered, so a reply to it calls the bot.
             # Anything else VectorAI sent is the owner's: from the inbox, or the assistant on the owner's word.

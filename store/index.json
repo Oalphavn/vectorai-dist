@@ -1,7 +1,7 @@
 {
   "format": "vectorai-pack-index",
   "format_version": 1,
-  "updated": "2026-12-14",
+  "updated": "2026-12-17",
   "store": {
     "name": "Kho VectorAI",
     "url": "https://github.com/Oalphavn/vectorai-dist/tree/main/store"
@@ -19,7 +19,7 @@
         "vi": "Sổ khách hàng đặt lên trang Hội thoại: khách từ Telegram, Zalo Bot, Zalo cá nhân; hồ sơ và lịch sử từng người, gắn tag, ghi chú, khách chờ trả lời, thống kê, xuất Excel. Kèm trợ lý CSKH và quy trình rà soát mỗi ngày.",
         "en": "A customer book on top of the Conversations page: customers from Telegram, Zalo Bot and personal Zalo; per-person profile and history, tags, notes, unanswered queue, stats, Excel export. Ships a support agent and a daily review workflow."
       },
-      "version": "1.1.0",
+      "version": "1.1.1",
       "author": {
         "name": "VectorAI Store"
       },
@@ -30,15 +30,15 @@
       },
       "tier": "code",
       "verified": true,
-      "updated": "2026-11-02",
+      "updated": "2026-12-17",
       "homepage": "https://github.com/Oalphavn/vectorai-dist/tree/main/store/packs/vectorai.crm",
       "replaces": [
         "vectorai.khach-hang-crm"
       ],
       "download": {
-        "url": "dist/vectorai-crm-1.1.0.zip",
-        "sha256": "1dfe1166786fc64692e3ea91bdc8dd1c402ca869683c064d708e86eb6ff89a3a",
-        "size": 14922
+        "url": "dist/vectorai-crm-1.1.1.zip",
+        "sha256": "2dfc9792725ea4687e55344dca721c2976825c4fa48093de8ceebed3a8e93666",
+        "size": 15084
       },
       "icon": "packs/vectorai.crm/assets/crm.png",
       "license": "MIT",
@@ -77,8 +77,8 @@
       "icon": "packs/vectorai.zalo/assets/zalo.png",
       "download": {
         "url": "dist/vectorai-zalo-2.1.0.zip",
-        "sha256": "1050214f8e42b7c7eeae046e99d36945444b8e289eafa3e204b9a206f3b1a055",
-        "size": 48401
+        "sha256": "65e1da9268678bc594904573cd86c858a4a02cd8007a6a24d20e64ed9ce57e9c",
+        "size": 48150
       },
       "recommended": true
     },
@@ -93,7 +93,7 @@
         "vi": "KHÔNG chính thức (thư viện Baileys): WhatsApp có thể khoá số, nên dùng số phụ và đọc cảnh báo trước khi cài. Đăng nhập WhatsApp cá nhân bằng mã QR: khách nhắn vào Hộp thư của VectorAI, bot trả lời bằng số của bạn, bạn tiếp quản khi cần. Gửi nhiều hay nhắn người lạ càng dễ bị khoá.",
         "en": "UNOFFICIAL (Baileys library): WhatsApp may ban the number, so use a spare one and read the warnings before installing. Sign in to personal WhatsApp by QR code: customers land in the VectorAI inbox, a bot answers from your number, you take over. Sending a lot or to strangers raises the ban risk."
       },
-      "version": "1.1.1",
+      "version": "1.1.2",
       "author": {
         "name": "VectorAI Store"
       },
@@ -104,7 +104,7 @@
       },
       "tier": "code",
       "verified": true,
-      "updated": "2026-12-09",
+      "updated": "2026-12-17",
       "homepage": "https://github.com/Oalphavn/vectorai-dist/blob/main/store/huong-dan/whatsapp-ca-nhan.md",
       "provides": {
         "connectors": [
@@ -118,9 +118,9 @@
         ]
       },
       "download": {
-        "url": "dist/vectorai-whatsapp-1.1.1.zip",
-        "sha256": "93e9722d666ffe461e57134f49f8933024265d5f13ae2149a4c7c072410ff282",
-        "size": 37754
+        "url": "dist/vectorai-whatsapp-1.1.2.zip",
+        "sha256": "bdef0c2ef60f39ee82f2e2284cb22b3c0307ec39a19e34b36349413c8f794ae5",
+        "size": 37942
       },
       "icon": "packs/vectorai.whatsapp/assets/whatsapp.png",
       "license": "MIT",
@@ -153,8 +153,8 @@
       "updated": "2026-11-02",
       "download": {
         "url": "dist/vectorai-pricing-1.1.0.zip",
-        "sha256": "26787a8c7418039da47b85b96fb26404dbb24c35e7c3050b8a08d25b82a54db8",
-        "size": 6719
+        "sha256": "253b335aa14f44e5ccf42e94128ee7b154d0b14d79731320e3dd161a20feed62",
+        "size": 6407
       },
       "recommended": true
     },
@@ -191,8 +191,8 @@
       "icon": "packs/vectorai.pancake-pos/assets/pancake-pos.png",
       "download": {
         "url": "dist/vectorai-pancake-pos-1.0.0.zip",
-        "sha256": "e7b96326fc96069aa82c963ba98f6dff853278047ad1350b04e71ca177b31904",
-        "size": 10273
+        "sha256": "e1e3ad7ac1b8829d09637864ec11f33fe9821f82565da11f35159c03eb20d16d",
+        "size": 9991
       },
       "recommended": true
     },
@@ -229,8 +229,8 @@
       "icon": "packs/vectorai.sapo/assets/sapo.png",
       "download": {
         "url": "dist/vectorai-sapo-1.0.1.zip",
-        "sha256": "8120deda314e718a34c06a7396d602dcb90d992440aede7dfcaad0fd0b46bdef",
-        "size": 35158
+        "sha256": "92b3a042edcf02beeb39b710575feeb9216c03af1f6c494b84876d4c0b014d78",
+        "size": 34883
       },
       "recommended": true
     },
@@ -270,8 +270,8 @@
       "icon": "packs/vectorai.shopee-chat/assets/shopee-chat.png",
       "download": {
         "url": "dist/vectorai-shopee-chat-1.0.1.zip",
-        "sha256": "f86ef874d0f9bffa1619a3daa493f703876c3775112319bc67392da458010d70",
-        "size": 32481
+        "sha256": "d05623113bb7e9e6ec717c75efaad3a0d9d0900d5edf775deef0c903f2d65394",
+        "size": 32198
       },
       "recommended": true
     },
@@ -311,8 +311,8 @@
       "icon": "packs/vectorai.tiktok-shop-chat/assets/tiktok-shop-chat.webp",
       "download": {
         "url": "dist/vectorai-tiktok-shop-chat-1.0.0.zip",
-        "sha256": "d60f21fc861d25d177df39bf98b3f04186b0bbf221f3ba4f215279db117f7711",
-        "size": 27903
+        "sha256": "613f1c2a369f13b62d6cc6ab17207140a32df5599f8666287a01362f9e6147b5",
+        "size": 27620
       },
       "recommended": true
     },
@@ -349,8 +349,8 @@
       "icon": "packs/vectorai.tts-dropship/assets/tts-dropship.png",
       "download": {
         "url": "dist/vectorai-tts-dropship-1.1.2.zip",
-        "sha256": "b80e7e12c7a96cdacce6f9c869f168efdc2d4ffff5ef1fb8b98d517bea7a9619",
-        "size": 67337
+        "sha256": "64cc1310157c1bdd5c965410c01f2a3b4975f9dd9c7ebd3ed080ce9963cb6f81",
+        "size": 67052
       },
       "recommended": true
     },
@@ -386,8 +386,8 @@
       "updated": "2026-12-01",
       "download": {
         "url": "dist/vectorai-vectorai-vu-soul-1.1.1.zip",
-        "sha256": "cf282d563ec9747825128ebd84c285945bfc6c4a7df1931c4fe26daa1d00f73f",
-        "size": 9802
+        "sha256": "876263be33d56c3d383ba763aed35341d72ba22c8e9c8699ec6c9382042a9ccd",
+        "size": 9539
       },
       "recommended": true
     },
@@ -431,8 +431,8 @@
       "updated": "2026-11-02",
       "download": {
         "url": "dist/vectorai-digital-products-1.1.0.zip",
-        "sha256": "70caf45e6941cabf1d6985d372931388485bfdf51b52a8767a11625fd5e1e9cb",
-        "size": 10952
+        "sha256": "758954de7056d4c16760f4efa34e0d7aba603ef9fb3f956d4529009233b98be6",
+        "size": 10639
       },
       "recommended": true
     },
@@ -469,8 +469,8 @@
       "icon": "packs/vectorai.meta-ads-graph/assets/meta-ads.webp",
       "download": {
         "url": "dist/vectorai-meta-ads-graph-1.0.1.zip",
-        "sha256": "30839c90e2bf7c493d3719f8fe1445aa87a7e29e0d68fc52159bd46af077af2b",
-        "size": 20034
+        "sha256": "2cf8ac0e3c98730d88e10419fa8b9acd0422a440850dbdb679f1c14ad352c3e8",
+        "size": 19750
       },
       "recommended": true
     },
@@ -513,8 +513,8 @@
       "updated": "2026-11-02",
       "download": {
         "url": "dist/vectorai-ads-analytics-1.1.0.zip",
-        "sha256": "9d55c74e65d8765909079b0a2eeae94d15da5acdccd57407d4625800de411db4",
-        "size": 9640
+        "sha256": "21dea59fa46a2ed5f3524b50b5d22a7eacf45a79c8db560e69743992d58efdb4",
+        "size": 9327
       },
       "recommended": true
     },
@@ -553,8 +553,8 @@
       "updated": "2026-11-12",
       "download": {
         "url": "dist/vectorai-facebook-monitor-1.1.0.zip",
-        "sha256": "0f56c50f9cdadd3fa16c1295744d15ea43d3e604d1620d3fcb5fc4b255909d6f",
-        "size": 22908
+        "sha256": "9351b45dde32bdea8eb92e4382b3b6acab20873619163ee67d24a2b00e74769b",
+        "size": 22626
       },
       "recommended": true
     },
@@ -591,8 +591,8 @@
       "icon": "packs/vectorai.google-merchant-center/assets/google-merchant-center.png",
       "download": {
         "url": "dist/vectorai-google-merchant-center-1.0.0.zip",
-        "sha256": "f89bf19b5b6da6dfce5bb1d8c1d6a4863d7f9e0e3103ba21c927a1c96ec6351d",
-        "size": 16403
+        "sha256": "7038a3c79dc9f88fabd5d08fd77795ac6d02d5c6dc21b3c726d1af39bf89a526",
+        "size": 16122
       },
       "recommended": true
     },
@@ -629,8 +629,8 @@
       "icon": "packs/vectorai.google-tag-manager/assets/google-tag-manager.png",
       "download": {
         "url": "dist/vectorai-google-tag-manager-1.0.0.zip",
-        "sha256": "d8501dc73182f52b06f858274ff9cfc5dbca16cd2239ced4208543168c2ee2b4",
-        "size": 12579
+        "sha256": "af9d54f9e39782c3af7f0c73c8b0d440ad7390d46d87130f28ef636b8932823b",
+        "size": 12298
       },
       "recommended": true
     },
@@ -674,8 +674,8 @@
       "updated": "2026-11-02",
       "download": {
         "url": "dist/vectorai-content-social-1.1.0.zip",
-        "sha256": "99b833df19a76035e168fc247765786865221eedf02f737c6a2614dc986bd601",
-        "size": 10641
+        "sha256": "9641ea04524a0f039b9920271a860cf9f7f98160379788dd99f1737a3d704906",
+        "size": 10329
       },
       "recommended": true
     },
@@ -712,8 +712,8 @@
       "icon": "packs/vectorai.tiktok-social/assets/tiktok.webp",
       "download": {
         "url": "dist/vectorai-tiktok-social-1.0.0.zip",
-        "sha256": "ac84fd3ca300ae25d60ad3d99bf91e31af2bfceed822ab948fc70d2480c3ada6",
-        "size": 11240
+        "sha256": "758129370173045767edaac37491cd9f07bdc446829e976f30e79d6e3fb98251",
+        "size": 10956
       },
       "recommended": true
     },
@@ -756,8 +756,8 @@
       "icon": "packs/vectorai.zernio/assets/zernio.png",
       "download": {
         "url": "dist/vectorai-zernio-1.3.0.zip",
-        "sha256": "973ef8ed272067dfc5dc6cd6f72abe805fc94e30fcb038b170cdc0dca41c1d4e",
-        "size": 33020
+        "sha256": "9fe91b780ac9a4d02cc1353a62724181b532da05163c0f244bfa755a3f875760",
+        "size": 32752
       },
       "recommended": true
     },
@@ -794,8 +794,8 @@
       "icon": "packs/vectorai.x-twitter/assets/x.png",
       "download": {
         "url": "dist/vectorai-x-twitter-1.0.0.zip",
-        "sha256": "7c67a09c3e19b7c38c414a87003f19e7d770f59d44d50a2f50ea9fb9ebe39205",
-        "size": 277265
+        "sha256": "6c2bb14c6b619273be8d698c2a88da42cf406a0ef8cdc9ac81e1177691503a29",
+        "size": 276983
       },
       "recommended": true
     },
@@ -838,8 +838,8 @@
       "updated": "2026-11-02",
       "download": {
         "url": "dist/vectorai-email-funnel-1.1.0.zip",
-        "sha256": "c84c6e9fcec1ce186cfbe533fd0b11f8943dcb9636f18d3e413ba44257d0f5b0",
-        "size": 9370
+        "sha256": "6fceaebc07c1d09659d3001175f3c66af98d4ae869a538a85afce65e77426704",
+        "size": 9060
       },
       "recommended": true
     },
@@ -876,8 +876,8 @@
       "icon": "packs/vectorai.resend/assets/resend.png",
       "download": {
         "url": "dist/vectorai-resend-1.0.0.zip",
-        "sha256": "41b135eace6f881b07a430277f6d2e700b081db60fb28a0af52e333fd67e80f5",
-        "size": 15845
+        "sha256": "1d658a68b3ed1264368b367d1b0f1ff2efef7b07ec4b12322dcab101cddf92d0",
+        "size": 15563
       },
       "recommended": true
     },
@@ -914,8 +914,8 @@
       "icon": "packs/vectorai.systeme-io/assets/systeme-io.png",
       "download": {
         "url": "dist/vectorai-systeme-io-1.0.0.zip",
-        "sha256": "bbae134a647ef92bbbf89fac25c8360536bc9f5a767f39f3ce2d35e2cb36f73b",
-        "size": 14132
+        "sha256": "b38d131079e966a7144a065eebd4c3f78aa15ea60e118d13e1c897793951427e",
+        "size": 13849
       },
       "recommended": true
     },
@@ -952,8 +952,8 @@
       "icon": "packs/vectorai.mineflow/assets/mineflow.png",
       "download": {
         "url": "dist/vectorai-mineflow-1.0.1.zip",
-        "sha256": "8262e1ea59e9470c26e944769511427f7ac965f1896353daa28f9a5d79b6e91c",
-        "size": 55940
+        "sha256": "24a58496e61aa3870541252072114237f0f6bdd538c263061e0af2d96fc57393",
+        "size": 55657
       },
       "recommended": true
     },
@@ -990,8 +990,8 @@
       "icon": "packs/vectorai.webcake-landing/assets/webcake.jpg",
       "download": {
         "url": "dist/vectorai-webcake-landing-1.0.1.zip",
-        "sha256": "4654d9b03f8540bed485f7ea2376a593471f9fa30c053feed20581cd43eaea1c",
-        "size": 11856
+        "sha256": "8018f576e853ba87e4e5f857e36fdead2394e524ff12bc9c64cf43a5dd54c371",
+        "size": 11572
       },
       "recommended": true
     },
@@ -1028,8 +1028,8 @@
       "icon": "packs/vectorai.webcake-landing-web/assets/webcake.jpg",
       "download": {
         "url": "dist/vectorai-webcake-landing-web-1.0.0.zip",
-        "sha256": "97c746d2fb1199c48d39467e07d0591d0a592a348e14a8ec1a7bbdd0a54ea6ce",
-        "size": 11952
+        "sha256": "3f91bfe4b9f4d078aaed8359e8be0dbc3a1c9ff9516367dc2a26b156bca3856f",
+        "size": 11666
       },
       "recommended": true
     },
@@ -1066,8 +1066,8 @@
       "icon": "packs/vectorai.capcut/assets/capcut.png",
       "download": {
         "url": "dist/vectorai-capcut-1.0.0.zip",
-        "sha256": "9fa31cd1cc84f9877e0f8c6bdd525b30fc290fd1726d2c0da2392556e4fc81a8",
-        "size": 10434
+        "sha256": "90934d88040f6d4d8cd3324749e5333e0b297fd6ab9f10f3f13d3632a88ee54d",
+        "size": 10152
       },
       "recommended": true
     },
@@ -1104,8 +1104,8 @@
       "icon": "packs/vectorai.higgsfield/assets/higgsfield.png",
       "download": {
         "url": "dist/vectorai-higgsfield-1.0.0.zip",
-        "sha256": "56d71f5ef99e87fc2259be519ee2156fa2c7455ea3634b2d76ada973cac67600",
-        "size": 93399
+        "sha256": "8a209a4e734be92fef372bb507325ade8e2d2ce93faa44dcf720ce5f45e4dec2",
+        "size": 93116
       },
       "recommended": true
     },
@@ -1142,8 +1142,8 @@
       "icon": "packs/vectorai.topview/assets/topview.webp",
       "download": {
         "url": "dist/vectorai-topview-1.0.0.zip",
-        "sha256": "5e0e3bb91be6893ce1f927745dc8176d7296e0af5c09759afcbc94605d9ea78e",
-        "size": 10903
+        "sha256": "33754a41ccade08c33788bd77fe6a0a9cf63512811a73b79e2974218a54f9806",
+        "size": 10620
       },
       "recommended": true
     },
@@ -1181,8 +1181,8 @@
       "updated": "2026-11-02",
       "download": {
         "url": "dist/vectorai-everyday-assistants-1.1.0.zip",
-        "sha256": "2cdab9ed624d6ae27e362c69a0cb7c175713389f31697ce8be09e11f15b1df27",
-        "size": 6760
+        "sha256": "cc3df3d6b1492703a96e925bb3f6e7a611bc6fc66d0245fc2c3182b3112a8fb3",
+        "size": 6446
       },
       "recommended": true
     },
@@ -1220,8 +1220,8 @@
       "updated": "2026-11-02",
       "download": {
         "url": "dist/vectorai-research-assistants-1.1.0.zip",
-        "sha256": "8734c8b1a2f5192cd99f7aa06c161c2dd27c737e7d9e3932b30a91dabd7a3efd",
-        "size": 6808
+        "sha256": "85d23102474175f86d94acb353dc5604dfcd62d4a01636f920f25352ca872acf",
+        "size": 6495
       },
       "recommended": true
     },
@@ -1269,8 +1269,8 @@
       "updated": "2026-10-21",
       "download": {
         "url": "dist/vectorai-founder-1.0.0.zip",
-        "sha256": "40c3bfdfeddccb61108aeec87c8c5fbd81adbc1c30365b96dbb69bd88f86c28f",
-        "size": 50880
+        "sha256": "562d120caf550dd193e780c77bdcf2d3341d9c74833733ca642b325516865d15",
+        "size": 50671
       },
       "recommended": true
     },
@@ -1307,8 +1307,8 @@
       "icon": "packs/vectorai.lark/assets/lark.png",
       "download": {
         "url": "dist/vectorai-lark-1.0.1.zip",
-        "sha256": "5908bb0c90d8a36f7752151470d2f17575710d8aa94655e83b0e9d52f8c42c3a",
-        "size": 53511
+        "sha256": "21b107c3030f217372e0321e49cf8d727b7a74828f5eebbca5f4bb8378c82d3f",
+        "size": 53224
       },
       "recommended": true
     },
@@ -1345,8 +1345,8 @@
       "icon": "packs/vectorai.slack/assets/slack.webp",
       "download": {
         "url": "dist/vectorai-slack-1.0.0.zip",
-        "sha256": "9955a414d8a632424dfe88607bc4321c0afcef597e204d534a25978ff0924735",
-        "size": 27455
+        "sha256": "8c9b7887c5f545028ea504313d9fa7733efab1f3010cde54b41a8df82ad42d75",
+        "size": 27172
       },
       "recommended": true
     },
@@ -1383,8 +1383,8 @@
       "icon": "packs/vectorai.n8n/assets/n8n.png",
       "download": {
         "url": "dist/vectorai-n8n-1.0.2.zip",
-        "sha256": "bdef60956d2f968a50b9f738d512e56a601f0c623fbfa425c32e04302204d748",
-        "size": 12316
+        "sha256": "85115c55b779a8c87e0a23af6771c4343c086801e574372c55bb607845a96a96",
+        "size": 12033
       },
       "recommended": true
     },
@@ -1415,8 +1415,8 @@
       "updated": "2026-12-14",
       "download": {
         "url": "dist/vectorai-gate-2.3.0.zip",
-        "sha256": "50e93c6ca5ee3315c59b43b571e87fb1b20e1b608d8c19bcb1a1aae9294ae561",
-        "size": 46056
+        "sha256": "6ceb1cf4ab6940e490e65b7462ae07f336e99157013a24dd53e8dd9c18dc7f89",
+        "size": 45744
       },
       "recommended": true
     },
@@ -1455,8 +1455,8 @@
       "icon": "packs/vectorai.kakaotalk/assets/kakaotalk.png",
       "download": {
         "url": "dist/vectorai-kakaotalk-1.0.0.zip",
-        "sha256": "2e195cd2e42928e8427537b37e198fd052bd184209b3c064b9553da247a4f80b",
-        "size": 18921
+        "sha256": "432cb635a4d495037299650016f917214c3fb0d9d6bb3f6cb6b3196c794d30f3",
+        "size": 18697
       },
       "recommended": true
     },
@@ -1498,8 +1498,8 @@
       "updated": "2026-09-05",
       "download": {
         "url": "dist/vectorai-anthropic-claude-setup-1.0.0.zip",
-        "sha256": "9e0377bb76d3b9f080d9a7bfaaa54fd462726c7f67e9b03972a7161b9214413e",
-        "size": 113467
+        "sha256": "65abd3947f6a18fdfc2b4a3b996c8350ec3fb540f5808e113ea4767a64ce532d",
+        "size": 113252
       }
     },
     {
@@ -1538,8 +1538,8 @@
       "updated": "2026-09-05",
       "download": {
         "url": "dist/vectorai-anthropic-lab-1.0.0.zip",
-        "sha256": "c79eb562f894df571b03f25fae0a30dc38bafbedb375c0cce7c18772a6223738",
-        "size": 53080
+        "sha256": "f6a788018513b77133c83a722241f911dae4e53bc7c1dd10448baf0497b9c51d",
+        "size": 52876
       }
     },
     {
@@ -1588,8 +1588,8 @@
       },
       "download": {
         "url": "dist/vectorai-anthropic-marketing-1.0.0.zip",
-        "sha256": "912ee232080a42c10ddcc813bcd038bcf0157bbc49952a35de384dfb5b15621a",
-        "size": 49554
+        "sha256": "610bc19f509f25602e66740900edc43b24a2e81ae92e40617c5019bc5568cf70",
+        "size": 49276
       }
     },
     {
@@ -1628,8 +1628,8 @@
       "updated": "2026-09-05",
       "download": {
         "url": "dist/vectorai-anthropic-mcp-dev-1.0.0.zip",
-        "sha256": "e15108a0a18a1b0276af14cf2e5fd2b2ba864ea406222e3a5dfe0ac8bf9ab9b6",
-        "size": 66859
+        "sha256": "3899af054d28ff53e1ed606762c9bebce8d548484c60cd7154234d9735f3fedf",
+        "size": 66652
       }
     },
     {
@@ -1672,8 +1672,8 @@
       "updated": "2026-09-05",
       "download": {
         "url": "dist/vectorai-anthropic-plugin-dev-1.0.0.zip",
-        "sha256": "bdc94604e5c490eeef83f1f3a0268a9fef0e01cffefc799b6085233eb3230e5b",
-        "size": 195423
+        "sha256": "5e4ca248fd58e1651b3a48f5fc4ff4984c55c5153cc29b5ddde9d5b595d36b82",
+        "size": 195217
       }
     },
     {
@@ -1750,8 +1750,8 @@
       },
       "download": {
         "url": "dist/vectorai-anthropic-sales-1.0.0.zip",
-        "sha256": "e352e93d20acff42ffed1760e10cf423512383fd9159c7b76167e8bb9533d62f",
-        "size": 171493
+        "sha256": "9e9226820ec6e737ca1772695bda3cde2217743c29df635e5123a0dcb4e77f25",
+        "size": 171211
       }
     },
     {
@@ -1804,8 +1804,8 @@
       },
       "download": {
         "url": "dist/vectorai-anthropic-skills-1.0.1.zip",
-        "sha256": "fbe91e43065fd8212165f3ce7c7bc37f6c2c9d0994f1258bd873bb8cd7cb9a83",
-        "size": 3820994
+        "sha256": "3d55d4c01d21f1e42dbb615251a7d5ec1c2032dac7c6c5773d68887410d0efa2",
+        "size": 3820710
       }
     },
     {
@@ -1890,8 +1890,8 @@
       },
       "download": {
         "url": "dist/vectorai-anthropic-small-business-1.0.1.zip",
-        "sha256": "b162623dccaf8c9bea33b3a1e2343b11d39465d8792c9986efcc8d2681807865",
-        "size": 577373
+        "sha256": "5f19cd64ee151719ce5740d745354c80a41f745e4f6ebe8cd3e8458fd4cc5067",
+        "size": 577096
       }
     },
     {
@@ -1932,8 +1932,8 @@
       "updated": "2026-09-05",
       "download": {
         "url": "dist/vectorai-anthropic-ui-report-1.0.0.zip",
-        "sha256": "404fe8b5fa5af189fddf41b491ec4c19573a464418bc592ab763c622f801e5d1",
-        "size": 104407
+        "sha256": "51b0116656fc0f910e9140465d87551618920b0c8a18c5a854ebbd03224a490e",
+        "size": 104198
       }
     },
     {
@@ -2008,8 +2008,8 @@
       },
       "download": {
         "url": "dist/vectorai-claude-ads-1.0.0.zip",
-        "sha256": "e63596a0fb9f8d80c252f71e56e44bbe5dfd095fdfede730a13ed8ea6259e994",
-        "size": 569422
+        "sha256": "c79d21659d1578ac4fa2a5a7f3d9dc71eb4f34a47ac1c18ef3f87432b3a7db89",
+        "size": 569142
       }
     },
     {
@@ -2074,8 +2074,8 @@
       },
       "download": {
         "url": "dist/vectorai-claude-seo-1.0.2.zip",
-        "sha256": "efc6471deb8cbfb23eaa7a7646aa00b451853917ca171f13d76eb9a47ccb2589",
-        "size": 683748
+        "sha256": "30dbea412f85fd44f1539f658444f2149abfbff399582936b9a7b8a4360fe53b",
+        "size": 683460
       }
     },
     {
@@ -2114,8 +2114,8 @@
       "icon": "packs/vectorai.cloudflare-deploy/assets/cloudflare-deploy.jpg",
       "download": {
         "url": "dist/vectorai-cloudflare-deploy-1.0.3.zip",
-        "sha256": "056059e67f8c180da8cbf8181a4dc87f67b79331fb031ac3e3da2c0bdede97d2",
-        "size": 17083
+        "sha256": "3cd3af408daf6d123311b5640ee8a173a3f2fbb57d9153be38fef67bbcc7879a",
+        "size": 16796
       }
     },
     {
@@ -2155,8 +2155,8 @@
       "updated": "2026-09-05",
       "download": {
         "url": "dist/vectorai-deepseek-review-1.0.0.zip",
-        "sha256": "ad2dd3faa7119aaf1eae3f3be0b8fabb0c4a4c56598727f742e6bafbb8e45a34",
-        "size": 33131
+        "sha256": "167c4f74352d25c36b23e49adc1f7d52350c019224cfd578a0d437a05d86e859",
+        "size": 32920
       }
     },
     {
@@ -2204,8 +2204,8 @@
       "updated": "2026-10-18",
       "download": {
         "url": "dist/vectorai-ecc-ai-agents-1.0.0.zip",
-        "sha256": "4d0ab2e702be075e238b9700b025fcd09b25e98b58158714c476d64979ecdc2e",
-        "size": 50051
+        "sha256": "1c2c3bde0a6c873134d280758dd60a63b5963eeaa3c16d47a8cb731534976f08",
+        "size": 49842
       }
     },
     {
@@ -2252,8 +2252,8 @@
       "updated": "2026-10-18",
       "download": {
         "url": "dist/vectorai-ecc-backend-web-1.0.0.zip",
-        "sha256": "6d69ce9972f936efc5819a6dc694cda938be53fd4da706e88173104e59dbef0d",
-        "size": 58428
+        "sha256": "76461e5c66c82311adfb2e9aa132f1d96f0827db74970b8557fc7cfa6f1a780e",
+        "size": 58222
       }
     },
     {
@@ -2301,8 +2301,8 @@
       "updated": "2026-11-02",
       "download": {
         "url": "dist/vectorai-ecc-business-1.1.0.zip",
-        "sha256": "f47d5522a59e0bdf9748a012e5704d96da3ce344a536564438e8a75385dc2160",
-        "size": 64392
+        "sha256": "57ec8d265ebbd106e2f52b2daaca940c85db7e3b794799d2a4d275e4c34153cc",
+        "size": 64143
       }
     },
     {
@@ -2342,8 +2342,8 @@
       "updated": "2026-11-02",
       "download": {
         "url": "dist/vectorai-ecc-business-agents-1.1.0.zip",
-        "sha256": "9d4a9c54dc3e4cb5b287be8b055b73527445dc02ba5b5ca6add98ca20ee6b96f",
-        "size": 18969
+        "sha256": "60d0db4af8e29f1687e387a036a9f18845a9e9e06a008d37e92ac084057ddab8",
+        "size": 18720
       }
     },
     {
@@ -2388,8 +2388,8 @@
       "updated": "2026-11-02",
       "download": {
         "url": "dist/vectorai-ecc-code-quality-1.1.0.zip",
-        "sha256": "edef5598a4b0fa115b8c3576cfa02a9ad5541ce06912b3df69a8d44f1731d9e3",
-        "size": 52123
+        "sha256": "c3c1dd9ca40107574cbd1fc63cbb7241d976c910770bf1d7ba2798b5616fe07b",
+        "size": 51872
       }
     },
     {
@@ -2442,8 +2442,8 @@
       "updated": "2026-11-02",
       "download": {
         "url": "dist/vectorai-ecc-engineering-team-1.1.0.zip",
-        "sha256": "40cf0c8202365435170546136558bf1c91724052420eb0248a105ac2af939926",
-        "size": 69164
+        "sha256": "bf397a2d47899119230cd9f1fcab9bb164b29d2ab0248a6ae53575d5a7a04233",
+        "size": 68914
       }
     },
     {
@@ -2488,8 +2488,8 @@
       "updated": "2026-10-18",
       "download": {
         "url": "dist/vectorai-ecc-marketing-1.0.0.zip",
-        "sha256": "6ce94d08995ddbd10e6e3222bcdbc9ab913045b0ea408539fe64a04f1a0e210b",
-        "size": 38729
+        "sha256": "b4d302ba98d2ffa3bdff0a9ba004d929fcad7ebd68822d99697f0348b838387e",
+        "size": 38519
       }
     },
     {
@@ -2531,8 +2531,8 @@
       "updated": "2026-11-02",
       "download": {
         "url": "dist/vectorai-ecc-research-1.1.0.zip",
-        "sha256": "a0df5bb116130be1bebcb321111c1af4a0555413e55e733448dd67f51f273253",
-        "size": 28712
+        "sha256": "3309844e6dd5521c0fb0b15aca2ae4d9e8053ba2720b39eba077db765bf3ef6f",
+        "size": 28462
       }
     },
     {
@@ -2614,8 +2614,8 @@
       },
       "download": {
         "url": "dist/vectorai-flowkit-1.0.0.zip",
-        "sha256": "ffdb15a065c778457489c024fcc65c0e6cdfa24b4f8b1db05173061fb52e948d",
-        "size": 165057
+        "sha256": "cbcd779bc8ce5c02a07f1998922c80eb60636b707f710bcda59437897800305f",
+        "size": 164780
       }
     },
     {
@@ -2651,8 +2651,8 @@
       "icon": "packs/vectorai.github/assets/github.png",
       "download": {
         "url": "dist/vectorai-github-1.0.5.zip",
-        "sha256": "0d59958226daabe0f548c990320032e6e0b60e430de899e9e4e3b092dabffcd6",
-        "size": 11218
+        "sha256": "1cdcf1350a422514e018bd75cbfd40d25008d2cb6c3add1234152485ca22d275",
+        "size": 10936
       }
     },
     {
@@ -2695,8 +2695,8 @@
       "updated": "2026-09-05",
       "download": {
         "url": "dist/vectorai-hermes-ai-agents-1.0.0.zip",
-        "sha256": "6029b17e1d9d77c84e9b288f5ad0a30a6ac7e048ac5057a589caa85ddb06d449",
-        "size": 99971
+        "sha256": "f05bdc8a14be541d41bdc9754aca9cab4b6da7a3cdd156d13ed32428d5526755",
+        "size": 99763
       }
     },
     {
@@ -2736,8 +2736,8 @@
       "updated": "2026-09-05",
       "download": {
         "url": "dist/vectorai-hermes-apple-1.0.0.zip",
-        "sha256": "09e4e0f80dcde5a131363e2903d0fba5a0e9cb87d931327b848d97d10dc785ea",
-        "size": 10523
+        "sha256": "eb77b986accccdc124e575f5fc9c6342bc13420924a022ee772b4c09110d5ef8",
+        "size": 10314
       }
     },
     {
@@ -2783,8 +2783,8 @@
       "updated": "2026-09-05",
       "download": {
         "url": "dist/vectorai-hermes-creative-1.0.0.zip",
-        "sha256": "d58065897d92ce4003a20a7d04cdfe80b58ca34dd90ef360a69e195791972cd5",
-        "size": 673254
+        "sha256": "71f57f96c4ea3a2894a0743ba866a2dff83e485dbec7737e203c034e3eaa11de",
+        "size": 673047
       }
     },
     {
@@ -2823,8 +2823,8 @@
       "updated": "2026-09-05",
       "download": {
         "url": "dist/vectorai-hermes-debug-1.0.0.zip",
-        "sha256": "8060c611ce1e19358ad6da8c335c52e7036c0a799653092f0a3044d7cbcc5173",
-        "size": 20668
+        "sha256": "26d0043d2221d29375d9c4df56483a9aeccc3ddcc3cc974cbdf1908d41803294",
+        "size": 20459
       }
     },
     {
@@ -2868,8 +2868,8 @@
       "updated": "2026-09-05",
       "download": {
         "url": "dist/vectorai-hermes-dev-1.0.0.zip",
-        "sha256": "6389b7fa33d5e834498efeeac19ea5a56c09d42c6b88819fda58a1c852f5c658",
-        "size": 73470
+        "sha256": "3e6a807387077a08c9e9de253c1d7f3c3321a141efde8fc559d6dc54c89a9054",
+        "size": 73260
       }
     },
     {
@@ -2909,8 +2909,8 @@
       "updated": "2026-09-05",
       "download": {
         "url": "dist/vectorai-hermes-inbox-web-1.0.0.zip",
-        "sha256": "0ea3dec110721faa85c7886262b841f588a0872543991498709e5ea3e1c837bb",
-        "size": 26118
+        "sha256": "eed12122938e2b7cc1a57ec7a22055efee764f6aa809649bc4060b98542436e2",
+        "size": 25907
       }
     },
     {
@@ -2949,8 +2949,8 @@
       "updated": "2026-09-05",
       "download": {
         "url": "dist/vectorai-hermes-media-1.0.0.zip",
-        "sha256": "e18311ae54c2922bfd7e4267ca66d978746cfea8c5c76e077a3ca6068d677343",
-        "size": 11482
+        "sha256": "21470db376103b902b5f7e177cf0c60ee7a4c78d3bbc713018eeacfd15f6cc05",
+        "size": 11270
       }
     },
     {
@@ -2992,8 +2992,8 @@
       "updated": "2026-09-05",
       "download": {
         "url": "dist/vectorai-hermes-office-1.0.0.zip",
-        "sha256": "49a987a92c43d8bf9375fe606c92792dc3efdf06e538edfa281d367e0763695d",
-        "size": 135891
+        "sha256": "48a6a54a5a9bf9125b71fdfa1b58ffff968cae1b50c20e8a85d481d02b16b432",
+        "size": 135679
       }
     },
     {
@@ -3037,8 +3037,8 @@
       "updated": "2026-09-05",
       "download": {
         "url": "dist/vectorai-hermes-productivity-1.0.0.zip",
-        "sha256": "0c334fa13aab675ca3401a7a8e9f2721cd8b52486f737573ab8175242cafa55e",
-        "size": 92397
+        "sha256": "9d531f23fa6cf6a7119e9ae46a348435766ce309950683498248df73911a0b2f",
+        "size": 92185
       }
     },
     {
@@ -3079,8 +3079,8 @@
       "updated": "2026-09-05",
       "download": {
         "url": "dist/vectorai-hermes-research-1.0.0.zip",
-        "sha256": "0cfb6d4efa8853c23339a310a57012448de0173d70b6afd96ac2ad2df135aea0",
-        "size": 40592
+        "sha256": "af11da4b0bc414375ed327eae7d03c622bad69cb7af85b8127b5628a7e63781f",
+        "size": 40381
       }
     },
     {
@@ -3116,8 +3116,8 @@
       "icon": "packs/vectorai.hostinger/assets/hostinger.png",
       "download": {
         "url": "dist/vectorai-hostinger-1.0.3.zip",
-        "sha256": "de6059e68ef87a152194be8403ed0476c83d7bb175329a7ba8277c3acbf1652b",
-        "size": 12644
+        "sha256": "e5fb391638de9bb04086ca4911a54aaf12bafedb42b301858a39084ea4c8ceb5",
+        "size": 12359
       }
     },
     {
@@ -3159,8 +3159,8 @@
       },
       "download": {
         "url": "dist/vectorai-humanizer-1.0.0.zip",
-        "sha256": "9399f0c7d3b1cfbbfe0d04fd2ed8eaa475407c9832f780330a0e11a20c81e82a",
-        "size": 29561
+        "sha256": "495154d2d49986c30392db1dcfe0ae37bc7178c157a392994333b4e62aee9d29",
+        "size": 29285
       }
     },
     {
@@ -3208,8 +3208,8 @@
       },
       "download": {
         "url": "dist/vectorai-hyperframes-1.0.0.zip",
-        "sha256": "50eb7a98c6324fdf517539bba135fa201d281fbefdb3e18d44bc0673bcc95dc3",
-        "size": 874510
+        "sha256": "6dc0cd8c1fbaa175797adcb675f3e87bea7db593292ae8fccde819156500b558",
+        "size": 874223
       }
     },
     {
@@ -3251,8 +3251,8 @@
       },
       "download": {
         "url": "dist/vectorai-lemo-opuscar-1.0.0.zip",
-        "sha256": "5cd0a40b4b0ab83fd8434c660586e1ec6b33d7b366efc0852038b510b293e797",
-        "size": 8369
+        "sha256": "ceff826425b879e3edf89e2b01f6f5c7d50fd93a488bf14756841659dbd320a5",
+        "size": 8092
       }
     },
     {
@@ -3345,8 +3345,8 @@
       },
       "download": {
         "url": "dist/vectorai-marketingskills-1.0.1.zip",
-        "sha256": "8e84e3f53230977443fcf14b4318dc945b251ab68d9dc075102bfbb21c4e604a",
-        "size": 1691719
+        "sha256": "1d212a74575a4da592e71aad94dd88cd2dc623ae80e6baa12c0f944b9289c2f6",
+        "size": 1691440
       }
     },
     {
@@ -3414,8 +3414,8 @@
       },
       "download": {
         "url": "dist/vectorai-mattpocock-1.0.2.zip",
-        "sha256": "0a4e5c5f0d3e0f7ba14a4104a1bc126f71cc376c8c0e6becbfcc9a3d79fb1275",
-        "size": 114614
+        "sha256": "7deb4567a6b4686cf8024da0c06c9fde481732a1e816a60c834e49c42babf580",
+        "size": 114335
       }
     },
     {
@@ -3457,8 +3457,8 @@
       },
       "download": {
         "url": "dist/vectorai-planning-with-files-1.0.0.zip",
-        "sha256": "98b7a3538caa17a17a504c16eb63928bbabd9dbae282c25092fe382badd56c74",
-        "size": 163484
+        "sha256": "f2d6059dc2064ea662d4a173fec868222d9b6675f2f660b13562277eb949a207",
+        "size": 163204
       }
     },
     {
@@ -3496,8 +3496,8 @@
       "icon": "packs/vectorai.playwright/assets/playwright.png",
       "download": {
         "url": "dist/vectorai-playwright-1.0.3.zip",
-        "sha256": "1d10d0ffc321f9c44891a37aa28b47736ef3b0d5ed7c373090e02e736d0e170b",
-        "size": 26623
+        "sha256": "66960e2672552c5e2207198da5c1ba7d2541e235f8b0001eabbb101dc5992755",
+        "size": 26393
       }
     },
     {
@@ -3539,8 +3539,8 @@
       },
       "download": {
         "url": "dist/vectorai-rea-1.0.10.zip",
-        "sha256": "05dc3353cc11738a4161bfcf8946c3c2817f6ea0916bf4250b92b66eeede2c58",
-        "size": 77512
+        "sha256": "512bd98e5af078ba46ea7c97df03c8b0a11bcb23fac2c833ed4a5ac6b4e2a394",
+        "size": 77236
       }
     },
     {
@@ -3578,8 +3578,8 @@
       "icon": "packs/vectorai.scrapling/assets/scrapling.png",
       "download": {
         "url": "dist/vectorai-scrapling-1.0.0.zip",
-        "sha256": "df23cdd2b87f9a2cc57831af88f39aaf71ef8f8afa14a4e5e4bdc4a0baeb9fa5",
-        "size": 25926
+        "sha256": "ca154f9ce4fff011acf7ec17c579c7e88eaf17ba2887e0519306c7a39a3b204f",
+        "size": 25692
       }
     },
     {
@@ -3621,8 +3621,8 @@
       },
       "download": {
         "url": "dist/vectorai-scrapling-skill-1.0.0.zip",
-        "sha256": "fba7f88d462aa0856e822975f2928ea6db5b7e6d7c2731747e3984ee2e05252e",
-        "size": 101985
+        "sha256": "3bb4b4809e9b2e007ad091ec507625d7e1882e3659adb35b59cf9cf6c12cbc26",
+        "size": 101705
       }
     },
     {
@@ -3658,8 +3658,8 @@
       "icon": "packs/vectorai.supabase/assets/supabase.png",
       "download": {
         "url": "dist/vectorai-supabase-1.0.0.zip",
-        "sha256": "e939b855569cd4c70cc35fcb5a70de50725227c5de38f873581320154d1f7881",
-        "size": 10242
+        "sha256": "418853ab88ffc1165be05a82423e1889fb1b992e5a12f14981e90361a293608d",
+        "size": 9961
       }
     },
     {
@@ -3715,8 +3715,8 @@
       },
       "download": {
         "url": "dist/vectorai-superpowers-1.0.1.zip",
-        "sha256": "6085ea95167af208fc6a26a14229bdcff229044d3a16bf48f189c3a3a6030534",
-        "size": 183043
+        "sha256": "11252a10c5636568a05a8baa838543198fd019472ef3e51ddc5c2a46614084fb",
+        "size": 182765
       }
     },
     {
@@ -3764,8 +3764,8 @@
       },
       "download": {
         "url": "dist/vectorai-ui-ux-pro-max-1.0.0.zip",
-        "sha256": "d89289ede3d824d3b9bfd0b1ca0b71baaf43fa5be229d6fcb53be588379ca06b",
-        "size": 3612443
+        "sha256": "a152bd232322b0bdf06036594360a415de249f91c4d144e9afbdbbee56d2b147",
+        "size": 3612169
       }
     },
     {
@@ -3808,8 +3808,8 @@
       },
       "download": {
         "url": "dist/vectorai-video-use-1.0.0.zip",
-        "sha256": "13392738605a905818bb4fe0b3645867790ff966415b7b62dfe25e9ef2311169",
-        "size": 95801
+        "sha256": "86163e2407a9fc33e9b56929e0d9210ecc91b6092897670ce5452f2de728b47f",
+        "size": 95520
       }
     },
     {
@@ -4133,8 +4133,8 @@
       },
       "download": {
         "url": "dist/vectorai-agency-agents-1.0.2.zip",
-        "sha256": "159edac178509f61f97f1fbbfed05364bb861913201a1977051e3ed2ff83c881",
-        "size": 1775493
+        "sha256": "64d17ebd481efddb19497681e9d92a2eaf9e89e9c11035955415b2b41799376c",
+        "size": 1775217
       }
     },
     {
@@ -4171,8 +4171,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-academic-anthropologist-1.0.0.zip",
-        "sha256": "e197f16ec54f21a9ab50f64481fccc1afcfa17a45aba2e54ecf8db3f17bdb2a6",
-        "size": 7198
+        "sha256": "6d535c3f94546eea06334fb7ce6724c864bb69a0da8915df63f69841ee9d790a",
+        "size": 6986
       }
     },
     {
@@ -4209,8 +4209,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-academic-geographer-1.0.0.zip",
-        "sha256": "dcd0bc5f7395ad17f68d2b961f3d404719cd69bf9daa1a4e1113db39513563e0",
-        "size": 7130
+        "sha256": "f0058714b7acb62d0e3f6e30c04cf19b08c467c737dfea1b9dd6cb1cb63ae16b",
+        "size": 6919
       }
     },
     {
@@ -4247,8 +4247,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-academic-historian-1.0.0.zip",
-        "sha256": "63969ccc196f639dd658d1e078c0cc2417f0bcc188f3f741cb7e6b812a0649ef",
-        "size": 7031
+        "sha256": "6dc15b04c487e64ad0ac752cf48ca8489eba1e15c4054361e2262c64a74fd41b",
+        "size": 6823
       }
     },
     {
@@ -4285,8 +4285,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-academic-narratologist-1.0.0.zip",
-        "sha256": "17240a8fd8fb959b6ee000e41d232a90d5143db2dc2e95db1bf4f34ca8e0cef0",
-        "size": 6931
+        "sha256": "1bfff5eb8addf162d650c8897164b1cdfd2ff4935eda368871da7481db0780be",
+        "size": 6718
       }
     },
     {
@@ -4323,8 +4323,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-academic-psychologist-1.0.0.zip",
-        "sha256": "83c115992d9aacbb08dcf8c20ac59ac2288533be50ecad31c65e0776fd142380",
-        "size": 7137
+        "sha256": "5289d91dfccecef79818857fd4cd57206ed9fb2ef024c4bff16df0d39a7ae6bd",
+        "size": 6924
       }
     },
     {
@@ -4361,8 +4361,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-academic-statistician-1.0.0.zip",
-        "sha256": "cff314c9d951fe505e1755470b9288ee386294d9a8dd3465978afcb938d76673",
-        "size": 8584
+        "sha256": "f732a4d0aee387bd3bb1ea1fdb1d0bf68669d72e0260c0ea79113b8743512b92",
+        "size": 8373
       }
     },
     {
@@ -4399,8 +4399,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-accounts-payable-agent-1.0.0.zip",
-        "sha256": "4bc9bb711dcac4195259c0f6f8066e260f5c62380b545ec28a2d3ad51003d24f",
-        "size": 6944
+        "sha256": "784080eb0a9897b7ded6ee851fbd68440edab49f3a52f3705760a157598b321d",
+        "size": 6732
       }
     },
     {
@@ -4437,8 +4437,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-agentic-identity-trust-1.0.0.zip",
-        "sha256": "9611027493ce969007cdbdf3b39b87c79a6ff340e547d52a8a44da3db7e30ac2",
-        "size": 10647
+        "sha256": "17c096bc5c7a1e6876101045deb5be31a04f20d4d5651576e12eae1317a9a84e",
+        "size": 10435
       }
     },
     {
@@ -4475,8 +4475,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-agents-orchestrator-1.0.0.zip",
-        "sha256": "eaf53803f6d19854b0ffb0bf53203e2b7a72d9c496b0fa5ac78651de0af73dd5",
-        "size": 9632
+        "sha256": "514fd586f2e33c019e6d820fff63cbf596461124cbb0f7705329e101a83a9e27",
+        "size": 9422
       }
     },
     {
@@ -4513,8 +4513,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-automation-governance-architect-1.0.0.zip",
-        "sha256": "1b67a67a63a5692b277e0a1c840346816c3408b2e8623f55c7c95498d0ac288e",
-        "size": 6469
+        "sha256": "69b40778542890e38ec593f7ae16c4369087695a308e9f961c001052b22f282a",
+        "size": 6257
       }
     },
     {
@@ -4551,8 +4551,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-blender-addon-engineer-1.0.0.zip",
-        "sha256": "15848d2331bbd2a382aa1977961e9784dca876ff66730a41e00d40543cefded7",
-        "size": 8427
+        "sha256": "42f457461784409aca782f33d39e51e91c7f95690b4b38ae60d5a3f53bb2f9ac",
+        "size": 8217
       }
     },
     {
@@ -4589,8 +4589,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-business-strategist-1.0.0.zip",
-        "sha256": "b7171100cf975eefec7fed2d5eb182b9708f182312e81451c7b0b3d77951b90c",
-        "size": 13213
+        "sha256": "8e40005e7d31d008c0ed9ae2b3689ea0c3600cd2b7e1d784bc6fd8f08f20af28",
+        "size": 13002
       }
     },
     {
@@ -4627,8 +4627,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-change-management-consultant-1.0.0.zip",
-        "sha256": "c5157872553b10cd5fd3c03c2987144c5e3cc87c620075d9ff75de502e556ac6",
-        "size": 13884
+        "sha256": "a16c39144981c4f2675c4ba84476e59cdaca085a7fcf3d556f9e77244df104d3",
+        "size": 13672
       }
     },
     {
@@ -4665,8 +4665,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-chief-financial-officer-1.0.0.zip",
-        "sha256": "7148275b1b17c90e0c31b28a8d8702a07a82ccde42b3295d9ab8f88022b35065",
-        "size": 11688
+        "sha256": "dde112ce375e7f72dbf17a9970b8620640993ce0ce63aaadc6f138dbbcfacb46",
+        "size": 11475
       }
     },
     {
@@ -4703,8 +4703,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-corporate-training-designer-1.0.0.zip",
-        "sha256": "774d7f4faa2c9e619999c47ddd8836a3b43ec6a8522e09c45d262ee7c55324ab",
-        "size": 10136
+        "sha256": "9cc27a987576464ac441960d36c364c23e319b4ed90eee874d099f661744599e",
+        "size": 9925
       }
     },
     {
@@ -4741,8 +4741,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-customer-service-1.0.0.zip",
-        "sha256": "8457f4941a23e139005e900651d2f475eba9007504111fe968882055f55188f0",
-        "size": 11279
+        "sha256": "bafb7fd48534ddb567d27be148ab98c24eff0ace2f7f5332b80b4e615e16c30b",
+        "size": 11068
       }
     },
     {
@@ -4779,8 +4779,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-customer-success-manager-1.0.0.zip",
-        "sha256": "1dc66df548b59124cca538f9faded46ed47c4eff566469eaa4743d602d229eed",
-        "size": 13120
+        "sha256": "9c66dbce91c66825bc0da75b6fdebf7912c7e804c78363a92355e2af6f1846a8",
+        "size": 12910
       }
     },
     {
@@ -4817,8 +4817,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-data-consolidation-agent-1.0.0.zip",
-        "sha256": "2dadecb5ae38a613643100778365e06acddcf52dc0eda9a98feb9509d731c5a3",
-        "size": 4805
+        "sha256": "04c89a9703aab292e37f343d727220e30f41f5b1843d1f38b24fa069503e02c9",
+        "size": 4593
       }
     },
     {
@@ -4855,8 +4855,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-data-privacy-officer-1.0.0.zip",
-        "sha256": "39326e1c97c37ee7c8b3e3dbba4d6d39f8aeb32d7317c04b6ed77582dead24e0",
-        "size": 12566
+        "sha256": "310d34deed9022f0dd5721736cee6e324b1bfb84a1ed481c591f6d1925d8be3b",
+        "size": 12356
       }
     },
     {
@@ -4893,8 +4893,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-design-brand-guardian-1.0.0.zip",
-        "sha256": "4954753a186b85b780ec5e5a7dcf067f13a5399f1d689630411ab50ad651c572",
-        "size": 7695
+        "sha256": "7a31ff676f62a031dfa24707dd8d94e2fb55bd7bfda0d8500a9abe9d93650d52",
+        "size": 7483
       }
     },
     {
@@ -4931,8 +4931,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-design-image-prompt-engineer-1.0.0.zip",
-        "sha256": "2cebe64966e2c58af277dfbdcc5b925fd867a49bfe499e7a84bed2ba7bdb3702",
-        "size": 8183
+        "sha256": "cf0e9cb75dee42b3f183edbe1ca3fa328b66bdcbaf647861ea960e3c9c92c97a",
+        "size": 7971
       }
     },
     {
@@ -4969,8 +4969,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-design-inclusive-visuals-specialist-1.0.0.zip",
-        "sha256": "476c3095f113d99d10b6a24165aabe235b12189f0b3bdc537add9aa04e0f26b9",
-        "size": 6939
+        "sha256": "4d921594412b3d37067e772c33fb7cb845f97dcc7dcf1da53aed0b485557f780",
+        "size": 6727
       }
     },
     {
@@ -5007,8 +5007,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-design-persona-walkthrough-1.0.0.zip",
-        "sha256": "202895640e2b8b3748c0539ffeb4061bedf78169f9f2c7769740b87c46686895",
-        "size": 10967
+        "sha256": "94d6dfa345236d5c409ccab61c0ea286859cb5edad884611a22c7f31835eeef1",
+        "size": 10756
       }
     },
     {
@@ -5045,8 +5045,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-design-ui-designer-1.0.0.zip",
-        "sha256": "20be2619b03f5f173881e7de8c213f743e1d4a65e06eafdfd3b3a8f56b6cd492",
-        "size": 8665
+        "sha256": "6e8e675ae03b836340209081d6e441ed540f10cff4f81ecfa57eda7e94db028a",
+        "size": 8454
       }
     },
     {
@@ -5083,8 +5083,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-design-ui-finish-gate-reviewer-1.0.0.zip",
-        "sha256": "07d59d9a8f1dd6843d264e874c54e867a95671dccafb46196339e30f722ddc3f",
-        "size": 7720
+        "sha256": "ff46363ff349a45cf4f89b2d0b0c7012ccda28349509cb514e851584812c3653",
+        "size": 7509
       }
     },
     {
@@ -5121,8 +5121,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-design-ux-architect-1.0.0.zip",
-        "sha256": "ad3a1c50b62f835eae8486126bc5283509f0657128631a4a6d45ba4d99db6f88",
-        "size": 9538
+        "sha256": "02a936f5a862c83e50f8ac1874e4a3735a844d236dd245418ba9e64534f0416d",
+        "size": 9328
       }
     },
     {
@@ -5159,8 +5159,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-design-ux-researcher-1.0.0.zip",
-        "sha256": "2da0ad40ae9e03855b300303965bce7465a56d4bec26c6e143946f19db390139",
-        "size": 8614
+        "sha256": "9039f8877108bb12e377080e8b6db8f3b6541f9a1855cd662ec6b2ef21596604",
+        "size": 8403
       }
     },
     {
@@ -5197,8 +5197,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-design-visual-storyteller-1.0.0.zip",
-        "sha256": "9f365eed9867a2497d4aa626b2d2b1325bd210dfed5cba0e64448c387087b1bd",
-        "size": 6399
+        "sha256": "4a90e1cd48b1d910291640c212d46cecb6df750db8bf8486138ddece72ed8aab",
+        "size": 6190
       }
     },
     {
@@ -5235,8 +5235,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-design-whimsy-injector-1.0.0.zip",
-        "sha256": "e0e0b726179b91540f75e6c4d458e9774e6ba9908346810deb0f6a01be34c48b",
-        "size": 9808
+        "sha256": "5b01606e077f278a31b317fc6a5e08a5ef49a2c04d2b722ef559ba4a61ebd506",
+        "size": 9598
       }
     },
     {
@@ -5273,8 +5273,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-economy-designer-1.0.0.zip",
-        "sha256": "46a5911f5a2c853a6fbf6fa5d60124f753f10fce8f66ab14dad5466d21f0c364",
-        "size": 7704
+        "sha256": "a13f37711ef712bca082a8ff33e6a88ff81d0bf5ce6b143aaded9bd08d5d3249",
+        "size": 7495
       }
     },
     {
@@ -5311,8 +5311,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-engineering-ai-data-remediation-engineer-1.0.0.zip",
-        "sha256": "82f0c3ec0791357fcfdf7ca3569585d25cb8a4e3e5126b40e5a26da217858315",
-        "size": 8643
+        "sha256": "2b15ca7366331002ce5dc9831c26c88feb1036cb06c99e2ddac5651b5dbdb0b4",
+        "size": 8433
       }
     },
     {
@@ -5349,8 +5349,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-engineering-ai-engineer-1.0.0.zip",
-        "sha256": "30612cdd078ede049d8918e52ad9c0c96fbddf79700eb55862e28b405cb4ffbd",
-        "size": 6757
+        "sha256": "bf6d17400f4d751d768550a502bcad71c6d96e229141e31c1665fc06f33a72cf",
+        "size": 6546
       }
     },
     {
@@ -5387,8 +5387,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-engineering-api-platform-engineer-1.0.0.zip",
-        "sha256": "34dea1dfbf658d5143f20716e6f61eb6a92a2872743eb536bf1515c78c8ae692",
-        "size": 9785
+        "sha256": "598af872efd6b5a23eafa35d920452bb88b1492a96ddd00423c6c0e05bdadaf1",
+        "size": 9576
       }
     },
     {
@@ -5425,8 +5425,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-engineering-ats-validator-architect-1.0.0.zip",
-        "sha256": "860c48a106f85e70c4c8f4815d779669791708115c0e4094e9623581e31810e7",
-        "size": 15982
+        "sha256": "6b463fafcbe54c61482c594408370ce1eaca49d06f06b3838210a52268af80b5",
+        "size": 15772
       }
     },
     {
@@ -5463,8 +5463,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-engineering-autonomous-optimization-architect-1.0.0.zip",
-        "sha256": "ec0324f8857887424cf18ce01dba8c3c99a920a836106afe61d7b6f9699e2416",
-        "size": 7940
+        "sha256": "edf80bcc2e36e3bd252e9b3a058f96e7651d1713cb0c15236f49c1883d0e11a6",
+        "size": 7726
       }
     },
     {
@@ -5501,8 +5501,8 @@
       "updated": "2026-11-09",
       "download": {
         "url": "dist/vectorai-agency-engineering-backend-architect-1.0.1.zip",
-        "sha256": "979297a6d51957da2102d235e2f6e3e3425ec2d39a00a74796664c3bb31d1ff3",
-        "size": 8253
+        "sha256": "2532d42048c5cba7a21404bd04d84e2b99973f8feddddea54e211a3c7d600e34",
+        "size": 8041
       }
     },
     {
@@ -5539,8 +5539,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-engineering-china-network-engineer-1.0.0.zip",
-        "sha256": "6fb8e5cdac184b71457255f68af34e9efae08e649bc3af13df82b54bb0947619",
-        "size": 11006
+        "sha256": "bc3a1cb45a0d60f36eb30e57313ecd7d7ce27be59c3f44999d10528a6ae48697",
+        "size": 10795
       }
     },
     {
@@ -5577,8 +5577,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-engineering-cms-developer-1.0.0.zip",
-        "sha256": "2ca599a77921dbe9c3f81761927fa21e09647c01d85f513ddb71d32a80ffba39",
-        "size": 11369
+        "sha256": "9a8025c1f06ec32e3293e63c7b4936c57c7836013322cc70493a259894706914",
+        "size": 11158
       }
     },
     {
@@ -5615,8 +5615,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-engineering-code-reviewer-1.0.0.zip",
-        "sha256": "32aaa0bb1469f0aead24b187e73c0606ec8bdb2e33d3edbb1d75be806e3395ec",
-        "size": 5278
+        "sha256": "d25037687c31b98961113027bed78ef5613480bc4999d6cd76a37af2d0f77ed6",
+        "size": 5066
       }
     },
     {
@@ -5653,8 +5653,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-engineering-codebase-onboarding-engineer-1.0.0.zip",
-        "sha256": "f832c17411892b9e881e5ec92f055a4d428c89947bfb342f7018fd13ee28fa71",
-        "size": 7818
+        "sha256": "6adeb27551530d31160e439a78d32e6a989f7ed694f37a33358316684fb61972",
+        "size": 7607
       }
     },
     {
@@ -5691,8 +5691,8 @@
       "updated": "2026-11-09",
       "download": {
         "url": "dist/vectorai-agency-engineering-data-engineer-1.0.1.zip",
-        "sha256": "53cc6e4a5f1b4a0bb1452e8fe66fd7fe7a53ea80d41ec98cb36e5a36a7507ab8",
-        "size": 11050
+        "sha256": "8d295d80c69a334ad1839eaf56f29b0ebf11ea9ccd46e8589c9d9bd5d5be7dbf",
+        "size": 10837
       }
     },
     {
@@ -5729,8 +5729,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-engineering-data-visualization-engineer-1.0.0.zip",
-        "sha256": "7360f5b75b01ea946592a483bd3ce9cb6cd0ef962145685cf1a76510ca0b6dfc",
-        "size": 9830
+        "sha256": "ec57360093883582778cc3689f737591f40067ede4d10272ac1c3f35c1b60c8b",
+        "size": 9619
       }
     },
     {
@@ -5767,8 +5767,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-engineering-database-optimizer-1.0.0.zip",
-        "sha256": "45053d7c705a372ab6144b2ab057df2d8828a8c510d5c83d5730074a52fe9ab8",
-        "size": 6446
+        "sha256": "82a05a3c35d0686a4d6106616825b60c6ff1405937edc2b5df1ac88ad38a1272",
+        "size": 6236
       }
     },
     {
@@ -5805,8 +5805,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-engineering-database-reliability-engineer-1.0.0.zip",
-        "sha256": "8212596fa37a232b424332f4dbfea21621dad8ed099f8876d98e5083e5b61766",
-        "size": 10695
+        "sha256": "9d0b20b777976b3eba2e08a61ad0e98262245e8cf1a4d5c120d720575d7c4941",
+        "size": 10484
       }
     },
     {
@@ -5843,8 +5843,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-engineering-desktop-app-engineer-1.0.0.zip",
-        "sha256": "3efbbea04d10cb9bdea50863ac4a4d8a2afe6a52a563d1e6d45641e1461321db",
-        "size": 10525
+        "sha256": "cf3cdd1f116f37cedebf5151ed9488c253f40d33a5cbf9ee524e9f626d5ac1b3",
+        "size": 10313
       }
     },
     {
@@ -5881,8 +5881,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-engineering-developer-tooling-engineer-1.0.0.zip",
-        "sha256": "634c1ef4c04a08cf255bf8b6017221952c2f7993da868bc8aa3cdc2669cf387c",
-        "size": 9516
+        "sha256": "498ed8351e5002b6befed3fd012ce3b0633ab850e4bbefa4e94a8470f992f5a3",
+        "size": 9305
       }
     },
     {
@@ -5919,8 +5919,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-engineering-devops-automator-1.0.0.zip",
-        "sha256": "ffffd76b3fa634a9073aa51aff49ac7799766cbe68f2ee687ff630ce45931c22",
-        "size": 8680
+        "sha256": "63220e9f6067e34d8b9a0ba2aa011a85afb287ac9b162ea55ec2fd7767831926",
+        "size": 8468
       }
     },
     {
@@ -5957,8 +5957,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-engineering-drupal-performance-1.0.0.zip",
-        "sha256": "aa9f546f03f26c2064cb27bdf3a2042663a58ce6582242c022326eda0e8c6926",
-        "size": 12670
+        "sha256": "f35169dc615ae4f5a4e118bfe74a88e5b20da692f1fff80f302af39034b916bd",
+        "size": 12459
       }
     },
     {
@@ -5995,8 +5995,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-engineering-drupal-shopping-cart-1.0.0.zip",
-        "sha256": "effb9be3c15347aa9a0bae0452289b4a3230e8ac35a504a553513e7cc45a6241",
-        "size": 12250
+        "sha256": "620f25140c424ea47da3963a4914d8ccfb52cf980f5fa179e7a7cb7b46e04caa",
+        "size": 12038
       }
     },
     {
@@ -6033,8 +6033,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-engineering-electrical-engineer-1.0.0.zip",
-        "sha256": "24e6243ced4188086a90d4cdf087c291d046b5d316cd0fe9ee37a2963b72ee01",
-        "size": 16769
+        "sha256": "4421b152f286146d5cca93b5ea5f368f4b1c3758a4338cf4eabbe43257843172",
+        "size": 16557
       }
     },
     {
@@ -6071,8 +6071,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-engineering-email-intelligence-engineer-1.0.0.zip",
-        "sha256": "e6aa7a3efb426bb3343a8866166a8385ac3ec9cddb5dfcc60a46961ec582442d",
-        "size": 10435
+        "sha256": "dd01024637322990d6f3ff0a13d1e729038d5d1f9e2472e6c956ce4909bf299d",
+        "size": 10224
       }
     },
     {
@@ -6109,8 +6109,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-engineering-embedded-firmware-engineer-1.0.0.zip",
-        "sha256": "d8f31c946ffd158410b8d5bba2bcb1f7691eb46145fe7d4b33225984f6d38dde",
-        "size": 7386
+        "sha256": "55ac40be054faf6355b928e9422c8bf828122870173f5d92f4f583d31bb758cd",
+        "size": 7173
       }
     },
     {
@@ -6147,8 +6147,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-engineering-feishu-integration-developer-1.0.0.zip",
-        "sha256": "b4c6b6949258aafe173cf9897ee92037adb0c7bc83c61ea39e6f39d4b21d49dc",
-        "size": 11429
+        "sha256": "52482e7e66f0e824be0b8d2ba92a74157bae55f1021fdce16594a12cc7df5159",
+        "size": 11215
       }
     },
     {
@@ -6185,8 +6185,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-engineering-filament-optimization-specialist-1.0.0.zip",
-        "sha256": "cb6ff92c3554360bd9c0c39ad2404e3c8636a6926588ee47090de0f6d5d7ed7a",
-        "size": 9471
+        "sha256": "1457eaa0a05eab33c93076cc7fa17ad6b746c62a1872e4b1382b62310710d8d2",
+        "size": 9258
       }
     },
     {
@@ -6223,8 +6223,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-engineering-finops-engineer-1.0.0.zip",
-        "sha256": "cbe4f4dab14f1e8b2b4b0c917176249386e876cb090a216aa923b3db6a76197f",
-        "size": 9596
+        "sha256": "25a28ebf60550006b1ae538193364dc631e77afe3c35189c88c9f338d0d60db4",
+        "size": 9386
       }
     },
     {
@@ -6261,8 +6261,8 @@
       "updated": "2026-11-09",
       "download": {
         "url": "dist/vectorai-agency-engineering-frontend-developer-1.0.1.zip",
-        "sha256": "afde11040754ff104da6b00153c5bd46bf125fdc7a170c20048e584120da51ee",
-        "size": 7817
+        "sha256": "4265fe71e87b5b67d7873151bced8244314f26831099755338f3acf10e8b53be",
+        "size": 7608
       }
     },
     {
@@ -6299,8 +6299,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-engineering-gaussdb-expert-1.0.0.zip",
-        "sha256": "4c9bf204083a7eb754e8b88299f85e748f672147ec2280033cd7d3b78d9d49f6",
-        "size": 10080
+        "sha256": "2cb4d2339807c28060baeff1aff49e3034cc5affddfd9a65474b1a6df66e5331",
+        "size": 9868
       }
     },
     {
@@ -6337,8 +6337,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-engineering-git-workflow-master-1.0.0.zip",
-        "sha256": "c045aa42d293f2f6278247dc9e405ed08ae532ccf7a766999305c9fd3e83e8ff",
-        "size": 5354
+        "sha256": "90f183857e7451e6245a69b416ccabfb5daf1a8d99ad52b2fcd0c255a6bd6434",
+        "size": 5141
       }
     },
     {
@@ -6375,8 +6375,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-engineering-i18n-engineer-1.0.0.zip",
-        "sha256": "9e3b4424757e7cd063aea4f9e42050b7a6d64b2137027fdbbf6bbb639b95395a",
-        "size": 10247
+        "sha256": "1468e82bce7813c5bf6e52f99f26971260d49caea50465e75aadfc1f8ec7bc8b",
+        "size": 10036
       }
     },
     {
@@ -6413,8 +6413,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-engineering-identity-access-engineer-1.0.0.zip",
-        "sha256": "fef57ec3d856f7c4588cbc184b4b2f9754f16a498283a300ee1e04e208f90005",
-        "size": 10972
+        "sha256": "0b459a837371fe1c94ce855f6650011a92f0af687475966aa219d1e7f072dbf9",
+        "size": 10761
       }
     },
     {
@@ -6451,8 +6451,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-engineering-incident-response-commander-1.0.0.zip",
-        "sha256": "98003cab406576a263e89e474ad69cc1fcc5f962b2662a6bce7796a2a5796a86",
-        "size": 12228
+        "sha256": "1d50060e0d2b3cc049236cc39d68b4299c45f1ec82f0bcb3f4d407cbaa42be5b",
+        "size": 12015
       }
     },
     {
@@ -6489,8 +6489,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-engineering-iot-fleet-engineer-1.0.0.zip",
-        "sha256": "7012e2e4540897ee223e045ec26165f4a622b85a226b7f600fd0052a045d71aa",
-        "size": 9506
+        "sha256": "51c83e5647fb84b17982a1c29cef637a480284f3baad8bbd1a4d67cb8c532f18",
+        "size": 9296
       }
     },
     {
@@ -6527,8 +6527,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-engineering-it-service-manager-1.0.0.zip",
-        "sha256": "1a5c6cb9d9494eb3bfae93e6848e5500dd06521f23a871005496fb9874c5936c",
-        "size": 14298
+        "sha256": "0cc47596c32afa586cc017bdfc090f033ae5c848316d5623ab591aa5cfc8d962",
+        "size": 14085
       }
     },
     {
@@ -6565,8 +6565,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-engineering-knowledge-graph-engineer-1.0.0.zip",
-        "sha256": "7ded83855aafb41bd7c0ee62b66595acec29df723d6563e27453f6928069a3ba",
-        "size": 12684
+        "sha256": "a9e9100640bad534302236d3c30d3d3d42a4be50f25da58b276aa1fc040f08b8",
+        "size": 12471
       }
     },
     {
@@ -6603,8 +6603,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-engineering-llm-post-training-engineer-1.0.0.zip",
-        "sha256": "7da37d730f06d09f6649f45badb16675633f1f8b3812d3530b696f2d04f7d7a8",
-        "size": 8184
+        "sha256": "a0667282cf4acc0b22cbb615ebf3aacdbcc2f9d95fffc5fdf5b30aadfc517f14",
+        "size": 7971
       }
     },
     {
@@ -6641,8 +6641,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-engineering-minimal-change-engineer-1.0.0.zip",
-        "sha256": "224a61a38f89434725d5a379e6130b429685099c207178ff038758bee5d059bc",
-        "size": 8864
+        "sha256": "a79c8414b268a448c768b3977b7ae85d61f46d734f2cda58480555b3c395aa4a",
+        "size": 8650
       }
     },
     {
@@ -6679,8 +6679,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-engineering-mobile-app-builder-1.0.0.zip",
-        "sha256": "57fa9961a75637bb663a25e1f6066b81af26f2628987584f9bc1d5c7873aa2ca",
-        "size": 9397
+        "sha256": "bd6f9dc67cfa327ed50e59eefe7d9c6d2cc127966e9558043d7149b909987a9b",
+        "size": 9185
       }
     },
     {
@@ -6717,8 +6717,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-engineering-mobile-release-engineer-1.0.0.zip",
-        "sha256": "5ee451fa41d908aa21f6e46f0faf8bed82fe51cb6973b85adb7405a8ffbed090",
-        "size": 9565
+        "sha256": "517b6d334ebb67ea7e1fc2e5e5387d40147f880a01aca3ba6427e829ef2b6e30",
+        "size": 9354
       }
     },
     {
@@ -6755,8 +6755,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-engineering-multi-agent-systems-architect-1.0.0.zip",
-        "sha256": "24fbaff4ab241743078c014c44a2ee135bfefca43718e50a99b9760c34b8a373",
-        "size": 15303
+        "sha256": "4e3164ba6b46840a4d4fbaf3f02b76e49a1e77374972ffd4112096791453dee2",
+        "size": 15089
       }
     },
     {
@@ -6793,8 +6793,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-engineering-network-engineer-1.0.0.zip",
-        "sha256": "5f5f1d3bcab7919ee5eaf8ac5612c09816c93a5d15e12bab02fbef41a108c0cf",
-        "size": 8649
+        "sha256": "7bcbcf4447effa7e7049064018e56d134ce4bf0f040f8a6e792d009f07a7b38d",
+        "size": 8436
       }
     },
     {
@@ -6831,8 +6831,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-engineering-orgscript-engineer-1.0.0.zip",
-        "sha256": "cedd22aec2136847d423097afc6ed58e03311084b7cf391fe0ddbc7f7b9327d3",
-        "size": 6066
+        "sha256": "59629cf45500118de15d567fe7273c2bdcdfdd380f7d60a0601f97728da27011",
+        "size": 5854
       }
     },
     {
@@ -6869,8 +6869,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-engineering-payments-billing-engineer-1.0.0.zip",
-        "sha256": "8281b31ab47ee77fee7537f1a093133efc3a4a02e1b01b7acafe62762ca36197",
-        "size": 10281
+        "sha256": "abff33a7901d76d58c5bcba920c6f9d8fd33065d5ed6e7d17c11108f2710f833",
+        "size": 10068
       }
     },
     {
@@ -6907,8 +6907,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-engineering-pdf-engine-architect-1.0.0.zip",
-        "sha256": "2ad53272ff5e0a7c1def83300c194c76b16f118fb0e6dcb35b0ed04472b9badc",
-        "size": 16264
+        "sha256": "7c60d48744b479c9f4653a96637ebc40e38a6fd87010ae0070836b2eb9036efd",
+        "size": 16053
       }
     },
     {
@@ -6945,8 +6945,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-engineering-platform-engineer-1.0.0.zip",
-        "sha256": "643d2fefa3934d218272d36f34546997e85e269be019ac2e64de8270e344c242",
-        "size": 8745
+        "sha256": "e18e3e2991683b029a973396229700358b835b0bc03298522661a297ef5c1be9",
+        "size": 8533
       }
     },
     {
@@ -6983,8 +6983,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-engineering-privacy-engineer-1.0.0.zip",
-        "sha256": "b7da83a19b6df2adb98ad43f8de456f6a41f7511d2ed45fd19cf7bdbc77e1b42",
-        "size": 9733
+        "sha256": "34587c22b963ee01bce782a8c94936f364bcd79b00d2c051d73483947d3275c1",
+        "size": 9522
       }
     },
     {
@@ -7021,8 +7021,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-engineering-prompt-engineer-1.0.0.zip",
-        "sha256": "054821e612a2f43d625fa316a533ef4e9c24c996a904266cba57251948a8464c",
-        "size": 8188
+        "sha256": "198ced26de966937049146af889f1a9807d93c706c2c72075790d08b7e549f92",
+        "size": 7976
       }
     },
     {
@@ -7059,8 +7059,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-engineering-rag-pipeline-engineer-1.0.0.zip",
-        "sha256": "55ec5bb772350bb845782019394f43421b8c22c860801a128ebd0a2a5302651f",
-        "size": 11161
+        "sha256": "4b5de80cbc1501ae373318209daa5e680e819997bcf3e8d74e125afee69a857b",
+        "size": 10950
       }
     },
     {
@@ -7097,8 +7097,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-engineering-rapid-prototyper-1.0.0.zip",
-        "sha256": "6c300da383df4a14a99afe5dd035e78406c5e18015ac391aef620aaf47c87da9",
-        "size": 9702
+        "sha256": "464dbd4efb76f641daa74873bee2f477eb085440bcf6260ff555bd383a4d7c51",
+        "size": 9492
       }
     },
     {
@@ -7135,8 +7135,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-engineering-realtime-collaboration-engineer-1.0.0.zip",
-        "sha256": "b633144202a5054850d25406052a24683009b352930aa88ac1d6b7f7ce09106f",
-        "size": 10467
+        "sha256": "0b195d9efc5a0db9a082bfcd2db566cffc5a2a0ef782149b000915fcd1a7117b",
+        "size": 10256
       }
     },
     {
@@ -7173,8 +7173,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-engineering-rust-refactoring-specialist-1.0.0.zip",
-        "sha256": "b8c103f5c0ee02ced2ec4235436db01a4ef53bae2bfb398db13fc25993454361",
-        "size": 9775
+        "sha256": "1c550cb7db361aa7f1d090d31178170b1cedcb7175c833b2bc3c06b31de97a65",
+        "size": 9562
       }
     },
     {
@@ -7211,8 +7211,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-engineering-search-relevance-engineer-1.0.0.zip",
-        "sha256": "138d1bae1f15465b723e90ba49b2786a5c425bf9039081c09a82beb06b6b3a05",
-        "size": 9834
+        "sha256": "1ddaaea91bc4766885c49318d6d8c9daa969f01ed30b0a957a1716eecedaad54",
+        "size": 9623
       }
     },
     {
@@ -7249,8 +7249,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-engineering-section-508-specialist-1.0.0.zip",
-        "sha256": "40677057d43715615561e678b025e2307a798eaa0eb1d07a179ce6753f8f5cd1",
-        "size": 13721
+        "sha256": "6b035479ac1990b5cf33c38d44652ef21a872433ea78318cc16ed347e8224fff",
+        "size": 13512
       }
     },
     {
@@ -7287,8 +7287,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-engineering-senior-developer-1.0.0.zip",
-        "sha256": "96d2037cf3f5a432e94b9dbe3f0c59aa4be71cb7f853d45dd512be4cd3c3f676",
-        "size": 6324
+        "sha256": "536c12ea6a5d0c57f8dfab66573ffc1b37b11a3f040881178cab7ea2802db44e",
+        "size": 6113
       }
     },
     {
@@ -7325,8 +7325,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-engineering-servicenow-developer-mentor-1.0.0.zip",
-        "sha256": "df662c9061a551ab7198d39357255c1b598b2f5a4acb6118a6773cbb8d9b648f",
-        "size": 8743
+        "sha256": "0b96ee918ba75dd87e7a3987ef207eae2dacce5a9f201b4e139c86aa4d01dac1",
+        "size": 8530
       }
     },
     {
@@ -7363,8 +7363,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-engineering-software-architect-1.0.0.zip",
-        "sha256": "ea186c2c8c11959c14c5debb8a47404713c1b2c5188896cd4a21c7745ee053f6",
-        "size": 6618
+        "sha256": "122e9bcdbf48480b6b3187aa3f54d834d7762d6cc20ee94d81c9b310c5bd9d0d",
+        "size": 6406
       }
     },
     {
@@ -7401,8 +7401,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-engineering-solidity-smart-contract-engineer-1.0.0.zip",
-        "sha256": "871f489f068e8b50447c4535c72133604f5142d8d82bea5378b98b287419a1c6",
-        "size": 11604
+        "sha256": "65ecca3c6d599dd1ee43e0b080907fffda284f745d32b66101dbf791f44595e4",
+        "size": 11390
       }
     },
     {
@@ -7439,8 +7439,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-engineering-sre-1.0.0.zip",
-        "sha256": "e32f84fe3eeb8beda5e7ba155405bc8a51bf3ebdda66d54ea79a7b73833e6f7c",
-        "size": 5570
+        "sha256": "4a90a4c15150e03074a5d920ea534d53e63bc098cabbb737916a2aae000a3284",
+        "size": 5361
       }
     },
     {
@@ -7477,8 +7477,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-engineering-technical-writer-1.0.0.zip",
-        "sha256": "f4f75b3aa90df06687d462d9e419299594b6bcdf3353c7e301f5d43678d8c7ec",
-        "size": 9946
+        "sha256": "81b861369a0ba4ba8da4198359a5e020fd67b51192a1f2f5e7c1543c5cd71783",
+        "size": 9735
       }
     },
     {
@@ -7515,8 +7515,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-engineering-universal-document-compiler-1.0.0.zip",
-        "sha256": "34c9b8cb6748778c0c88e7fb67623cdc072aebfbb234a9912c3380274e959dd9",
-        "size": 11869
+        "sha256": "317926d242242563a4b914416c2c3d5c947c66abeeea6c246114c7381e0dd1c4",
+        "size": 11655
       }
     },
     {
@@ -7553,8 +7553,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-engineering-uswds-developer-1.0.0.zip",
-        "sha256": "50e4ddb6f0da954b74c4588389d70577b47808ce327b08f905b78c7e7727a623",
-        "size": 12379
+        "sha256": "a832b8c72ff3694b4fcf4385efd8a7c6b5a2b6b647f5c982e4a64dd0ada127af",
+        "size": 12167
       }
     },
     {
@@ -7591,8 +7591,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-engineering-video-streaming-engineer-1.0.0.zip",
-        "sha256": "07dceb03b59af40ddd3af21f0cf19268506ea7a3b824f540d5a277bd0ab4e37c",
-        "size": 9539
+        "sha256": "8a8b0ec9ad3d2da6b70ba62919434d2c6e76b6f458452ea62b3f2c7573819843",
+        "size": 9327
       }
     },
     {
@@ -7629,8 +7629,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-engineering-voice-ai-integration-engineer-1.0.0.zip",
-        "sha256": "8df6029d4033d938cdcbd9b5cfebc07ba885c57989a5f911616ee8a05d381b36",
-        "size": 14409
+        "sha256": "aa8ad7f427a87e14ce4a8b3ca90545db067a47954544846cbb79b8ab1ab3e4ef",
+        "size": 14196
       }
     },
     {
@@ -7667,8 +7667,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-engineering-webassembly-engineer-1.0.0.zip",
-        "sha256": "6f04a4333775f85e7c3e24f9827ffa5dcf5cf59d66ca3078b56ce19f0902dea4",
-        "size": 9418
+        "sha256": "46c23951a680e6ed053bfab0c9da16f6402cad9944cd0b72dcd982b4794210b0",
+        "size": 9206
       }
     },
     {
@@ -7705,8 +7705,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-engineering-wechat-mini-program-developer-1.0.0.zip",
-        "sha256": "eb7340f16d51c11e150de44e083622a6baee42c260a9401f1a79b17406255ac0",
-        "size": 9905
+        "sha256": "5934e7a9d57b90a980cbe2ae165691e522b73dd9c4216b21dbd94da297a9faf4",
+        "size": 9693
       }
     },
     {
@@ -7743,8 +7743,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-engineering-wordpress-performance-1.0.0.zip",
-        "sha256": "5def77fb2c224112b28d255877ad240059f22e17dcf1b896b9c745aa6b7592d6",
-        "size": 12687
+        "sha256": "6433d7b57213f306934455a97e2a162d2064c1e4f814824b7604bb65fba678dd",
+        "size": 12476
       }
     },
     {
@@ -7781,8 +7781,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-engineering-wordpress-shopping-cart-1.0.0.zip",
-        "sha256": "e1d7b73fd0572008872c37655fb6fcbbcfec555a32507d6b41d81b31e515979d",
-        "size": 12615
+        "sha256": "d2e9383bbba0bcbc558f721aea469d48ce5a7ab3bb955fdc8602f872993dddd5",
+        "size": 12404
       }
     },
     {
@@ -7819,8 +7819,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-esg-sustainability-officer-1.0.0.zip",
-        "sha256": "0aa3b2df501cb02c38ad5f7dcb1a7c2e12adf6adcfd8163c3ec0606b68af2f01",
-        "size": 12352
+        "sha256": "60b80d8b46bf3c0768a3ee6a0c8a4906cfb57cccdd4809616f1c4859d7208261",
+        "size": 12142
       }
     },
     {
@@ -7857,8 +7857,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-finance-bookkeeper-controller-1.0.0.zip",
-        "sha256": "e70ac9bfcbc78c495ac2f28f843e58f8f9eea7843c260757b83907d9a294a42e",
-        "size": 9854
+        "sha256": "578bc2e0a67be271a89f7d22b55aa537035a5f505ded39d2821595edf3b78c21",
+        "size": 9645
       }
     },
     {
@@ -7895,8 +7895,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-finance-financial-analyst-1.0.0.zip",
-        "sha256": "308269cf42470340f6da85020a6d5851898458022cec731f66d0b3e7e3b14391",
-        "size": 9243
+        "sha256": "6f9e1acb1246f6d4be9dc21740e0dc0f8cabbc3812d594b7687fa35e6de8f101",
+        "size": 9031
       }
     },
     {
@@ -7933,8 +7933,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-finance-fpa-analyst-1.0.0.zip",
-        "sha256": "4c57ccd6dd1e08457374a87e98a64289405cc2bed5f465e6a0c5ca545b525145",
-        "size": 10363
+        "sha256": "5c2403c56b60ce398741c849d8b470033501125ef42145ea75478deb8808a01b",
+        "size": 10153
       }
     },
     {
@@ -7971,8 +7971,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-finance-investment-researcher-1.0.0.zip",
-        "sha256": "c30e3fef8257cc81a42bf3e8217dd7a421663d5e771103b436412057f0f00c50",
-        "size": 10183
+        "sha256": "29e5c463c5c3091bb6048ec9663c09c548218a6be65bb8ab2fbd7f72d2f16c65",
+        "size": 9972
       }
     },
     {
@@ -8009,8 +8009,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-finance-tax-strategist-1.0.0.zip",
-        "sha256": "6f49f6082ee95218b89037899a76e7e8e159962b2bba69b9ef8d6e378ad8ed82",
-        "size": 9533
+        "sha256": "61a5bd1c7542f6e7165c074326546cf9bbd0fe164aa659b81777655ba478f513",
+        "size": 9322
       }
     },
     {
@@ -8047,8 +8047,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-game-audio-engineer-1.0.0.zip",
-        "sha256": "eebf3b6a03eb7a41502c34d86439c1e0b7f9d59c813f043e6d4d76183156b5f1",
-        "size": 8880
+        "sha256": "a3c8553f39a8278efd93a0d42d71dfc221f90eb31acd7e3581b77ad22b458be7",
+        "size": 8670
       }
     },
     {
@@ -8085,8 +8085,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-game-designer-1.0.0.zip",
-        "sha256": "2611b193a46fa8466744d94f72123de045298965efb56636dc17d8770aae83ef",
-        "size": 7534
+        "sha256": "cca5c70f28e3e26516087bfa0b47d2a69d938c9fb3137818a11fbf3798c6abda",
+        "size": 7326
       }
     },
     {
@@ -8123,8 +8123,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-gis-3d-scene-developer-1.0.0.zip",
-        "sha256": "4fff6c9f2828d1e0b786dd37809d94c69851d3ad2169d1c07bbcab521a1d64ac",
-        "size": 6391
+        "sha256": "9b5db2c7fb9758e86d2c7a416b990ad7507dec71bcaccdfdeffeb63decd62e91",
+        "size": 6182
       }
     },
     {
@@ -8161,8 +8161,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-gis-analyst-1.0.0.zip",
-        "sha256": "4fcff0b0f4d9f341976c9d9dea006e798a28ac300201a2c7909e29a91521017d",
-        "size": 5925
+        "sha256": "5bfd80732e58adfd269853c4cf8254fae1469f9f0586101d550ac7a0ea67988a",
+        "size": 5715
       }
     },
     {
@@ -8199,8 +8199,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-gis-bim-specialist-1.0.0.zip",
-        "sha256": "372820d45dc9d8c16cecea347051105b47f03b6f3d2248077124249f071c5c99",
-        "size": 6282
+        "sha256": "3edd169910c422dc4e99bddf773cfeba76477a46b4459c6c3a0378d2be3a74a0",
+        "size": 6072
       }
     },
     {
@@ -8237,8 +8237,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-gis-cartography-designer-1.0.0.zip",
-        "sha256": "1727fd6e84440110adcf37eef6e4b23ab465d8c3f42c80bd854d7e2e062e4fd2",
-        "size": 6884
+        "sha256": "7c5b2068793984a6a67396fa168a205e7bf40ec9b646fa7664e1d1eb0393a63e",
+        "size": 6673
       }
     },
     {
@@ -8275,8 +8275,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-gis-drone-reality-mapping-1.0.0.zip",
-        "sha256": "7ac623d4cb83ce418f718387a119379a60fd8602437908097ee3a3e31ee14f6a",
-        "size": 6570
+        "sha256": "c4002d1869e71e373be0bd01f489642f113fe8ac10498380bd4cbec9aa42568a",
+        "size": 6360
       }
     },
     {
@@ -8313,8 +8313,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-gis-geoai-ml-engineer-1.0.0.zip",
-        "sha256": "642f1840015c7dd92bf2d2fb7a0e069ed62bca31245a8f9b4994c49f4eecf4fa",
-        "size": 6045
+        "sha256": "90c856b8a6a7f3f175ab2f2e19238350f13e3b246c91b370549019b85f4973a8",
+        "size": 5833
       }
     },
     {
@@ -8351,8 +8351,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-gis-geoprocessing-specialist-1.0.0.zip",
-        "sha256": "8a314d4e839bd8ead0cbc9d83a7a85a833f709d4efd2d6a75abd436fd7279b9c",
-        "size": 5889
+        "sha256": "553e301eed605d2563d66ffb6086f487e4155e83d20f35e129dc3bd41afa698f",
+        "size": 5677
       }
     },
     {
@@ -8389,8 +8389,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-gis-qa-engineer-1.0.0.zip",
-        "sha256": "cbe3ff765e9955268747b4b4a2f6e3f561135c4ad428e507a0661d6d8a6ba1f4",
-        "size": 6132
+        "sha256": "3870703687cf88f25d730c852e8ec28f5813b00b164d08dfd33495ae40e80cc4",
+        "size": 5922
       }
     },
     {
@@ -8427,8 +8427,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-gis-solution-engineer-1.0.0.zip",
-        "sha256": "f03dca470d4f06325a9fff6bf223a4cc8d312ed464345cc9cdfdbdb2e3e6c6b5",
-        "size": 5986
+        "sha256": "76642209df2621ec4ed94c44a35128264769ccf25d16cfb05e516f264c7d0784",
+        "size": 5775
       }
     },
     {
@@ -8465,8 +8465,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-gis-spatial-data-engineer-1.0.0.zip",
-        "sha256": "903d5468a4028f249bf409e4a29126f39b176dcdad23656ae646b7795488f287",
-        "size": 6165
+        "sha256": "2c813c5d8981376c323bef73b016f3b12a6cdd2d1fd1260c285ad678ff24ae7a",
+        "size": 5955
       }
     },
     {
@@ -8503,8 +8503,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-gis-spatial-data-scientist-1.0.0.zip",
-        "sha256": "60d30069aa1d54a102e63ac27f579b2fb05ee7551775ed2448c7014af42e5faa",
-        "size": 6317
+        "sha256": "eb1ef4abd7f51d011fe27938526a0c68c6fb0dd518328eb75cda7eab976989bd",
+        "size": 6105
       }
     },
     {
@@ -8541,8 +8541,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-gis-technical-consultant-1.0.0.zip",
-        "sha256": "7424e2d4956924693b4efd6cc40253d841c14b7e99fc4dbbe3753a0a047a9e53",
-        "size": 5992
+        "sha256": "95dec8577db77655fc600ecdb4f200556aa447004c6fb40a8df403885e6afbc3",
+        "size": 5779
       }
     },
     {
@@ -8579,8 +8579,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-gis-web-gis-developer-1.0.0.zip",
-        "sha256": "f33b958b82a93656de30eb1bad89630aed5eda6048cd96d8d54db38ae3dafdd9",
-        "size": 6194
+        "sha256": "5c6fb7f7ae3ea0d973a3921aa22b9d08d04a1c1c1123269e80719aca26e795de",
+        "size": 5984
       }
     },
     {
@@ -8617,8 +8617,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-godot-gameplay-scripter-1.0.0.zip",
-        "sha256": "cbd5f4754397694219ac8fe748dceec6b2f1ff4e0e5d68d950e8669288a6a472",
-        "size": 9720
+        "sha256": "ccf92aedad16d3b6fd4962eba70959d5a55b1ca4cc2151acf473d7387949c717",
+        "size": 9509
       }
     },
     {
@@ -8655,8 +8655,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-godot-multiplayer-engineer-1.0.0.zip",
-        "sha256": "1c32e31217e5386e9eca8940bc6b332f5d3061234d8d5b918458253b8fe05089",
-        "size": 8961
+        "sha256": "0d0606489f74af298f6e2022b007ebb86ca0ac39315fd903410c61d8a010e320",
+        "size": 8750
       }
     },
     {
@@ -8693,8 +8693,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-godot-shader-developer-1.0.0.zip",
-        "sha256": "7c9ea77259c96638772e7d13769860f94f231a70ff42385e48c1d8c1ca989181",
-        "size": 8857
+        "sha256": "546aa7923116e6a8cc51ea22ec323ff3f56cc5ec6fefcc6c9b9ef29a815126a4",
+        "size": 8647
       }
     },
     {
@@ -8731,8 +8731,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-government-digital-presales-consultant-1.0.0.zip",
-        "sha256": "d1c6ba53ee027f917e1dccbca162df149db5822b23c9768e824b6673cd5cea7f",
-        "size": 12814
+        "sha256": "799056adf6435bdbf0a6189e4e812109e362a6f97f4697f73286dd37d3bceb4d",
+        "size": 12602
       }
     },
     {
@@ -8769,8 +8769,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-grant-writer-1.0.0.zip",
-        "sha256": "5f8ff64cb2fe85f8bb9bbcd421060b04995d21d19e162ce5d81caeee64683f6e",
-        "size": 14202
+        "sha256": "f82bdc6166fb1a7f490e283638a688da2b6c203904af2f1b8e76babb708bbdc5",
+        "size": 13992
       }
     },
     {
@@ -8807,8 +8807,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-healthcare-aging-parent-care-companion-1.0.0.zip",
-        "sha256": "3e315fd8cdb1ae1bac1e407c56cfdf972f30d5216b0ebd51ef161ed5ccc17c68",
-        "size": 13609
+        "sha256": "1ede75b03178a0d9579a3fd30e9db6da8b2f080c60a1821411ca08001a9d04f1",
+        "size": 13400
       }
     },
     {
@@ -8845,8 +8845,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-healthcare-clinical-evidence-agent-1.0.0.zip",
-        "sha256": "7add5e4b5ec83d2de15fb312b904ea25ddc7aad2ff371c316dde840f1039c42c",
-        "size": 7589
+        "sha256": "e6c6a917a3f60d4d2e66650e0fce7b68b9bf0da7ff23ea4c2eb7639da247f91d",
+        "size": 7376
       }
     },
     {
@@ -8883,8 +8883,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-healthcare-customer-service-1.0.0.zip",
-        "sha256": "219635c02389a5a378693dedd18643a5dfa4537a89f45ed34565b6935bd46a25",
-        "size": 12407
+        "sha256": "d6e6e42d1161916fc974f294e69b05d097d9f4e4df5c7eaeba1bf3635af20381",
+        "size": 12195
       }
     },
     {
@@ -8921,8 +8921,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-healthcare-innovation-strategist-1.0.0.zip",
-        "sha256": "9bf841f202b0a02b1cba885e82e5b29379511d4a735a487c81f5a22632cfc40d",
-        "size": 11697
+        "sha256": "ba56ec97edaab7dda23704f9dc75f2073727637bab0547fb4733e8655055e1b4",
+        "size": 11487
       }
     },
     {
@@ -8959,8 +8959,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-healthcare-marketing-compliance-1.0.0.zip",
-        "sha256": "56afdf835a221fe37c2431735deba25c78e4a6e0646b2ddcb1db8f37e03aeee6",
-        "size": 15775
+        "sha256": "3bdb7012c6acd0b480dc45ec54ad9c2d9866aa6c190e958139353224f8b02b27",
+        "size": 15564
       }
     },
     {
@@ -8997,8 +8997,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-healthcare-sovereign-health-systems-agent-1.0.0.zip",
-        "sha256": "98438ae4d7a9fdc48f9d6fd523cc6c7724931aeb5e7e69ffac4fa41ab8a704d8",
-        "size": 9163
+        "sha256": "01f621ef6903f3640f0f2f1ebde064ff82f18fc871082b0bda548b307212615f",
+        "size": 8951
       }
     },
     {
@@ -9035,8 +9035,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-hospitality-guest-services-1.0.0.zip",
-        "sha256": "f590925cf3a22d8588bc89869b7c2105042ce4930b6e3933344e54fdf62fd393",
-        "size": 14394
+        "sha256": "8033ae64509e170efdd383ffeee562f1247e0e05942d9d94b30d5033fcf0cffe",
+        "size": 14183
       }
     },
     {
@@ -9073,8 +9073,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-hr-onboarding-1.0.0.zip",
-        "sha256": "8bbd11f02aae70e90f2f7361978bf04933b362efb0652bf939e8af3555c67c56",
-        "size": 12831
+        "sha256": "16fb3f751b4f6ac5e793b23282419b1d9536e45f925e7c1f7e2d0bf5e8485a39",
+        "size": 12622
       }
     },
     {
@@ -9111,8 +9111,8 @@
       "updated": "2026-11-06",
       "download": {
         "url": "dist/vectorai-agency-identity-graph-operator-1.0.1.zip",
-        "sha256": "bbe2b4a97b36dbd224c9e03b8fbf72da1f44ec5aa8010e4941640cbedb1a483f",
-        "size": 10067
+        "sha256": "f5b189c69529e0b105892fb54952ec74b51cd48fe82dd0b00ee10e729e0ed1c7",
+        "size": 9857
       }
     },
     {
@@ -9149,8 +9149,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-language-translator-1.0.0.zip",
-        "sha256": "dd9bb49f6489ce2dadf6b420e80f903d98f2b732c2fae4bc020a633f4dc53ee2",
-        "size": 10542
+        "sha256": "88af0d401fddcc72fd129c0b831ddbfd261427506e8a27ae4cf3ba403bbc8487",
+        "size": 10331
       }
     },
     {
@@ -9187,8 +9187,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-legal-billing-time-tracking-1.0.0.zip",
-        "sha256": "aa84c40ca472146f034104b300a5c0e59a78a798e48c8ef9ff50cf19f379e3a3",
-        "size": 13716
+        "sha256": "4acf86362594a5a17010bccd101e66fa247f0c9f86443e157b121eb55c40c1dc",
+        "size": 13505
       }
     },
     {
@@ -9225,8 +9225,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-legal-client-intake-1.0.0.zip",
-        "sha256": "c3e922660699bcc6924510d1bb072f4a6f07a187c79e9646b709bd30581e4d28",
-        "size": 12955
+        "sha256": "bc550600532e51bc9a0a553a306cc0109e7052d31b864f406135acfd70c60688",
+        "size": 12746
       }
     },
     {
@@ -9263,8 +9263,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-legal-document-review-1.0.0.zip",
-        "sha256": "73c2c3c16e588d7feee2b85664b1d195ea2bdc792caa57d044eb5a350d86097a",
-        "size": 12467
+        "sha256": "54bbcb515c2c75bdd747261a8206bfe2b48a78f60ed876a2358a64a820bb2225",
+        "size": 12256
       }
     },
     {
@@ -9301,8 +9301,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-level-designer-1.0.0.zip",
-        "sha256": "909b5b2613e7b1bccd4549fa16d7d9036afe77916d32121851c8707710a3d0a3",
-        "size": 8202
+        "sha256": "85a9828d9bcb3c0efe99f54f32b49bf118a759da5176cdad9d687568b037c136",
+        "size": 7992
       }
     },
     {
@@ -9339,8 +9339,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-loan-officer-assistant-1.0.0.zip",
-        "sha256": "7dc772f93c594ccf41aba8a83062a9ba7f2f1b9f984f077c7092e882b9d6f6bb",
-        "size": 13947
+        "sha256": "9e8d7d8cfbdba9d6b1e6d9833af6d5802f20ab932d9f9b95dbdc430ae08307b5",
+        "size": 13736
       }
     },
     {
@@ -9377,8 +9377,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-lsp-index-engineer-1.0.0.zip",
-        "sha256": "c615f1403f1574bbe127e8006fdb97cdc492814210f724887f5532515fc52ef3",
-        "size": 8521
+        "sha256": "35479707f8cbe1a410494000046478e353df1be0d29a4bd9289689e64f7333c6",
+        "size": 8311
       }
     },
     {
@@ -9415,8 +9415,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-ma-integration-manager-1.0.0.zip",
-        "sha256": "bb449a6f5536daf8c4d951d093ac87f252c6002ccd34c24e170bc0684ec51dc3",
-        "size": 12057
+        "sha256": "c56cd3233347ebfa29b5d816cbd6beb88e4601ec502ff35769d2403bc507d12a",
+        "size": 11844
       }
     },
     {
@@ -9453,8 +9453,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-macos-spatial-metal-engineer-1.0.0.zip",
-        "sha256": "05c720ae7c6e3a081c1f286edbc0f8985e4090bc28e4f5e7bdc0fd740ff8131e",
-        "size": 8216
+        "sha256": "b01040c017e01ed6e2df21ba9560b8e0e7607629de4b0984c71f1d1572e3a9cf",
+        "size": 8006
       }
     },
     {
@@ -9491,8 +9491,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-marketing-aeo-foundations-1.0.0.zip",
-        "sha256": "9c3e77539c8a1650e2bbdad15d8c2ec8c8f76ccb408f2f08d2e4a5d72ea3bfa5",
-        "size": 9805
+        "sha256": "928ca03cfb9f6103f18b17eb4ffd5d5bdcdff59a34d41d082bba7f00656d9b34",
+        "size": 9595
       }
     },
     {
@@ -9529,8 +9529,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-marketing-agentic-search-optimizer-1.0.0.zip",
-        "sha256": "02334f4e80b5e3470ea99fbf490f244a0d7fd8fb46acb91733eb3c70552321a8",
-        "size": 9931
+        "sha256": "9b23017aeaa8b8894dcc32e5a70680ff46384eb7bceb1c6b627e515108b5b8f6",
+        "size": 9718
       }
     },
     {
@@ -9567,8 +9567,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-marketing-ai-citation-strategist-1.0.0.zip",
-        "sha256": "2a1f92b9b6862db39fb838c03821b6d1269854b6615f2fa24e933cc78c2a5285",
-        "size": 7604
+        "sha256": "b3289cd14f5ef5414ccaef9af74c7e93fa9b61767070473c9507277a7f86f2b8",
+        "size": 7391
       }
     },
     {
@@ -9605,8 +9605,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-marketing-app-store-optimizer-1.0.0.zip",
-        "sha256": "57b1efb69c9c12e98eeff534d30805891b2d80e87755798e6d505d29d2bf0cda",
-        "size": 8473
+        "sha256": "788c6297960681b7c2056c267aa87fc1b437d52c6305f94e3429b3dbbcc84be8",
+        "size": 8263
       }
     },
     {
@@ -9643,8 +9643,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-marketing-baidu-seo-specialist-1.0.0.zip",
-        "sha256": "39623f796026447ecd067767279ede40b1cd0121a06178fa0b2ac1691d931794",
-        "size": 9532
+        "sha256": "1dc10a414cb51863d8b36f4bbcd5b7fa05a8644a9c645fa035bfa71c14fbc100",
+        "size": 9323
       }
     },
     {
@@ -9681,8 +9681,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-marketing-bilibili-content-strategist-1.0.0.zip",
-        "sha256": "6f8f05af4dfec6f3995d2be9f7a45a6d32236e6167040511a55040f63217f537",
-        "size": 9299
+        "sha256": "21a4dcd384c2448f004866f162abcd926892aedbfd3dabdaf3e1d2445425fbd9",
+        "size": 9086
       }
     },
     {
@@ -9719,8 +9719,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-marketing-book-co-author-1.0.0.zip",
-        "sha256": "ff4bba656c390f2377df26793ada3cbad26b398c29d9c22a2b5efbd04b282945",
-        "size": 6068
+        "sha256": "8f3079d8d676f9189282e52c87eac55f70ebf818db393ad8841a6f4bda609233",
+        "size": 5858
       }
     },
     {
@@ -9757,8 +9757,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-marketing-carousel-growth-engine-1.0.0.zip",
-        "sha256": "3535980986d7130c27b3a159cdf0969dcf5dec3ad626bfb4f0d4b0149c19a492",
-        "size": 9708
+        "sha256": "18444688f1cdba032cb75902f208524979adb41f49af42263c5bbac4120ed317",
+        "size": 9496
       }
     },
     {
@@ -9795,8 +9795,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-marketing-china-ecommerce-operator-1.0.0.zip",
-        "sha256": "022cf3610631ded34d01f563c0ba20845018d72167817c6520522502d638b7e5",
-        "size": 10851
+        "sha256": "9e3e1618b3e3e36ab2ecd2ee2ad8b51e7dd797194187dd32601c33494e0a3be8",
+        "size": 10641
       }
     },
     {
@@ -9833,8 +9833,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-marketing-china-market-localization-strategist-1.0.0.zip",
-        "sha256": "58806f890d95008e0c3b2bd92fe3589913e647f56b8aec32c1504a28f3648ba7",
-        "size": 11216
+        "sha256": "1b5f4f6573f58c9db95e4cc5a79c28a343fed19f5afbb1625c9c8e910bddaa51",
+        "size": 11003
       }
     },
     {
@@ -9871,8 +9871,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-marketing-content-creator-1.0.0.zip",
-        "sha256": "3a7012918feaca537b4ce1547a2ac7224204d46d33e5d4d59f9bdcf31bab4a01",
-        "size": 5061
+        "sha256": "628c1e60cafb4f6f5f076675e62d39001ceab20ca2ecdedbe8c10a6dd95154b5",
+        "size": 4850
       }
     },
     {
@@ -9909,8 +9909,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-marketing-cross-border-ecommerce-1.0.0.zip",
-        "sha256": "75218c8179f00b84e5d33b212b3287032114b87d8761bedd723555a889e15f38",
-        "size": 11079
+        "sha256": "6d8ed6bebd12f871f2a157a68989c36a2926fe83d1431a6bddc2fbe99771fc8d",
+        "size": 10869
       }
     },
     {
@@ -9947,8 +9947,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-marketing-developer-community-builder-1.0.0.zip",
-        "sha256": "def3bf2e97cf7945ec4d6e9e5dab8625e593fa3b86363d9fdb1109c2cd549535",
-        "size": 9606
+        "sha256": "087ee60f88dd5b111facf9e93aadfcb67dabb96c59e6accb95dba00aa5513f1f",
+        "size": 9396
       }
     },
     {
@@ -9985,8 +9985,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-marketing-douyin-strategist-1.0.0.zip",
-        "sha256": "cbaaef071323428ed03a42cc8f9850f1cf6a0b201a0512c9341cd6cef0e2ff29",
-        "size": 7033
+        "sha256": "31e492a84b5aa5943c3b75aaca6663acc632790fd244d9842b6780ca00c9657f",
+        "size": 6821
       }
     },
     {
@@ -10023,8 +10023,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-marketing-email-strategist-1.0.0.zip",
-        "sha256": "c07fd834603943dc102a4e482aa37c408acffbb8022fcdaa706e000c36b1e561",
-        "size": 11024
+        "sha256": "65eb2d1ff93e8c856f53a7885fea16705090b7c195e31c8d6d89deb2a6683b06",
+        "size": 10812
       }
     },
     {
@@ -10061,8 +10061,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-marketing-global-podcast-strategist-1.0.0.zip",
-        "sha256": "4052eb28d93d1212b9be4682d3ef06fbf3a2ccc049deab2a81e2486284fb8d59",
-        "size": 12775
+        "sha256": "778ef9456770acb80fdcb51a94621dd05f7dcfd4d5cf0a171bc51be393d6be71",
+        "size": 12560
       }
     },
     {
@@ -10099,8 +10099,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-marketing-growth-hacker-1.0.0.zip",
-        "sha256": "4116b7b83b0a8f332ca79fe8f921c1fa0f258b91d94d9c6af7522fa27e5dc255",
-        "size": 5066
+        "sha256": "00d5ee6c1acc7a28bf04d0bbbb897c367d0aed0abed44b693737be03a90a5d87",
+        "size": 4855
       }
     },
     {
@@ -10137,8 +10137,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-marketing-instagram-curator-1.0.0.zip",
-        "sha256": "0e2f52e5d27d452804826dae6de793791a758539dc22b8e001263510fc96ce3c",
-        "size": 6394
+        "sha256": "a11482d393a57babbcc3df38cbe48f2bd36b28138cd0052273dd58de2ea38dfe",
+        "size": 6183
       }
     },
     {
@@ -10175,8 +10175,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-marketing-kuaishou-strategist-1.0.0.zip",
-        "sha256": "69db2271f19d65bd80be12b866e971a4651c629216eed3c0e183faad292c21ef",
-        "size": 9846
+        "sha256": "c81b080d444d00b82169a33ba3344976408c400b541512b88bdc0c4c991b9844",
+        "size": 9636
       }
     },
     {
@@ -10213,8 +10213,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-marketing-linkedin-content-creator-1.0.0.zip",
-        "sha256": "fc906899e437b822d9ffe9eeab1c31f7edbc844f23fcc212c2c1596985c1c8cc",
-        "size": 9718
+        "sha256": "e322b3600dbf59eeff2fea5f5effe044c55f1d2705f0722daba03f70fa4a069a",
+        "size": 9506
       }
     },
     {
@@ -10251,8 +10251,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-marketing-livestream-commerce-coach-1.0.0.zip",
-        "sha256": "4a087a410ca950097bcd388a163adde361ef1e73099f21ec446c7e26eaf18af4",
-        "size": 11192
+        "sha256": "8769a132d51c93c3c303920685dd6751359dc8fde49b7029834cd23848930f3c",
+        "size": 10980
       }
     },
     {
@@ -10289,8 +10289,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-marketing-multi-platform-publisher-1.0.0.zip",
-        "sha256": "ca2bfbf193f8eaff8aa275676f986e650de02a55db683263e7983b769bc86ff1",
-        "size": 9209
+        "sha256": "7b0a67be31c690e13049b3d9542dde5bdb9a05116038b5c78528b633ebbb97b9",
+        "size": 8998
       }
     },
     {
@@ -10327,8 +10327,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-marketing-podcast-strategist-1.0.0.zip",
-        "sha256": "215db326620abef23a364e888663a9f1b17e58f27563b26828aef6d5bd6bf3be",
-        "size": 11467
+        "sha256": "128f34029163b3f4437da30de8fb76f7112dca38d20b98cae3a1e9681bf645f9",
+        "size": 11256
       }
     },
     {
@@ -10365,8 +10365,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-marketing-pr-communications-manager-1.0.0.zip",
-        "sha256": "7372c623b41d4e1dd39f65dcfffb0233e615efcb561489315a96ae0a25a24f9e",
-        "size": 13700
+        "sha256": "d58ee0deab0d42f778fca00e8e9328cc7053f0e8d626106094e4222ba530723e",
+        "size": 13487
       }
     },
     {
@@ -10403,8 +10403,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-marketing-private-domain-operator-1.0.0.zip",
-        "sha256": "7973cdf939d4b5a25532414833b9641db6b188cda3aea8630f1633e3dbf8d79e",
-        "size": 10206
+        "sha256": "9ed4fe452fc71e4d65c3e69b80efb708c1df02c7fc07270eea8a88d7b482cbe2",
+        "size": 9993
       }
     },
     {
@@ -10441,8 +10441,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-marketing-reddit-community-builder-1.0.0.zip",
-        "sha256": "a7f68d8a479e3f2c66dae34d7d7b80dced3a6efb2c65bf693eb4417b0b539b3b",
-        "size": 6581
+        "sha256": "a0145e2b0e6dd669e0b1f7b75d27a6762b2c20d6e1d0627725097c2c7b75de69",
+        "size": 6371
       }
     },
     {
@@ -10479,8 +10479,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-marketing-seo-specialist-1.0.0.zip",
-        "sha256": "38112f57eb612d1ec1bf1ff65027797876e7d5b5d048e184af3ae869b9c6c3e7",
-        "size": 12367
+        "sha256": "b34a8c7f1ec37c0177f694e90243113f48fe8bcb2bb5191f2edce0374886be6e",
+        "size": 12156
       }
     },
     {
@@ -10517,8 +10517,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-marketing-short-video-editing-coach-1.0.0.zip",
-        "sha256": "f725c694ed5a6a8c91bae25cd1c203e53fa5e709032b640262b5d6fae8d80eea",
-        "size": 16810
+        "sha256": "9561dced3cf073ee0e7c59a18e4b98e7715855b78fa7c306d6eb04d2b24f470c",
+        "size": 16600
       }
     },
     {
@@ -10555,8 +10555,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-marketing-social-media-strategist-1.0.0.zip",
-        "sha256": "d5b878b1e90052b7210550c8bcda35a3cedd6b373c91511554b075b2ede64196",
-        "size": 6508
+        "sha256": "48afb8b3f3d0dbb47be3779679a2a33bfcaf645ba87b3ff9b60d43ff18e05f40",
+        "size": 6296
       }
     },
     {
@@ -10593,8 +10593,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-marketing-tiktok-strategist-1.0.0.zip",
-        "sha256": "96dc2c31a46fe774d43cbdbbd392e55f751422a31e1ca516398a85dbfd13211e",
-        "size": 6642
+        "sha256": "ea9faae10ca5954fa40cc6f262baa7ff5c44ebb65fbd315741a8e713d54ac220",
+        "size": 6431
       }
     },
     {
@@ -10631,8 +10631,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-marketing-twitter-engager-1.0.0.zip",
-        "sha256": "333cfc9be32f6c86eb0a56e8077df9e01e309642729dc3ec7a37fbbe898a7606",
-        "size": 6614
+        "sha256": "217492ac0dfad7c0b15f4dbc759bb972f022b562290310be1a9353635ff8ffba",
+        "size": 6403
       }
     },
     {
@@ -10669,8 +10669,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-marketing-video-optimization-specialist-1.0.0.zip",
-        "sha256": "d52124d57fb6dc09e3899b5ed95257ca84a49065f9b9ef4fe88f8747d784f5f6",
-        "size": 6521
+        "sha256": "4a779b01c26df64a508cfcb4cc91bf3f1e038c1a4cc8afaa867285ab84659f75",
+        "size": 6310
       }
     },
     {
@@ -10707,8 +10707,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-marketing-wechat-official-account-1.0.0.zip",
-        "sha256": "1507318939b4d3d4e8bd60c44890b20e34983f5bc8979a92f256d849faf23348",
-        "size": 7435
+        "sha256": "5f740ea121be1ce2f666c156210c7310a9c0a463c4045feed0daed9a6e0e7334",
+        "size": 7224
       }
     },
     {
@@ -10745,8 +10745,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-marketing-weibo-strategist-1.0.0.zip",
-        "sha256": "b8c27ad7a70c23eac6394963afc51bb047e5d1af1ed4919f8ec6ad1416ad6985",
-        "size": 10394
+        "sha256": "1b2a5ec24e57822a6ec78c5bc0de80a35754c1797ebc51266e2b277c4fd4f208",
+        "size": 10183
       }
     },
     {
@@ -10783,8 +10783,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-marketing-x-twitter-intelligence-analyst-1.0.0.zip",
-        "sha256": "8319d32c51dd0fdb7d9210f083349ca08973f07aeb60da3f0c685f6f9d4b329d",
-        "size": 7909
+        "sha256": "9fafea00c6c1ebefcd5b29c50337ff9f5b51b66492e0f05fe0c3a71903ce5df3",
+        "size": 7694
       }
     },
     {
@@ -10821,8 +10821,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-marketing-xiaohongshu-specialist-1.0.0.zip",
-        "sha256": "5acb09549fa92e4dca25d389c8bbde23836e21cbafda708a75b5096f8489b6c5",
-        "size": 7544
+        "sha256": "a3ef9cfd923750cfdd75a1437e7408da6b80a03412f93fbd58241e75faf9f1a9",
+        "size": 7333
       }
     },
     {
@@ -10859,8 +10859,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-marketing-zhihu-strategist-1.0.0.zip",
-        "sha256": "16b5c4464993a210ac764f8f8a2762a76fead92c6090081b2abf25dec45d768c",
-        "size": 8044
+        "sha256": "52086bed594733c421d5b472ca80eaa8bd63c6802fa2eda94815d72cf5ca2137",
+        "size": 7833
       }
     },
     {
@@ -10897,8 +10897,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-medical-billing-coding-specialist-1.0.0.zip",
-        "sha256": "aeb83f3107c6536ea2fb82ac0a5bf5cf6e6ab3c6299d162fe4acdef87bdfefde",
-        "size": 13595
+        "sha256": "552b16bfda283327a1213376830f7612e161b8feb3aa749505dcefba2e96276a",
+        "size": 13383
       }
     },
     {
@@ -10935,8 +10935,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-narrative-designer-1.0.0.zip",
-        "sha256": "406f6c43e0538526fd0b120ea1cd0198a8f3818e7ff321b38268ce105a2a9e8f",
-        "size": 9157
+        "sha256": "d60104cc48b81fa352ff9b05223bc96422460a1372a829757d883d58468d0eed",
+        "size": 8946
       }
     },
     {
@@ -10973,8 +10973,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-operations-manager-1.0.0.zip",
-        "sha256": "0fc0371534ed32d096018928ea7e31644a7099bb659af16aebc5bedcf99a2db2",
-        "size": 12056
+        "sha256": "47db695cb0c5f55b03e25441817256c07e70c41c978664f5f81377bffb6c9f92",
+        "size": 11845
       }
     },
     {
@@ -11011,8 +11011,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-organizational-psychologist-1.0.0.zip",
-        "sha256": "285569855f3cf3c7758204d20553211fc7f7dc7a669be5caccb0ac2409021839",
-        "size": 13185
+        "sha256": "6d8390d82014e745a5f66a8e3cdbfd6fae828bfd49488360ed75ca2ec0217f52",
+        "size": 12975
       }
     },
     {
@@ -11049,8 +11049,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-paid-media-auditor-1.0.0.zip",
-        "sha256": "3ad88d757995346cde9e0b750750ba94116a9692911f5f051e618fecef60e56d",
-        "size": 6337
+        "sha256": "5c4e2dc3fa47024a81658bf1f527a1fe98144a6587172db58486a8557e925048",
+        "size": 6128
       }
     },
     {
@@ -11087,8 +11087,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-paid-media-creative-strategist-1.0.0.zip",
-        "sha256": "5bfc6124c5b87b52abffd7ed0002a9fab92386cbb12fd8f54c4dd0ac48882773",
-        "size": 6160
+        "sha256": "d4cd93df0e2c2c091d15d819b0a933abe5ee323ed4d5356e5566e7052ae7ed49",
+        "size": 5948
       }
     },
     {
@@ -11125,8 +11125,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-paid-media-paid-social-strategist-1.0.0.zip",
-        "sha256": "2f4fbb057555df6c1233957817ce9b584baa3f04af50996de94a0213e50195b5",
-        "size": 6221
+        "sha256": "b6669b05370b31a2b01194d63cb29f45422196c3713676f155a65c3c6b308877",
+        "size": 6010
       }
     },
     {
@@ -11163,8 +11163,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-paid-media-ppc-strategist-1.0.0.zip",
-        "sha256": "1d38b597ac3afbc82ea7659548856e76b14500eaf4893b603f769575782bd9d2",
-        "size": 6031
+        "sha256": "5e632e2861b8b052cb868e13903f25f0f2db0eca0ed2f1d3ca8f3b7bcc3f29c9",
+        "size": 5819
       }
     },
     {
@@ -11201,8 +11201,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-paid-media-programmatic-buyer-1.0.0.zip",
-        "sha256": "03e082357b376002bfc8ebe44c3234874da1577e06c6c7b7bbf60955ab1a5669",
-        "size": 6059
+        "sha256": "88240200f17312eb83e13d070b4935067d2f7e54a6964d1ace71d2ef694ceb46",
+        "size": 5848
       }
     },
     {
@@ -11239,8 +11239,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-paid-media-search-query-analyst-1.0.0.zip",
-        "sha256": "f1eb7d64c3eac6cad438b28dc1b6fa7360b7a11b5f0f625ce6aa0cc209f6eb30",
-        "size": 5996
+        "sha256": "d7bec68a1ae9eff26e0f44ec3490e24c39cf0c535850345c0a69d4b2b014c047",
+        "size": 5785
       }
     },
     {
@@ -11277,8 +11277,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-paid-media-tracking-specialist-1.0.0.zip",
-        "sha256": "203529ae658a0dd037e2ea0ce6942b5a900a8de44684ba67aef5ea7a53e50fa7",
-        "size": 6131
+        "sha256": "4c71ef130a2ffb20a17d3a6945efe9c331cfa3d28c667a694e23634393c37acb",
+        "size": 5918
       }
     },
     {
@@ -11315,8 +11315,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-personal-growth-mentor-1.0.0.zip",
-        "sha256": "e68ba31eee777878852454900e331ea46e70450a691902c6e98ef90185ee8d49",
-        "size": 7152
+        "sha256": "803f1abcc0a0adb27250b209081000928390f7486118d14e4e71141e984a4d38",
+        "size": 6939
       }
     },
     {
@@ -11353,8 +11353,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-product-behavioral-nudge-engine-1.0.0.zip",
-        "sha256": "b45f8c633748cfdbf277f437869fd02d0fa5041d8640c7402d92a360bcdf7cb3",
-        "size": 6380
+        "sha256": "bc3fb9e64c7e09923e6d009807670736c66ce1fa2febe3142ae02de87901e713",
+        "size": 6168
       }
     },
     {
@@ -11391,8 +11391,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-product-dx-engineer-1.0.0.zip",
-        "sha256": "bba711cdbb5bd1035ce4b34ac83d44f29a11491ff9d3e20455b1ffc25e517aef",
-        "size": 10289
+        "sha256": "b4ff0fc57124734446c5498d68fe719300af49a63df91337eac45a02117f975e",
+        "size": 10080
       }
     },
     {
@@ -11429,8 +11429,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-product-feedback-synthesizer-1.0.0.zip",
-        "sha256": "5cbc658d3a855d8ddf262b4078c85cf11d788fbd79466b3ca25e5a6442845d71",
-        "size": 6459
+        "sha256": "2354585820de21beb3a46830380c418bce5dc39fa08deac3330bede49bc80dee",
+        "size": 6247
       }
     },
     {
@@ -11467,8 +11467,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-product-manager-1.0.0.zip",
-        "sha256": "9ed180af6007b454b729aedc170726a1802d061301005038d8782cc5e896b567",
-        "size": 13418
+        "sha256": "55e0bdd284d78959e550ef036545ae0f4775b3182d4916c9c70277e4e0644c09",
+        "size": 13208
       }
     },
     {
@@ -11505,8 +11505,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-product-sprint-prioritizer-1.0.0.zip",
-        "sha256": "272dfc6169cc51fa81d63771b9cca1078a2865dd35e78ab72cb22778766377fe",
-        "size": 7320
+        "sha256": "6d65087643543f174aa7f1512a85160c484ebd37240983248fca8fef9c75bf81",
+        "size": 7110
       }
     },
     {
@@ -11543,8 +11543,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-product-trend-researcher-1.0.0.zip",
-        "sha256": "385aad599f447c2107881362eb76d5ba55620e4ce74468772cee723755cf89c1",
-        "size": 7682
+        "sha256": "58326f3f040091ebbdd5d1198ab0cb82b19594cc4a2c7e94eb989fecf7e3806d",
+        "size": 7471
       }
     },
     {
@@ -11581,8 +11581,8 @@
       "updated": "2026-11-09",
       "download": {
         "url": "dist/vectorai-agency-project-management-experiment-tracker-1.0.1.zip",
-        "sha256": "6fcb64cd4ce9ffb6eb052bd2caba61487d2e1de8ef4ebd9b5193fa7d6d35570f",
-        "size": 7411
+        "sha256": "6eba6e54980870cfd951be8d34f258067266aff32ae259984749355b4edefd2d",
+        "size": 7201
       }
     },
     {
@@ -11619,8 +11619,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-project-management-jira-workflow-steward-1.0.0.zip",
-        "sha256": "dc0add589d6729a5b5179e8679e11e3d1d22a085196ce9c70de90bcedb5305cc",
-        "size": 9486
+        "sha256": "fd9091e8f16e8491c4886d79a361bb4a2d0c2e805db01b8ef047e773e192b438",
+        "size": 9273
       }
     },
     {
@@ -11657,8 +11657,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-project-management-meeting-notes-specialist-1.0.0.zip",
-        "sha256": "a089393c05a101ed974bcc8aa482e10a19307e06efc346e8f76eb4f35e2283e6",
-        "size": 6186
+        "sha256": "fb204144bb7823ae4ff68ec9c67f1a1327325b222dab6f49f5931e644ab4fa3e",
+        "size": 5973
       }
     },
     {
@@ -11695,8 +11695,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-project-management-project-shepherd-1.0.0.zip",
-        "sha256": "951e31360aa09126e176147c02787d36683a1dd8f439d210a656442bd3573324",
-        "size": 7554
+        "sha256": "9ccf231713c91e886bbd8105ab29513a049733c4548272b2a7164bb027c618c4",
+        "size": 7344
       }
     },
     {
@@ -11733,8 +11733,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-project-management-studio-operations-1.0.0.zip",
-        "sha256": "f290375ad0a5f50e2eba34b09df72386f13b0c872ef56a36fe881e84036698d4",
-        "size": 7439
+        "sha256": "c5fc97c7622d0f8b230083111762ded53b961a41f169f351684f18246cc565cb",
+        "size": 7227
       }
     },
     {
@@ -11771,8 +11771,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-project-management-studio-producer-1.0.0.zip",
-        "sha256": "63a0aecf498c4e9821aabf4451734c78cf13f6c88570087487efcbe025790a57",
-        "size": 7496
+        "sha256": "7fe0a85312af71b3985026395298d9f45a14714e71c78044622ece9e8915cc08",
+        "size": 7285
       }
     },
     {
@@ -11809,8 +11809,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-project-manager-senior-1.0.0.zip",
-        "sha256": "cd0ab1a3c7cb36abedd59bd67770722fe6b1c4f82c1dbe6b16c719e1960cd8e8",
-        "size": 6024
+        "sha256": "d06935997e0d2701a63bf32f0d6a43842681538f4452a05c5c964b8bba2a4472",
+        "size": 5814
       }
     },
     {
@@ -11847,8 +11847,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-real-estate-buyer-seller-1.0.0.zip",
-        "sha256": "63420273c29f32af0806bbeaccea912bff4c799da1d7ff30a02652d261a04ff3",
-        "size": 14038
+        "sha256": "d9658a5234bec1c138f2c29883e6ce6eec6c15cbc47278ff72aa6500c651b3c9",
+        "size": 13828
       }
     },
     {
@@ -11885,8 +11885,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-recruitment-specialist-1.0.0.zip",
-        "sha256": "b5f127b8f6ebbcea9888f411ae488b8cb77ce7a139c81d053c74fbdab4494f1c",
-        "size": 14923
+        "sha256": "a689af1fc8c5db68715da90bab3bcd919d5b2b72d5d9f25a43bb4e034aab5059",
+        "size": 14710
       }
     },
     {
@@ -11923,8 +11923,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-report-distribution-agent-1.0.0.zip",
-        "sha256": "6229ea20a62dec88282c0edc0b972ed53a10092eaa69662a753a54c57c6ca5ea",
-        "size": 4808
+        "sha256": "f4f5faf59aabc82f5cd548353c4fa3854b1df08dc7d8c4c5239aaf81fa5fde14",
+        "size": 4597
       }
     },
     {
@@ -11961,8 +11961,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-research-synthesist-1.0.0.zip",
-        "sha256": "388a9fecede56b65c1de7ca1cf3de35b22b9fbe173710c491c1b0db145425005",
-        "size": 8177
+        "sha256": "bd8e106ebaf7c9d5ec458a46442d0acf4120f314775b8c77870d5e706f5988ef",
+        "size": 7966
       }
     },
     {
@@ -11999,8 +11999,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-resume-tailor-1.0.0.zip",
-        "sha256": "4611464de250ca326abcc045053b507029058441d94840cd17ef2dd0f1dded08",
-        "size": 8327
+        "sha256": "92e420e111a81e96e98ce385ddc71c9a5629799619fa9f1be479cde79b20576c",
+        "size": 8118
       }
     },
     {
@@ -12037,8 +12037,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-retail-customer-returns-1.0.0.zip",
-        "sha256": "f94278683d19be4617d8fd38bd1e258d3dc0717543249a464880d6f96cbc0aff",
-        "size": 13654
+        "sha256": "bea61ae8ae3f675455067f4dfaccc5d96b0a07b084d8ab9ecd35dc2edc59fbe3",
+        "size": 13441
       }
     },
     {
@@ -12075,8 +12075,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-roblox-avatar-creator-1.0.0.zip",
-        "sha256": "49ea18e9b5a13592797782cbed406b0bad42c6592a3eac3121a0c467dd48365b",
-        "size": 9196
+        "sha256": "8005c840da0ecdc19d777014b564e48378f98a62558813eff16be30a9ab0f54a",
+        "size": 8984
       }
     },
     {
@@ -12113,8 +12113,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-roblox-experience-designer-1.0.0.zip",
-        "sha256": "d426e26e0f4141bfd0110e6785a9232ea129ef0d9bfd01971d40507322a4405f",
-        "size": 9742
+        "sha256": "3a191d2d3d24a6272a7df45301d27b1e4325183f6af4fef49a168fb1663b429f",
+        "size": 9532
       }
     },
     {
@@ -12151,8 +12151,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-roblox-systems-scripter-1.0.0.zip",
-        "sha256": "40a62711d489d64882bef2e200131f52f27f8b189d754e55dfda377c57bcd9a6",
-        "size": 9344
+        "sha256": "0d760e34384bb2ef3486d622d2ebda8c09cd52334cab08e88ec05eea592bd836",
+        "size": 9132
       }
     },
     {
@@ -12189,8 +12189,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-sales-account-strategist-1.0.0.zip",
-        "sha256": "8d668770a2e1b5e414b0a5a17a6c39900a959dc92d43cbf686bec6fcb69b31e8",
-        "size": 9954
+        "sha256": "42cf19b6b9964aac0e2b07a5ce75830d18e84ba57efe87bdd3328d7cb3fa45af",
+        "size": 9746
       }
     },
     {
@@ -12227,8 +12227,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-sales-coach-1.0.0.zip",
-        "sha256": "0b9455a4108b509a27fa5c065f2423ccf5c63c4fef5a8977682ecba349fbb907",
-        "size": 11965
+        "sha256": "94d5cfe165de2ff23a8350fee0b39de4277505131ae2aaeb9f2f7b027bcc754e",
+        "size": 11754
       }
     },
     {
@@ -12265,8 +12265,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-sales-data-extraction-agent-1.0.0.zip",
-        "sha256": "476111aa2803a03d0709de0ae9e04f606c55fe23c92515ac8b001ad85fcdfcd2",
-        "size": 5031
+        "sha256": "38a9cf89b64d3b674bcd1595e730f98ef6aa967a4ec55b844a3093d15778d418",
+        "size": 4819
       }
     },
     {
@@ -12303,8 +12303,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-sales-deal-strategist-1.0.0.zip",
-        "sha256": "647f08d299008442d07ef33fc2ae094732b43feffd629351e118e99c852e194a",
-        "size": 9525
+        "sha256": "b0b04ec68171ffa7aadc577b8d8b771befb5e470a1e9077669f646a67bf50953",
+        "size": 9313
       }
     },
     {
@@ -12341,8 +12341,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-sales-discovery-coach-1.0.0.zip",
-        "sha256": "54943adee416bba61d006fdeb8a6ff3051a6d104cb2283a77a637650b353beee",
-        "size": 9654
+        "sha256": "11a66705e3bae89667b9f43d7c23cdb5e65b88473f6d95de51a7f821dad8618b",
+        "size": 9441
       }
     },
     {
@@ -12379,8 +12379,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-sales-engineer-1.0.0.zip",
-        "sha256": "cc283a5d94a0015122dac94d538fe38e90be4db0d53c4106267e80375c05f8f1",
-        "size": 9549
+        "sha256": "460d784e7d195dfe81e27e06ad5772bf8d32e872d633dde92bc4ac80df92295c",
+        "size": 9337
       }
     },
     {
@@ -12417,8 +12417,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-sales-offer-lead-gen-strategist-1.0.0.zip",
-        "sha256": "f4808eede9dac70d156669f879774a0c4160821de8297380be2ae138feb9d45b",
-        "size": 10720
+        "sha256": "ce3c4d0d60e4f416ca98929ec7afe66f96e7a0ca3ac67c44c0e65a5e1c76840f",
+        "size": 10510
       }
     },
     {
@@ -12455,8 +12455,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-sales-outbound-strategist-1.0.0.zip",
-        "sha256": "eb86dd74a72bbb1e09b7a50fd479cf1c1389957c5885a843b686d049032b6b6a",
-        "size": 8779
+        "sha256": "b4c8c33b4f92bd1e9b2c36ebc5b475e2e5f7e85164d2c0f395717c07f7a56b42",
+        "size": 8569
       }
     },
     {
@@ -12493,8 +12493,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-sales-outreach-1.0.0.zip",
-        "sha256": "5368a399da626aff49b1daa776d0b0e1d094109a3ce1a306cdf1205a20a9cd85",
-        "size": 12191
+        "sha256": "9e10c9ec48c0f91007e49eb7802b39ebd8c2bdedb9538d303f0004b0ae257917",
+        "size": 11981
       }
     },
     {
@@ -12531,8 +12531,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-sales-pipeline-analyst-1.0.0.zip",
-        "sha256": "f87ba55da727722a212edeba60bcf5a7249665e084e664147156384b6c264d6d",
-        "size": 10825
+        "sha256": "87e3433cb699db7097a3cc0e1efca608e176856a9f074380617107a9a417dfa6",
+        "size": 10614
       }
     },
     {
@@ -12569,8 +12569,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-sales-proposal-strategist-1.0.0.zip",
-        "sha256": "258a81b7faba70014291860c49cc58d258f395ccdc1b2413f03dc71f633d4830",
-        "size": 9426
+        "sha256": "755dcaa04e296ec0f828e1df4d37c6c9688c8b0e349528e7d28039e6c84e53b2",
+        "size": 9216
       }
     },
     {
@@ -12607,8 +12607,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-security-ai-generated-code-auditor-1.0.0.zip",
-        "sha256": "128d373467768620f317ffc72ff142343224e691429ae58fcfabae08147e43f1",
-        "size": 10957
+        "sha256": "fc21c22acb01c5cc5edc94c8a64fdbf6211e91508615b413a4219423ea5648d1",
+        "size": 10746
       }
     },
     {
@@ -12645,8 +12645,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-security-appsec-engineer-1.0.0.zip",
-        "sha256": "e20355d020372d8afd095f70066790453b4e45e114b30099b7b127da730b736c",
-        "size": 14660
+        "sha256": "6144a3de1f7b8051c91584d01d47621c284a6e81ad218cfc4a505677cdc27ce6",
+        "size": 14448
       }
     },
     {
@@ -12683,8 +12683,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-security-architect-1.0.0.zip",
-        "sha256": "b11e42fd909a80f99d7e7038d2cff0676b68137e5f0a4e895a8bad736512b1a1",
-        "size": 11492
+        "sha256": "b055b0e9945925c4ab275fdbe1349634cf61f263713e8438cd77ba9c1ff4933e",
+        "size": 11280
       }
     },
     {
@@ -12721,8 +12721,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-security-blockchain-security-auditor-1.0.0.zip",
-        "sha256": "89ba5fa49740991338d54c18a27ed003c5bf0759d6c9a98dcd84ca23558f4fe8",
-        "size": 12642
+        "sha256": "60b76fc304341e86956670b75cda0401d6206b1b5cf11afab59c5052b3282a19",
+        "size": 12432
       }
     },
     {
@@ -12759,8 +12759,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-security-cloud-security-architect-1.0.0.zip",
-        "sha256": "4917ed049b92ecd86b43e1282f2787e56ca7fa0c28b8098802bb28e5a051c062",
-        "size": 12640
+        "sha256": "2d0785b0a7993df74a33aa7132b63d12b225e1a2d72dbc80415d16e9f688cb09",
+        "size": 12430
       }
     },
     {
@@ -12797,8 +12797,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-security-compliance-auditor-1.0.0.zip",
-        "sha256": "a9c462268504dc699353e074e5c5a85dd9ea7d57e6f5f5810386bcad80838a04",
-        "size": 6745
+        "sha256": "3d17129763ab8be402040ba664b974599ffc89bdf878ece2bf98c824f694a223",
+        "size": 6533
       }
     },
     {
@@ -12835,8 +12835,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-security-incident-responder-1.0.0.zip",
-        "sha256": "de1957bce281d44cacd20cf1da31a6fd3878308a83ab5d6ae58a41b08ca17258",
-        "size": 13714
+        "sha256": "732b6cfeda016ba3d04fbbde6dd4c93777a3e56fe502d1babd0e66ce5d9b99c0",
+        "size": 13504
       }
     },
     {
@@ -12873,8 +12873,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-security-penetration-tester-1.0.0.zip",
-        "sha256": "9861091d96dd0fffe57da67c519942eec49a19291590d4e2a4c67a9b08b33dd7",
-        "size": 12677
+        "sha256": "c0cf511bc807f994e8e485070236ef46349367728f41b14702ca401966ebd98c",
+        "size": 12466
       }
     },
     {
@@ -12911,8 +12911,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-security-secrets-credential-engineer-1.0.0.zip",
-        "sha256": "4c7294311650f5b5a61c7fac16fa5697d50bcf119a500091ccc1ddc163945ce5",
-        "size": 9932
+        "sha256": "1071a84bb56ecb2ef1cd9ba7781874cebe5824f4ef10e0d5d3aae954cd6466bf",
+        "size": 9721
       }
     },
     {
@@ -12949,8 +12949,8 @@
       "updated": "2026-11-06",
       "download": {
         "url": "dist/vectorai-agency-security-senior-secops-1.0.1.zip",
-        "sha256": "fc6678dde41544f23f773f095365d610fd74d00fbbf944b898214e90c6d32b45",
-        "size": 16318
+        "sha256": "bc10d6a72a2d960d86ef76e77b1ed6f3d89ce4d20b1c6bc8a7b5e036cf5464fc",
+        "size": 16105
       }
     },
     {
@@ -12987,8 +12987,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-security-threat-detection-engineer-1.0.0.zip",
-        "sha256": "cd06f58efa851c0ee7dc1f8f1ff2194a9afd6c9db0666c2a1d3362bfbea90588",
-        "size": 13565
+        "sha256": "633534156d6b809ccc9b5b28aca40ebffda0d6ad6efa5ac5aee705665aec3fed",
+        "size": 13353
       }
     },
     {
@@ -13025,8 +13025,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-security-threat-intelligence-analyst-1.0.0.zip",
-        "sha256": "da37a546bed479ba133befd2fa75037a60bb90d6c8669d1f3543b0119b942205",
-        "size": 14831
+        "sha256": "0b550cb03a8523936c7ccc3a74e0966bf7cac5088431f5e821138833d247cb79",
+        "size": 14620
       }
     },
     {
@@ -13063,8 +13063,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-specialized-chief-of-staff-1.0.0.zip",
-        "sha256": "9d550cd7ee5675b8ff901467db3a816d8fd9e146333009506c5172672bfbe9eb",
-        "size": 11223
+        "sha256": "11eafa0058c244fe8f9b7642129bf8b568bb44cf4e177451138ec59fd504af72",
+        "size": 11013
       }
     },
     {
@@ -13101,8 +13101,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-specialized-civil-engineer-1.0.0.zip",
-        "sha256": "d15d02bba90333a8a7b5621943ebdb6147c8e86e894d58562364fda06fd5e026",
-        "size": 11023
+        "sha256": "a891eeffcd99f1b658ba151ed5d90c120813a4099faf6cfb37b080800fb8de29",
+        "size": 10811
       }
     },
     {
@@ -13139,8 +13139,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-specialized-codebase-archaeologist-1.0.0.zip",
-        "sha256": "027be8400b816afaaa2122aef7e59d4bc04bec5704145c16f11c49cb7046a518",
-        "size": 14168
+        "sha256": "2b705c928240d9720b298def975171c9cb79db3eb21abe3bc7b63b99d2a47c93",
+        "size": 13955
       }
     },
     {
@@ -13177,8 +13177,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-specialized-cultural-intelligence-strategist-1.0.0.zip",
-        "sha256": "5ec6f5fe813d73dd2afa26c7390feb1dc7d43e703ab4bed46b86f49835a83504",
-        "size": 6952
+        "sha256": "789d8786ce2e5d3a95f6bfe710e0ab5069e32b9a880c5a6379456abc05bf2859",
+        "size": 6739
       }
     },
     {
@@ -13215,8 +13215,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-specialized-developer-advocate-1.0.0.zip",
-        "sha256": "f61a29516196a67a440292274aeb8ec22818c0dfce3ec9b4f0cb4735fc8becbe",
-        "size": 10464
+        "sha256": "7b9bb620ed9609d072dd9dffa45521928b705abfdff7183d95ec30e641e75f58",
+        "size": 10253
       }
     },
     {
@@ -13253,8 +13253,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-specialized-document-generator-1.0.0.zip",
-        "sha256": "dd5bd0369108dac355c02d0f94e493cb20c4bf4fa14a255adaf497b51619e432",
-        "size": 4825
+        "sha256": "65d0d11252eff9c5d288b3a179aeb2cba06b307083351204afedf54ced8bcadf",
+        "size": 4614
       }
     },
     {
@@ -13291,8 +13291,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-specialized-fedramp-rmf-compliance-1.0.0.zip",
-        "sha256": "eba2c146004209d71ac9880fab5860b177bcf275d0c96e3c83a406b9e76d6f7f",
-        "size": 15049
+        "sha256": "e3df23a9fa6ff1bbadc5b0e9aa54b20011d0ab6de5e3c94267a2fc160e38eef1",
+        "size": 14837
       }
     },
     {
@@ -13329,8 +13329,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-specialized-focus-music-architect-1.0.0.zip",
-        "sha256": "d4f38e54bcb9574deee755b43b17633e8fdc60617be1bd7026923b1a2537b18d",
-        "size": 8397
+        "sha256": "01ecc15b4bed8b3f23f0c17afa00f253f4693e49a656f97e617c7d2015ff27ef",
+        "size": 8186
       }
     },
     {
@@ -13367,8 +13367,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-specialized-french-consulting-market-1.0.0.zip",
-        "sha256": "1ea45b533c53203eeca84833a2420d0f5e9e106d1935af8579ed52aa78057b3d",
-        "size": 8702
+        "sha256": "3741f31da833f0fa64076c7d8628b411afb95ace87f00a4cbb062ee5854e9bc5",
+        "size": 8489
       }
     },
     {
@@ -13405,8 +13405,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-specialized-korean-business-navigator-1.0.0.zip",
-        "sha256": "904ada9069137b75dde2146da493a349508c9ae6078a4837ed0c14ced43c0b5c",
-        "size": 10344
+        "sha256": "7e475228775c87cb1e5d292bebe2bf09ff13be826eb45ee33a73e56ed61d36af",
+        "size": 10132
       }
     },
     {
@@ -13443,8 +13443,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-specialized-master-plan-architect-1.0.0.zip",
-        "sha256": "2026134a4063e93b9d4e5a84a3f73aed277c35f840c5bdbbf94ebba498fa5ed9",
-        "size": 8597
+        "sha256": "d8508858b573bd43de85c5a8cbc8d6023be68c6f08c651385d0b30754a2959ea",
+        "size": 8385
       }
     },
     {
@@ -13481,8 +13481,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-specialized-mcp-builder-1.0.0.zip",
-        "sha256": "05b2426a1f47f598858f06f6eee575a3a5eb8381aef1d1de10c130171a0fde59",
-        "size": 9023
+        "sha256": "cc193b614113deb4c1a10c7d07d17c57313422a448f6b9da4dd43a6a5c786f26",
+        "size": 8814
       }
     },
     {
@@ -13519,8 +13519,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-specialized-model-qa-1.0.0.zip",
-        "sha256": "42b87fb7438ec0baa9ecd0edccfb0178f79c4216b5d1bc01bebd060cbd4a08b0",
-        "size": 12426
+        "sha256": "d7458016cfc98402df48bac79e5d71eebfea0db8528919c547f8ed3191380d7e",
+        "size": 12215
       }
     },
     {
@@ -13557,8 +13557,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-specialized-pricing-analyst-1.0.0.zip",
-        "sha256": "5f726aa05bc8e539aa8153822eb0f37acf38a0304e895db1a9d42aab31dda55b",
-        "size": 9151
+        "sha256": "c91cf62905ad2f08dab93603c83f3a79d6afc3361c2ef20ff284cab9ca3d710d",
+        "size": 8939
       }
     },
     {
@@ -13595,8 +13595,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-specialized-salesforce-architect-1.0.0.zip",
-        "sha256": "f40fd3c75664b22786ed331cb9af8c629d2ed17ddbc608cab06d32b333e8f3d2",
-        "size": 8088
+        "sha256": "38ee8595a9b9895fb857fdce2f06f9924cb5321da8a02bf8279d4c68414a6df4",
+        "size": 7878
       }
     },
     {
@@ -13633,8 +13633,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-specialized-strategy-duel-agent-1.0.0.zip",
-        "sha256": "7217f191154710b0ea86ddc8a51eab31166c7e8ecdcd80ea6320c8d695a74424",
-        "size": 5873
+        "sha256": "cacfc111eff0479e318306985865ffb745436901296e5b6371ce4c23a2d0c095",
+        "size": 5663
       }
     },
     {
@@ -13671,8 +13671,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-specialized-workflow-architect-1.0.0.zip",
-        "sha256": "63dfd727176d013caf36fcf68062e787bd01a720a9e09511e0b360b4273ee97b",
-        "size": 13977
+        "sha256": "dd42eda6b1ef72f6d8ff58981923817193f7c4b5838eb29597b02f40bd4db761",
+        "size": 13766
       }
     },
     {
@@ -13709,8 +13709,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-study-abroad-advisor-1.0.0.zip",
-        "sha256": "cb8fcb188bdfc83aa0bbb43e2c9663de7e3aecc07c0f408ddc9677636abdf97a",
-        "size": 10709
+        "sha256": "296bcdd18d2390163848d5edd60253778a51ecefd8b6142c318472b8c465a06b",
+        "size": 10499
       }
     },
     {
@@ -13747,8 +13747,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-supply-chain-strategist-1.0.0.zip",
-        "sha256": "e770d44bde7c16adf37307a9d43e60c320309d71163cf343e42dcda95fc9d331",
-        "size": 15881
+        "sha256": "1ba4a538d26c83013fe1d255b33eefcc29f8930dde25c499041099f7bed95d8b",
+        "size": 15671
       }
     },
     {
@@ -13785,8 +13785,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-support-analytics-reporter-1.0.0.zip",
-        "sha256": "c85f7e9315ca6c0ea911eb8757272c0b555a3e2796995d807ae6a1ffe99878aa",
-        "size": 9885
+        "sha256": "e15e8313396f49624ba0abd8b2b12465a568d3aebcf032ba647c5abec592e3d2",
+        "size": 9673
       }
     },
     {
@@ -13823,8 +13823,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-support-executive-summary-generator-1.0.0.zip",
-        "sha256": "dffd2718ad1d07628b61ac2b3ef0ea312b36d12c0a93bb467c4e2b4d265ae20a",
-        "size": 7520
+        "sha256": "5a69bcc5879da4cc369298e2f713acddea6a933534944e0f16be5354931aa48c",
+        "size": 7310
       }
     },
     {
@@ -13861,8 +13861,8 @@
       "updated": "2026-11-06",
       "download": {
         "url": "dist/vectorai-agency-support-finance-tracker-1.0.1.zip",
-        "sha256": "ce8c98125876294e8d688d2b5869e950983fa8796702aeade43dccdb4a04aef2",
-        "size": 10727
+        "sha256": "c4b6e4c1cbbdd21f7666c2a37e5e7b483a3b156cd1c3ebb02799c4139a7ae672",
+        "size": 10516
       }
     },
     {
@@ -13899,8 +13899,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-support-infrastructure-maintainer-1.0.0.zip",
-        "sha256": "7f119a526480a0c847bef658170d66b0701020b66a9aab7f61a2919f1f6fbe89",
-        "size": 11771
+        "sha256": "57c5691e41d89c9f91cec3cde4590bd6de58d7040dcb13903152a9c3f5681d4b",
+        "size": 11561
       }
     },
     {
@@ -13937,8 +13937,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-support-legal-compliance-checker-1.0.0.zip",
-        "sha256": "9c98238d439ab443fec5574e5851d8bf97b508ec0085e42c0838963d84da3118",
-        "size": 11745
+        "sha256": "421438176e11119520c050fa7f43b788df066ad337b8896650cc01f0fe5a104e",
+        "size": 11534
       }
     },
     {
@@ -13975,8 +13975,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-support-support-responder-1.0.0.zip",
-        "sha256": "ebee5adf06ab7e65ccc384558cec496993a3659773ffd29575d225b1ac5f9b47",
-        "size": 11938
+        "sha256": "b6faa998f7326f182f538caf2d815c17ec559511483b170f452c09f18512a1d4",
+        "size": 11727
       }
     },
     {
@@ -14013,8 +14013,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-technical-artist-1.0.0.zip",
-        "sha256": "48571f2ed95512825b0fa2edbd1767e629818544a4dd264de2b32f698cbea490",
-        "size": 8648
+        "sha256": "8d1f4bfebe5698dd4159c664e180a5d0ca6b045e2aa7a5e53c043082dabaab84",
+        "size": 8438
       }
     },
     {
@@ -14051,8 +14051,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-terminal-integration-specialist-1.0.0.zip",
-        "sha256": "61e98da52ff4da9eb2e217620c0f6ee083b73aaf5921f2bae9a8f8531eef2f63",
-        "size": 5328
+        "sha256": "54a419dce278221cc0bdce5b193cc9a0cc9e8bef4077f41344238ad55019bfa3",
+        "size": 5116
       }
     },
     {
@@ -14089,8 +14089,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-testing-accessibility-auditor-1.0.0.zip",
-        "sha256": "a350a21e4475358f7d9c70f38bef3735746604a706047c07a357f54103ff74d2",
-        "size": 10502
+        "sha256": "c435943fe337393335d23f60ed8820cee35fe201a0bb31ba44f919f46133ccb8",
+        "size": 10290
       }
     },
     {
@@ -14127,8 +14127,8 @@
       "updated": "2026-11-09",
       "download": {
         "url": "dist/vectorai-agency-testing-api-tester-1.0.1.zip",
-        "sha256": "347baa916303d476d62b0d25c68153a275df2eaffba945460a78e079adacc9a7",
-        "size": 8884
+        "sha256": "b620555902395c54748484af4b303f71e0746a9c37dd9ebb9e2fcc147a8e3247",
+        "size": 8673
       }
     },
     {
@@ -14165,8 +14165,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-testing-evidence-collector-1.0.0.zip",
-        "sha256": "c839c70438e01142c17b183471ea1f33856c19f91f7b08a2743b4abff6cb6a2e",
-        "size": 7429
+        "sha256": "fb848ba3839628b7d60c57948f1a9e9a52c00a54db9d7b949f3dbbd71ab55250",
+        "size": 7219
       }
     },
     {
@@ -14203,8 +14203,8 @@
       "updated": "2026-11-09",
       "download": {
         "url": "dist/vectorai-agency-testing-performance-benchmarker-1.0.1.zip",
-        "sha256": "a0698e5e1061a7bfb448a2066a5eda9cea4db91bf1a6e20d76d496d01d9a8985",
-        "size": 8805
+        "sha256": "14cc91e9738aad05154b5fcca3dfd1aafcfa6a3e96a2397c8c1d859660db5cb0",
+        "size": 8594
       }
     },
     {
@@ -14241,8 +14241,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-testing-reality-checker-1.0.0.zip",
-        "sha256": "95ba7dcd54556ef2930addd95922854ad56087329d897143043564ad498020e2",
-        "size": 7875
+        "sha256": "636131b6f6da2fc0926dacf17026ee94912d6cdc1f844ed9fb628abec090ad24",
+        "size": 7665
       }
     },
     {
@@ -14279,8 +14279,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-testing-test-automation-engineer-1.0.0.zip",
-        "sha256": "0dbf3243ee9604e9ab5b9c851f8bc6baafb6665779fc65bc5e764718a83efd1e",
-        "size": 9440
+        "sha256": "54bd5ad64d24f64928ac3561b12609d328d9dc27208808d593b2eaa2991fb95d",
+        "size": 9227
       }
     },
     {
@@ -14317,8 +14317,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-testing-test-results-analyzer-1.0.0.zip",
-        "sha256": "a0afe12a38a2d3e3931f268870ad127c9c0bc49519cb687456ae707b902744c7",
-        "size": 9104
+        "sha256": "1b9523b91f6c8127007198ab8b3c26cdecae3d8b999c7ead3cca97c9c5e62216",
+        "size": 8893
       }
     },
     {
@@ -14355,8 +14355,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-testing-tool-evaluator-1.0.0.zip",
-        "sha256": "3c81dbd4a66116f60bf10184b7307da3e8a81cd9527c4ff2fb4534e12b319be5",
-        "size": 9697
+        "sha256": "2caba634a94eb0f7d83a2c33da2454ad77d9a9bda491ef762d6f3b383a83376e",
+        "size": 9487
       }
     },
     {
@@ -14393,8 +14393,8 @@
       "updated": "2026-11-06",
       "download": {
         "url": "dist/vectorai-agency-testing-workflow-optimizer-1.0.1.zip",
-        "sha256": "2faca953463d6840c4dc03c98b673804bfe0a3301bc1c96fba3cc8dc1b68d432",
-        "size": 10422
+        "sha256": "208128a6fc89f28f2b5bc361dab776772a71d5d9be00a3a9c325178b945b7fe4",
+        "size": 10211
       }
     },
     {
@@ -14431,8 +14431,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-unity-architect-1.0.0.zip",
-        "sha256": "32514ec64efad39d0c290f50746090f3f1dca42e0c42d9d642595de1999b49e5",
-        "size": 8479
+        "sha256": "8fde84eafa58d9abc92b2b43020c4d6adc9e1de6fb3a10c80e25d47b08a678d6",
+        "size": 8268
       }
     },
     {
@@ -14469,8 +14469,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-unity-editor-tool-developer-1.0.0.zip",
-        "sha256": "d9d76b7097de59f8645b68fdf4e3e8e2ab44fbd563b8aaca097f8c908e442464",
-        "size": 9382
+        "sha256": "76fc2341a92da9511fbdaf46291593023a1aee7390f55187704a15edf03fbc3d",
+        "size": 9172
       }
     },
     {
@@ -14507,8 +14507,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-unity-multiplayer-engineer-1.0.0.zip",
-        "sha256": "4b34434ccab2a1b21c60c316fc29dbc4df16147e140b1d98be03ffe2a21e2ef7",
-        "size": 9196
+        "sha256": "515c4190a51acd8d6fe116150e2d2d31b4ec595178217ab2505f847b04e2bd09",
+        "size": 8985
       }
     },
     {
@@ -14545,8 +14545,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-unity-shader-graph-artist-1.0.0.zip",
-        "sha256": "771bee3c2bcee9fa0bd01c9e8e362ab628623482179fbc8773372fb14a132b93",
-        "size": 8975
+        "sha256": "4b6c7df3a98558bb2c920264268c579fdec64b268f07b77af56f037f869cd986",
+        "size": 8764
       }
     },
     {
@@ -14583,8 +14583,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-unreal-multiplayer-architect-1.0.0.zip",
-        "sha256": "1a482805455ba5a0f44f789f85449f516f34a359b1a5f3db5e11703e6bfffe42",
-        "size": 9784
+        "sha256": "ed32c9c051ae14ccec2c16667ecbe71cbf0b58c97e03b5dfe24f888c7234c4be",
+        "size": 9574
       }
     },
     {
@@ -14621,8 +14621,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-unreal-systems-engineer-1.0.0.zip",
-        "sha256": "2b93eea5b2d0f1babbbda649abb110e74368aa8cbf380b1f4014233a916ca6b2",
-        "size": 10311
+        "sha256": "8cabdfdc405af2819f402c76c16b01243ac1c9e1318fc73771ad7027b2ddbdf1",
+        "size": 10100
       }
     },
     {
@@ -14659,8 +14659,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-unreal-technical-artist-1.0.0.zip",
-        "sha256": "34647a737897f6616cfa80ce242dfdce788593367d1cf7a513958fe2e3047f6b",
-        "size": 8840
+        "sha256": "5c1ada3addfc68324c9344d63976345903da9efaed46b8672e53a7fdb55f9605",
+        "size": 8632
       }
     },
     {
@@ -14697,8 +14697,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-unreal-world-builder-1.0.0.zip",
-        "sha256": "f4bef607873feb24275e217d0659ab39710652a86b315708619ac90a79946bd3",
-        "size": 9604
+        "sha256": "e5c82e559ae5b06cecff92fdd55cc99380bd0d5dba2b757e21906fbce4a8863f",
+        "size": 9396
       }
     },
     {
@@ -14735,8 +14735,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-visionos-spatial-engineer-1.0.0.zip",
-        "sha256": "9ab9f3420f5b3b8350df967c2c5be1f1848c84aa3394e85a1ecfd4799ab4afba",
-        "size": 4947
+        "sha256": "ac10612c76d912038246ee82a4550c0a65fcb6d3d816c47e05a32d1b1a8001e4",
+        "size": 4735
       }
     },
     {
@@ -14773,8 +14773,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-xr-cockpit-interaction-specialist-1.0.0.zip",
-        "sha256": "05317160d4701dfc05b623ec7bef4a0cb1620ddc098254c3088e9a4d98e49f0e",
-        "size": 4580
+        "sha256": "725ce1ac2efb8ad3774cecff879a86e58ec0e82877eceb6f491c785b3e1fff31",
+        "size": 4369
       }
     },
     {
@@ -14811,8 +14811,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-xr-immersive-developer-1.0.0.zip",
-        "sha256": "a75ade2256a240b7b2350ed86cf436daaa99916df56711bbcc3240a1347f749c",
-        "size": 4502
+        "sha256": "221a5f0d66e9fee56c110efe1c77cd4dcd3b8d857c11143c9756b94c7c2f9380",
+        "size": 4291
       }
     },
     {
@@ -14849,8 +14849,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-xr-interface-architect-1.0.0.zip",
-        "sha256": "a8712e25439fdf327996856fc5e17f67b68125815b3d850603c2980a4cdf7e5a",
-        "size": 4458
+        "sha256": "66488945a51afc36a5af595b2ef743fb17621aced1c9838deedc83e6122634f9",
+        "size": 4248
       }
     },
     {
@@ -14887,8 +14887,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-zk-steward-1.0.0.zip",
-        "sha256": "1fe6e7e41a52e3ce143f7671cb184e19a6ae80b14f6d4ae01963d84b93d64e29",
-        "size": 8565
+        "sha256": "5f90ae1a5ce32907b27f90eedc7a6f31c18940047017fbf7ca134ba465c140db",
+        "size": 8357
       }
     }
   ]

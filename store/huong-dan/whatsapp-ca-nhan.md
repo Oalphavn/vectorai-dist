@@ -58,8 +58,8 @@ rủi ro cũng là của bạn: gửi càng nhiều, càng nhắn người lạ,
 - Đừng gửi cùng một nội dung cho nhiều người.
 
 Muốn tự đặt trần cho máy của mình thì đặt biến môi trường trên máy chạy VectorAI (để trống hoặc 0 là không giới hạn):
-`JAVIS_WHATSAPP_MAX_PER_MINUTE`, `JAVIS_WHATSAPP_MAX_REPLIES_PER_MINUTE` (trả lời người vừa nhắn trong 24 giờ),
-`JAVIS_WHATSAPP_MAX_PER_DAY`, `JAVIS_WHATSAPP_MAX_NEW_CHATS_PER_DAY`. `whatsapp_status` cho biết trần đang áp dụng.
+`VECTORAI_WHATSAPP_MAX_PER_MINUTE`, `VECTORAI_WHATSAPP_MAX_REPLIES_PER_MINUTE` (trả lời người vừa nhắn trong 24 giờ),
+`VECTORAI_WHATSAPP_MAX_PER_DAY`, `VECTORAI_WHATSAPP_MAX_NEW_CHATS_PER_DAY`. `whatsapp_status` cho biết trần đang áp dụng.
 
 ## Những gì VectorAI vẫn làm để giảm rủi ro
 
@@ -155,7 +155,7 @@ Làm cả hai bước. Chỉ xoá trong VectorAI thì thiết bị vẫn còn tr
 
 ## Về mã nguồn
 
-CLI `javis-whatsapp` do Kho tự viết, mã ở
-[`mcp-nguon/javis-whatsapp`](https://github.com/Oalphavn/vectorai-dist/releases). Chỉ nói
+CLI `vectorai-whatsapp` do Kho tự viết, mã ở
+[`mcp-nguon/vectorai-whatsapp`](https://github.com/Oalphavn/vectorai-dist/releases). Chỉ nói
 chuyện với WhatsApp. Thư viện duy nhất là `@whiskeysockets/baileys` ghim đúng một bản; `npm-shrinkwrap.json` ghim cả cây
 thư viện con kèm dấu vân tay, nên máy nào cài cũng đúng bộ mã đã được đọc.

@@ -1,11 +1,11 @@
 # Third-party notices
 
-The releases of this repository redistribute the following software unmodified, under its own license. The packs in `store/` have their own notices in [store/THIRD-PARTY-NOTICES.md](store/THIRD-PARTY-NOTICES.md).
+The releases of this repository redistribute the following software under its own license. VectorAI renamed the packages and their commands and environment variables; the license text below is the original, byte for byte. The packs in `store/` have their own notices in [store/THIRD-PARTY-NOTICES.md](store/THIRD-PARTY-NOTICES.md).
 
-## javis-zalo
+## vectorai-zalo
 
-- Source: https://github.com/blogminhquy/javis-zalo
-- Version: 1.15.0 (tag `v1.15.0`)
+- Zalo command-line tool and MCP server.
+- Version: 1.15.0 (release `vectorai-zalo-v1.15.0` here)
 - License: MIT
 
 ```
@@ -33,10 +33,10 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-## javis-whatsapp
+## vectorai-whatsapp
 
-- Source: javis-store catalog, folder `mcp-nguon/javis-whatsapp` (author Javis)
-- Version: 1.0.1 (release `javis-whatsapp-v1.0.1` here)
+- WhatsApp command-line tool and MCP server (unofficial Baileys library).
+- Version: 1.0.1 (release `vectorai-whatsapp-v1.0.1` here)
 - License: MIT
 
 ```

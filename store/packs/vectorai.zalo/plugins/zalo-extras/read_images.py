@@ -55,9 +55,9 @@ HISTORY_TIMEOUT = 60
 HISTORY_RETRY_PAUSE = 3
 # A timeout is not retried: the history read already waits up to HISTORY_TIMEOUT, a second one would double that.
 _TRANSIENT = ("404", "econnreset", "socket hang up", "network")
-# 2026-12-09: Zalo removed the endpoint `group history` read before javis-zalo 1.16.0 (zca-js `getGroupChatHistory`), so
+# 2026-12-09: Zalo removed the endpoint `group history` read before vectorai-zalo 1.16.0 (zca-js `getGroupChatHistory`), so
 # an older CLI answers EVERY group with this bare 404: not worth a second try, and not something a later run fixes.
-# javis-zalo 1.16.0 reads Zalo's cloud message service and, when that fails, names the old endpoint's error after its
+# vectorai-zalo 1.16.0 reads Zalo's cloud message service and, when that fails, names the old endpoint's error after its
 # own, so its errors never look like this.
 _REMOVED_ENDPOINT = "request failed with status code 404"
 _NEW_CLI_MARK = "old history endpoint"
@@ -269,14 +269,14 @@ def transient(err: Any) -> bool:
 
 
 def removed_endpoint(err: Any) -> bool:
-    """The CLI is older than javis-zalo 1.16.0 and still reads the group history endpoint Zalo removed."""
+    """The CLI is older than vectorai-zalo 1.16.0 and still reads the group history endpoint Zalo removed."""
     e = str(err or "").lower()
     return _REMOVED_ENDPOINT in e and _NEW_CLI_MARK not in e
 
 
 def _old_cli_reason(err: Any) -> str:
-    return ("bản javis-zalo trên máy này còn đọc lịch sử nhóm qua API mà Zalo đã gỡ, nên nhóm nào cũng báo 404. Đây "
-            "không phải lỗi tạm thời, chạy lại không hết; cập nhật VectorAI lên bản mới nhất (có javis-zalo 1.16.0 trở lên) "
+    return ("bản vectorai-zalo trên máy này còn đọc lịch sử nhóm qua API mà Zalo đã gỡ, nên nhóm nào cũng báo 404. Đây "
+            "không phải lỗi tạm thời, chạy lại không hết; cập nhật VectorAI lên bản mới nhất (có vectorai-zalo 1.16.0 trở lên) "
             f"là đọc được. Lỗi gốc: {err}")
 
 

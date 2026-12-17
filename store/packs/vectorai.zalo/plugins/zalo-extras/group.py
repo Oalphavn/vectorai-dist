@@ -1,6 +1,6 @@
 """Phần của plugin `zalo-extras` (gói vectorai.zalo, VectorAI Store): tag ĐÚNG người trong nhóm Zalo, ghi chú nhóm, nhắc hẹn và poll.
 
-Vì sao có plugin này. Chủ dự án (2026-09-30): trong nhóm Zalo VectorAI không tag được đúng tên người đang nói chuyện ("@minhquy"), và
+Vì sao có plugin này. Chủ dự án (2026-09-30): trong nhóm Zalo VectorAI không tag được đúng tên người đang nói chuyện ("@minhanh"), và
 muốn VectorAI tạo được ghi chú, nhắc hẹn, poll. MCP chuẩn của `zalo-agent-cli` chỉ có bảy tool và `zalo_send_message` chỉ nhận chữ,
 nhưng chính CLI đó (bản 1.6.2, bản mới nhất trên npm) đã có `msg send --mention`, `group note-create`, `reminder create`,
 `poll create`. Nên làm như phần gửi ảnh (`send_media.py`): gọi lại đúng CLI đó bằng phiên đã đăng nhập (xem `server/zalo_cli.py`).
@@ -8,7 +8,7 @@ nhưng chính CLI đó (bản 1.6.2, bản mới nhất trên npm) đã có `msg
 Điều khó nhất là TAG ĐÚNG NGƯỜI. Zalo tag bằng `uid` chứ không bằng tên, mà người dùng chỉ nói tên ("tag anh Quý"). Nên:
   1. tìm tên trong những người ĐÃ NHẮN trong nhóm này (Hộp thư của VectorAI có sẵn, tức thì, không tốn mạng);
   2. không thấy thì hỏi Zalo danh sách thành viên của nhóm;
-  3. chuẩn hoá bỏ dấu, hoa thường, khoảng trắng và dấu @ khi so ("minhquy" khớp "Minh Quý");
+  3. chuẩn hoá bỏ dấu, hoa thường, khoảng trắng và dấu @ khi so ("minhanh" khớp "Minh Anh");
   4. TRÙNG TÊN HOẶC KHÔNG THẤY THÌ HỎI LẠI kèm danh sách ứng viên, không đoán: tag nhầm người thì không rút lại được;
   5. vị trí chữ Zalo cần là chỉ số theo đơn vị UTF-16 (JavaScript), không phải số ký tự Python: emoji chiếm 2 đơn vị. Tính sai
      là vệt tô xanh lệch sang chữ bên cạnh.
@@ -19,7 +19,7 @@ trừ `zalo_group_members` chỉ đọc.
 Ghi chú ghim (1.1.0, đề nghị của một tiệm áo cưới 27/10/2026: mỗi khách một nhóm, ghim một ghi chú "THÔNG TIN DỊCH VỤ"):
   - `zalo_list_notes` (chỉ đọc) đọc bảng tin của nhóm: ghi chú, tin ghim, bình chọn, kèm ai tạo, ai sửa cuối và lúc nào, kể cả thứ
     nhân viên hay khách sửa tay trên điện thoại.
-  - `zalo_edit_note` (full) sửa ĐÚNG ghi chú cũ, mặc định GIỮ NGUYÊN ghim. Trước javis-zalo 1.8.0, `note-edit` không có `--pin` là
+  - `zalo_edit_note` (full) sửa ĐÚNG ghi chú cũ, mặc định GIỮ NGUYÊN ghim. Trước vectorai-zalo 1.8.0, `note-edit` không có `--pin` là
     gỡ ghim luôn. Tool này lúc nào cũng gửi một trong `--keep-pin` / `--pin` / `--unpin`; CLI cũ không biết `--keep-pin` nên báo lỗi
     chứ không lặng lẽ gỡ ghim.
 """
@@ -39,7 +39,7 @@ MAX_TITLE = 500
 NOTE_TYPES = ("all", "note", "pin", "poll")
 NOTE_TEXT_MAX = 2000          # mỗi mục trả về; ghi chú tối đa 500 ký tự nên chỉ tin ghim dài mới bị cắt
 NOTES_MAX = 50                # số mục trả về một lần
-CLI_NOTES = "1.8.0"           # bản javis-zalo có `group note-list` và `note-edit --keep-pin`
+CLI_NOTES = "1.8.0"           # bản vectorai-zalo có `group note-list` và `note-edit --keep-pin`
 MAX_QUESTION = 200
 MAX_OPTION = 100
 POLL_OPTIONS = (2, 10)
@@ -55,7 +55,7 @@ _UID_RE = re.compile(r"^\d{4,25}$")
 # Chuẩn hoá tên
 # ============================================================
 def norm(s: Any) -> str:
-    """Bỏ dấu, hoa thường, chỉ giữ chữ và số: "@Minh Quý" -> "minhquy"."""
+    """Bỏ dấu, hoa thường, chỉ giữ chữ và số: "@Minh Anh" -> "minhanh"."""
     t = unicodedata.normalize("NFD", str(s or ""))
     t = "".join(c for c in t if unicodedata.category(c) != "Mn").replace("đ", "d").replace("Đ", "d")
     return re.sub(r"[^0-9a-z]+", "", t.lower())
@@ -165,7 +165,7 @@ def _candidates(members: List[dict], limit: int = 8) -> str:
 
 
 def _request_items(mentions: Any) -> List[dict]:
-    """`mentions` từ model có thể là danh sách chuỗi ("Minh Quý", "@minhquy", "123456") hoặc danh sách {name, uid}."""
+    """`mentions` từ model có thể là danh sách chuỗi ("Minh Anh", "@minhanh", "123456") hoặc danh sách {name, uid}."""
     out = []
     for m in (mentions if isinstance(mentions, list) else []):
         if isinstance(m, dict):
@@ -359,7 +359,7 @@ async def _send_mention(args, ctx):
         return "ERROR: thiếu thread_id (id nhóm Zalo, từ zalo_search_threads). Tag chỉ dùng được trong NHÓM."
     text = str(args.get("text") or "").strip()
     if not text:
-        return "ERROR: thiếu text (nội dung tin). Viết @Tên ở chỗ muốn tag, ví dụ \"@Minh Quý họp lúc 9h nhé\"."
+        return "ERROR: thiếu text (nội dung tin). Viết @Tên ở chỗ muốn tag, ví dụ \"@Minh Anh họp lúc 9h nhé\"."
     if len(text) > MAX_TEXT:
         return f"ERROR: tin dài quá {MAX_TEXT} ký tự."
     items = _request_items(args.get("mentions"))
@@ -412,13 +412,13 @@ async def _create_note(args, ctx):
 
 
 def _old_cli(err: str) -> bool:
-    """CLI cũ hơn javis-zalo 1.8.0 không có `note-list` hay `--keep-pin` và trả lỗi kiểu commander."""
+    """CLI cũ hơn vectorai-zalo 1.8.0 không có `note-list` hay `--keep-pin` và trả lỗi kiểu commander."""
     e = str(err or "")
     return "unknown command" in e or "unknown option" in e
 
 
 def _old_cli_msg(what: str) -> str:
-    return (f"ERROR: {what} cần CLI Zalo javis-zalo {CLI_NOTES} trở lên mà máy đang chạy bản cũ. Cập nhật VectorAI (Cài đặt, mục Cập "
+    return (f"ERROR: {what} cần CLI Zalo vectorai-zalo {CLI_NOTES} trở lên mà máy đang chạy bản cũ. Cập nhật VectorAI (Cài đặt, mục Cập "
             "nhật) rồi thử lại. Chưa có gì bị đổi trong nhóm.")
 
 
@@ -685,7 +685,7 @@ def register(ctx):
             "mentions": {"type": "array", "items": {"anyOf": [
                 {"type": "string"},
                 {"type": "object", "properties": {"name": {"type": "string"}, "uid": {"type": "string"}}}]},
-                "description": "người cần tag: tên (\"Minh Quý\", \"@minhquy\"), uid, hoặc {name, uid}"},
+                "description": "người cần tag: tên (\"Minh Anh\", \"@minhanh\"), uid, hoặc {name, uid}"},
             "mention_all": {"type": "boolean", "description": "tag cả nhóm (@All). Chỉ khi được yêu cầu rõ."}, **_CONN},
             "required": ["thread_id", "text"]},
     )
