@@ -762,6 +762,7 @@ Changed by VectorAI beyond the rename (each listed in the pack's `docs/NGUON-VEC
 - `vectorai.anthropic-claude-setup`: `vectorai-pack.yaml`: the proprietary claude-security skill is not shipped, so the description no longer promises security scans.
 - `vectorai.anthropic-claude-setup`: `vectorai-pack.yaml`: claude-security is not shipped.
 - `vectorai.anthropic-claude-setup`: `docs/NGUON.md`: claude-security is not shipped.
+- `vectorai.anthropic-claude-setup`: `vectorai-pack.yaml`: the security skill is not shipped, so the name no longer says security.
 
 <details><summary>License text <code>cfc7749b96f6</code></summary>
 

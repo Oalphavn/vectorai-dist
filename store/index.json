@@ -1502,8 +1502,8 @@
       "id": "vectorai.anthropic-claude-setup",
       "kind": "skill",
       "name": {
-        "vi": "Claude: Thiết lập & bảo mật",
-        "en": "Claude: Setup & security"
+        "vi": "Claude: Thiết lập",
+        "en": "Claude: Setup"
       },
       "description": {
         "vi": "5 skill chính chủ Anthropic để chỉnh chính Claude Code: tạo và đo hiệu quả skill, gợi ý tự động hoá cho một codebase, soát lại CLAUDE.md, viết luật hookify, và quét bảo mật repo hoặc nhánh.",
@@ -1536,8 +1536,8 @@
       "updated": "2026-09-05",
       "download": {
         "url": "dist/vectorai-anthropic-claude-setup-1.0.0.zip",
-        "sha256": "8edfa9df5e465eb669a723e3691811a5aa7ac3aa19844aa5929ebf22a53d05d6",
-        "size": 113468
+        "sha256": "9e0377bb76d3b9f080d9a7bfaaa54fd462726c7f67e9b03972a7161b9214413e",
+        "size": 113467
       }
     },
     {

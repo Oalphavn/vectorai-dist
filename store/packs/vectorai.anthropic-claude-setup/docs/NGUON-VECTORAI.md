@@ -16,4 +16,5 @@
   - `vectorai-pack.yaml`: the proprietary claude-security skill is not shipped, so the description no longer promises security scans.
   - `vectorai-pack.yaml`: claude-security is not shipped.
   - `docs/NGUON.md`: claude-security is not shipped.
+  - `vectorai-pack.yaml`: the security skill is not shipped, so the name no longer says security.
 - Added by VectorAI: this file, `LICENSE`.

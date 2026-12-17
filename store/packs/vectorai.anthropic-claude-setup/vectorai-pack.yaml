@@ -2,7 +2,7 @@ format: vectorai-pack
 spec: 1
 id: vectorai.anthropic-claude-setup
 version: 1.0.0
-name: {vi: "Claude: Thiết lập & bảo mật", en: "Claude: Setup & security"}
+name: {vi: "Claude: Thiết lập", en: "Claude: Setup"}
 description: {vi: "4 skill chính chủ Anthropic để chỉnh chính Claude Code: tạo và đo hiệu quả skill, gợi ý tự động hoá cho một codebase, soát lại CLAUDE.md và viết luật hookify.",
               en: "Anthropic's 4 official skills for tuning Claude Code itself: create and benchmark skills, recommend automations for a codebase, audit CLAUDE.md and write hookify rules."}
 author: {name: "Anthropic", url: "https://github.com/anthropics/claude-plugins-official"}

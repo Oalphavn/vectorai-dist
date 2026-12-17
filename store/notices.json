@@ -10386,7 +10386,8 @@
         "removed `skills/claude-security/specs/report-spec.md`: Anthropic's claude-security skill is proprietary (its LICENSE: all rights reserved, may not be distributed or used with a non-Anthropic product), unlike the other four skills of the pack which are Apache-2.0. Reviewed 2026-12-17.",
         "`vectorai-pack.yaml`: the proprietary claude-security skill is not shipped, so the description no longer promises security scans.",
         "`vectorai-pack.yaml`: claude-security is not shipped.",
-        "`docs/NGUON.md`: claude-security is not shipped."
+        "`docs/NGUON.md`: claude-security is not shipped.",
+        "`vectorai-pack.yaml`: the security skill is not shipped, so the name no longer says security."
       ],
       "group": "anthropics/claude-plugins-official",
       "license": "Apache-2.0",
