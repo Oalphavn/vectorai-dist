@@ -41,7 +41,8 @@
         "size": 14922
       },
       "icon": "packs/vectorai.crm/assets/crm.png",
-      "license": "MIT"
+      "license": "MIT",
+      "recommended": true
     },
     {
       "id": "vectorai.zalo",
@@ -78,7 +79,8 @@
         "url": "dist/vectorai-zalo-2.1.0.zip",
         "sha256": "b4ce4af6a7d5393b4f1fe733a1b0843181863b68ab71c6d140bdfd53a373aaa4",
         "size": 48364
-      }
+      },
+      "recommended": true
     },
     {
       "id": "vectorai.whatsapp",
@@ -121,7 +123,8 @@
         "size": 37754
       },
       "icon": "packs/vectorai.whatsapp/assets/whatsapp.png",
-      "license": "MIT"
+      "license": "MIT",
+      "recommended": true
     },
     {
       "id": "vectorai.pricing",
@@ -152,7 +155,8 @@
         "url": "dist/vectorai-pricing-1.1.0.zip",
         "sha256": "5c28c303c3bd7c4e8cb2ec1076c3c57bbb0ef29368e504a7b0f0bc11db9a6bfb",
         "size": 6683
-      }
+      },
+      "recommended": true
     },
     {
       "id": "vectorai.pancake-pos",
@@ -189,7 +193,8 @@
         "url": "dist/vectorai-pancake-pos-1.0.0.zip",
         "sha256": "bcc2da2d77115b1719b61158cd6fd43fbdb7fd3bdd2c9369a4656ca439f9148b",
         "size": 10239
-      }
+      },
+      "recommended": true
     },
     {
       "id": "vectorai.sapo",
@@ -226,7 +231,8 @@
         "url": "dist/vectorai-sapo-1.0.1.zip",
         "sha256": "38ff05fce243911bbde0d99c60d519def40506defcecc0280c6dc20a7ef07c31",
         "size": 35127
-      }
+      },
+      "recommended": true
     },
     {
       "id": "vectorai.shopee-chat",
@@ -266,7 +272,8 @@
         "url": "dist/vectorai-shopee-chat-1.0.1.zip",
         "sha256": "426e30c8a7893e524ca73ee7f7c9f665643784a5ad17e0a2c28c9752d9ca9662",
         "size": 32454
-      }
+      },
+      "recommended": true
     },
     {
       "id": "vectorai.tiktok-shop-chat",
@@ -306,7 +313,8 @@
         "url": "dist/vectorai-tiktok-shop-chat-1.0.0.zip",
         "sha256": "e622a6bbe344a128754a880c0f42623cf6f103e0f892b4e82df08967b7d2abc9",
         "size": 27877
-      }
+      },
+      "recommended": true
     },
     {
       "id": "vectorai.tts-dropship",
@@ -343,7 +351,8 @@
         "url": "dist/vectorai-tts-dropship-1.1.2.zip",
         "sha256": "823551da0e5d686d9f7c3b487eba29fee25a81418a3b20e47092382f7f3af304",
         "size": 67304
-      }
+      },
+      "recommended": true
     },
     {
       "id": "vectorai.vectorai-vu-soul",
@@ -379,7 +388,8 @@
         "url": "dist/vectorai-vectorai-vu-soul-1.1.1.zip",
         "sha256": "cf282d563ec9747825128ebd84c285945bfc6c4a7df1931c4fe26daa1d00f73f",
         "size": 9802
-      }
+      },
+      "recommended": true
     },
     {
       "id": "vectorai.digital-products",
@@ -423,7 +433,8 @@
         "url": "dist/vectorai-digital-products-1.1.0.zip",
         "sha256": "32e8e622e4c1b43335b15b290f9ce0490351f3568816bee4936938e2297158cb",
         "size": 10915
-      }
+      },
+      "recommended": true
     },
     {
       "id": "vectorai.meta-ads-graph",
@@ -460,7 +471,8 @@
         "url": "dist/vectorai-meta-ads-graph-1.0.1.zip",
         "sha256": "7c3c1badc51b99a4821cea50ea35deb7d85f9579490a6134de8a951e45c8e5f1",
         "size": 20000
-      }
+      },
+      "recommended": true
     },
     {
       "id": "vectorai.tiktok-ads",
@@ -497,7 +509,8 @@
         "url": "dist/vectorai-tiktok-ads-2.0.0.zip",
         "sha256": "0e4be77fef29d3d755e4e6c938fca950c7887378102d1f3abd4221d7b540430c",
         "size": 12636
-      }
+      },
+      "recommended": true
     },
     {
       "id": "vectorai.ads-analytics",
@@ -540,7 +553,8 @@
         "url": "dist/vectorai-ads-analytics-1.1.0.zip",
         "sha256": "90c11bda04bbf65cf0a4023205c90cd9cb0048a8e8d6897a1fe6e7aaadbbae06",
         "size": 9604
-      }
+      },
+      "recommended": true
     },
     {
       "id": "vectorai.facebook-monitor",
@@ -579,7 +593,8 @@
         "url": "dist/vectorai-facebook-monitor-1.1.0.zip",
         "sha256": "22849fc5ab1e1d1af5c4839ac0088c7ead881d18b2240a6366ce568be71e7ef7",
         "size": 22878
-      }
+      },
+      "recommended": true
     },
     {
       "id": "vectorai.google-merchant-center",
@@ -616,7 +631,8 @@
         "url": "dist/vectorai-google-merchant-center-1.0.0.zip",
         "sha256": "c74cb2280983224dd02d5c7be2233cb6794a0f5b04d34309cdd4765ae7a1102e",
         "size": 16370
-      }
+      },
+      "recommended": true
     },
     {
       "id": "vectorai.google-tag-manager",
@@ -653,7 +669,8 @@
         "url": "dist/vectorai-google-tag-manager-1.0.0.zip",
         "sha256": "173fba668d57f24ba8909f5ad5ae8d0ff29c40b0385b5284adee9990c3dd888c",
         "size": 12550
-      }
+      },
+      "recommended": true
     },
     {
       "id": "vectorai.content-social",
@@ -697,7 +714,8 @@
         "url": "dist/vectorai-content-social-1.1.0.zip",
         "sha256": "d8cd3c414eb04a9ea002a2f94417d03c25934296cb3725f4c392e7147aae83e4",
         "size": 10605
-      }
+      },
+      "recommended": true
     },
     {
       "id": "vectorai.tiktok-social",
@@ -734,7 +752,8 @@
         "url": "dist/vectorai-tiktok-social-1.0.0.zip",
         "sha256": "4b8944e5112210e628859780ea89dd168954867dc7343c9a5935e5007c39c3cc",
         "size": 11203
-      }
+      },
+      "recommended": true
     },
     {
       "id": "vectorai.zernio",
@@ -777,7 +796,8 @@
         "url": "dist/vectorai-zernio-1.3.0.zip",
         "sha256": "adb40881d9f17de80e38b7a321504f35dc51fe2296b29e41f220338c2c8f0ab2",
         "size": 32994
-      }
+      },
+      "recommended": true
     },
     {
       "id": "vectorai.x-twitter",
@@ -814,7 +834,8 @@
         "url": "dist/vectorai-x-twitter-1.0.0.zip",
         "sha256": "abae36d24f07177c529e149978804b6cc3cf8a28aa8a585fcfd8c6f2797d78f2",
         "size": 277230
-      }
+      },
+      "recommended": true
     },
     {
       "id": "vectorai.email-funnel",
@@ -857,7 +878,8 @@
         "url": "dist/vectorai-email-funnel-1.1.0.zip",
         "sha256": "aec40899183a7ee35cdfa6053abb02d021c1d296ea74e7197456474d0e02df14",
         "size": 9337
-      }
+      },
+      "recommended": true
     },
     {
       "id": "vectorai.resend",
@@ -894,7 +916,8 @@
         "url": "dist/vectorai-resend-1.0.0.zip",
         "sha256": "91bf8d51d03ee54cc461efd4105b62d3c46eb30c352b40c4d7e1817c276097b2",
         "size": 15807
-      }
+      },
+      "recommended": true
     },
     {
       "id": "vectorai.systeme-io",
@@ -931,7 +954,8 @@
         "url": "dist/vectorai-systeme-io-1.0.0.zip",
         "sha256": "0206c3983228a5b00a1c82d5e350af6251cc90c7696212f83a5a7112e6f232fa",
         "size": 14096
-      }
+      },
+      "recommended": true
     },
     {
       "id": "vectorai.mineflow",
@@ -968,7 +992,8 @@
         "url": "dist/vectorai-mineflow-1.0.1.zip",
         "sha256": "dd8707a907ffee3f0e5c61f76f3a142dee2533b65fc378df6622fc7714819062",
         "size": 55907
-      }
+      },
+      "recommended": true
     },
     {
       "id": "vectorai.webcake-landing",
@@ -1005,7 +1030,8 @@
         "url": "dist/vectorai-webcake-landing-1.0.1.zip",
         "sha256": "c716dc346279ea947eb644d9081a40f4745827bcef70e2c15867701a4ccfd41e",
         "size": 11821
-      }
+      },
+      "recommended": true
     },
     {
       "id": "vectorai.webcake-landing-web",
@@ -1042,7 +1068,8 @@
         "url": "dist/vectorai-webcake-landing-web-1.0.0.zip",
         "sha256": "4a4c0af24f5ae445632aa46f460dbd4d569a2b5f50a1aab113a6a5fe423f3b1f",
         "size": 11920
-      }
+      },
+      "recommended": true
     },
     {
       "id": "vectorai.capcut",
@@ -1079,7 +1106,8 @@
         "url": "dist/vectorai-capcut-1.0.0.zip",
         "sha256": "7618e0f31c9f67813a5b68ce8f68a64b651d353c17ce66fa1b13a0b48b4ee66c",
         "size": 10399
-      }
+      },
+      "recommended": true
     },
     {
       "id": "vectorai.higgsfield",
@@ -1116,7 +1144,8 @@
         "url": "dist/vectorai-higgsfield-1.0.0.zip",
         "sha256": "d23afe41160518526eb6c3bdc1147e9ba7105e750ac60e543486291701742405",
         "size": 93362
-      }
+      },
+      "recommended": true
     },
     {
       "id": "vectorai.topview",
@@ -1153,7 +1182,8 @@
         "url": "dist/vectorai-topview-1.0.0.zip",
         "sha256": "2ec020a75564fa541d50d5d9072f786bc2b5ea052b1db1c7a7ac7166d1f7c497",
         "size": 10866
-      }
+      },
+      "recommended": true
     },
     {
       "id": "vectorai.everyday-assistants",
@@ -1191,7 +1221,8 @@
         "url": "dist/vectorai-everyday-assistants-1.1.0.zip",
         "sha256": "0a0d3353cbb704d8cd96e26fb53d3a11188da420bfe1215daab0601ba0078dbf",
         "size": 6725
-      }
+      },
+      "recommended": true
     },
     {
       "id": "vectorai.research-assistants",
@@ -1229,7 +1260,8 @@
         "url": "dist/vectorai-research-assistants-1.1.0.zip",
         "sha256": "f0875695d1b77d41cd5554e90caba2990f9fe8ae8694fb922f4d42bdf55b3486",
         "size": 6774
-      }
+      },
+      "recommended": true
     },
     {
       "id": "vectorai.founder",
@@ -1277,7 +1309,8 @@
         "url": "dist/vectorai-founder-1.0.0.zip",
         "sha256": "40c3bfdfeddccb61108aeec87c8c5fbd81adbc1c30365b96dbb69bd88f86c28f",
         "size": 50880
-      }
+      },
+      "recommended": true
     },
     {
       "id": "vectorai.lark",
@@ -1314,7 +1347,8 @@
         "url": "dist/vectorai-lark-1.0.1.zip",
         "sha256": "73e1634e78299c115cee2b6f5f9b83daedab5c3ec05d6a402b78c59cf5366d30",
         "size": 53477
-      }
+      },
+      "recommended": true
     },
     {
       "id": "vectorai.slack",
@@ -1351,7 +1385,8 @@
         "url": "dist/vectorai-slack-1.0.0.zip",
         "sha256": "f15e2dc9663aed277f784aecba51106107ed3fe1aa64c50b610a65c3f8e2ea8c",
         "size": 27419
-      }
+      },
+      "recommended": true
     },
     {
       "id": "vectorai.n8n",
@@ -1388,7 +1423,8 @@
         "url": "dist/vectorai-n8n-1.0.2.zip",
         "sha256": "5859a7098efc8770b39baa44b90de32962515cb8a6db6d9719494ce773796f67",
         "size": 12280
-      }
+      },
+      "recommended": true
     },
     {
       "id": "vectorai.gate",
@@ -1419,7 +1455,8 @@
         "url": "dist/vectorai-gate-2.3.0.zip",
         "sha256": "e9f31f3345583e265e61cd3a0a0135b40527edaccdee2202541c449b08898160",
         "size": 46022
-      }
+      },
+      "recommended": true
     },
     {
       "id": "vectorai.kakaotalk",
@@ -1458,7 +1495,8 @@
         "url": "dist/vectorai-kakaotalk-1.0.0.zip",
         "sha256": "2e195cd2e42928e8427537b37e198fd052bd184209b3c064b9553da247a4f80b",
         "size": 18921
-      }
+      },
+      "recommended": true
     },
     {
       "id": "vectorai.anthropic-claude-setup",
