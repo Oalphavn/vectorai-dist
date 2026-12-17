@@ -1,0 +1,8 @@
+# Source of `vectorai.topview`
+
+- Built from `javis.topview` 1.0.0 of the javis-store catalog (commit `ac99dbe471a2bb41a4b984e079987a0687036bb1`), source zip sha256 `e9d00cfbf8850907f67406b8a575cf2af5a65976e413e0807b0f6e2fa9063b88`.
+- Author: Javis.
+- License: MIT. `LICENSE` at the root: Javis MIT notice (javis-store mcp-nguon).
+- License and notice files in this pack, unchanged: `LICENSE`.
+- Changes: `tools/store/build_store.py` of VectorAI OS renamed Javis to VectorAI (product name, pack id, tool, environment and file names) and moved javis addresses to VectorAI's homes. License and notice files are byte for byte the originals. The manifest's `author` is the original one. Nothing else was edited.
+- Added by VectorAI: this file, `LICENSE`.

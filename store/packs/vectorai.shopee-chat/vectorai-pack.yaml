@@ -1,0 +1,24 @@
+# Gói Shopee: chat với người mua.
+#
+# 1.0.0 (chủ kho, 30/11/2026): KÊNH Shopee trong Hộp thư của VectorAI, nối thẳng Shopee Open Platform v2 (SellerChat),
+# không qua bên thứ ba. Shopee chỉ mở API SellerChat cho app được Shopee duyệt (phải xin), nên gói này dành cho người
+# đã có app được mở quyền đó; chưa có thì dùng gói Pancake. Chủ shop cấp quyền cho app một lần. Token được mã hoá bằng
+# khoá của VectorAI và tự làm mới (4 giờ một lần, refresh token đổi mỗi lần). Kênh tự hỏi Shopee vài giây một lần, nên
+# không cần đăng ký push; chỉ bước cấp quyền cần VectorAI mở được bằng địa chỉ https. Plugin `shopee-inbox` lo bước cấp
+# quyền.
+#
+# 1.0.1 (2026-12-17): kênh đọc danh sách chat theo hướng "older" (mới nhất trước). Hướng "latest" không kèm mốc thời
+# gian trả về các chat CŨ NHẤT của shop, nên shop có hơn 25 chat không bao giờ thấy tin khách mới (issue #2290).
+format: vectorai-pack
+spec: 1
+id: vectorai.shopee-chat
+version: 1.0.1
+name: {vi: "Shopee: Chat với người mua", en: "Shopee: Buyer chat"}
+description: {vi: "Đưa chat của người mua Shopee vào Hộp thư của VectorAI để bot trả lời và bạn trả lời tay, nối thẳng API của Shopee. Chỉ dùng được khi Shopee đã mở quyền SellerChat cho app của bạn (phải xin Shopee); chưa có thì dùng gói Pancake. Cần VectorAI có địa chỉ https và bản 0.675.1 trở lên.", en: "Brings Shopee buyers' chats into the VectorAI inbox so a bot answers and you reply by hand, straight through Shopee's API. Works only once Shopee has opened the SellerChat API to your app (you must ask Shopee); until then use the Pancake pack. Needs VectorAI on an https address, version 0.675.1 or newer."}
+author: {name: Javis}
+license: MIT
+homepage: "https://github.com/Oalphavn/vectorai-dist/blob/main/store/huong-dan/tiktok-shop-shopee-chat.md"
+compat: {app: ">=0.675.1"}
+provides:
+  channels: [channels/shopee.py]
+  plugins: [plugins/shopee-inbox]

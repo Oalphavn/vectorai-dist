@@ -541,7 +541,7 @@ async def _edit_note(args, ctx):
 # Tool 4: nhắc hẹn
 # ============================================================
 def machine_local_time(value: str) -> Tuple[Optional[str], str]:
-    """Đổi giờ người dùng nói ("YYYY-MM-DD HH:mm", theo múi giờ CỦA VectorAI) sang chuỗi giờ theo đồng hồ của MÁY chạy CLI.
+    """Đổi giờ người dùng nói ("YYYY-MM-DD HH:mm", theo múi giờ CỦA VECTORAI) sang chuỗi giờ theo đồng hồ của MÁY chạy CLI.
 
     CLI đọc `--time` bằng `new Date(y, m, d, h, mi)` tức là theo múi giờ hệ thống của máy. VPS thường ở UTC còn người dùng ở
     Việt Nam, nên "9 giờ sáng mai" gửi nguyên chữ sẽ thành 16 giờ. Trả `(chuỗi, "")` hoặc `(None, lý do)`."""

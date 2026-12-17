@@ -17,7 +17,7 @@ format: vectorai-pack
 spec: 1
 
 id: vectorai.zalo
-version: 2.0.3
+version: 2.1.0
 
 name:
   vi: Zalo mở rộng
@@ -27,7 +27,7 @@ description:
   en: Goes with the Zalo connection. Send images and files, tag the right people in a group, create notes, read and edit pinned notes (the pin stays), reminders and polls, read the images people post in a group, and handle friends (find people by phone or by a friend's name, see pending and sent requests, send, accept, reject and withdraw requests, rename a contact with a nickname). Needs VectorAI 0.73.0 or newer and Zalo scanned on the Connections page.
 
 author:
-  name: VectorAI
+  name: Javis
 license: MIT
 homepage: https://github.com/Oalphavn/vectorai-dist/tree/main/store/packs/vectorai.zalo
 

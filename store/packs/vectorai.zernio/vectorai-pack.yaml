@@ -1,0 +1,31 @@
+# Gói Zernio.
+#
+# 1.1.0 (chủ kho, 30/11/2026): thêm KÊNH Zernio vào Hộp thư của VectorAI, đúng hướng đã chốt ở upstream #1633
+# (gói Store khai `provides.channels`, lõi không có dòng nào riêng cho Zernio). Mỗi tài khoản đã nối trong Zernio
+# (TikTok, WeChat, LINE, X...) thành một tài khoản kênh: tin khách vào Hộp thư, bot VectorAI trả lời, chủ trả lời tay từ
+# Hộp thư. Kênh tự hỏi Zernio vài giây một lần qua change feed của Zernio, nên không cần webhook hay tên miền công
+# khai. Plugin `zernio-inbox` chỉ có một đường cho nút Tải tài khoản trên form. Connector MCP đăng bài giữ nguyên.
+#
+# 1.2.0 (2026-11-30): form thêm tài khoản của kênh dùng lại kết nối Zernio đã có ở trang Kết nối (chọn trong ô Kết nối
+# Zernio), không phải dán API key lần nữa. Kênh chỉ lưu mã kết nối và đọc khoá của kết nối lúc dùng, nên đổi khoá ở trang
+# Kết nối là kênh đi theo; xoá kết nối thì kênh báo rõ. Dán API key riêng vẫn được như cũ. VectorAI 0.684.0 trở lên có thêm
+# nút Mở Kết nối cạnh ô chọn; bản cũ hơn bỏ qua nút đó, phần còn lại chạy như nhau.
+#
+# 1.3.0 (2026-12-17, upstream #2515): tắt bot thì tài khoản Zernio vẫn đồng bộ tin nhắn riêng vào Hộp thư,
+# không gọi AI, nhân viên trả lời tay (kênh khai `FILES_WHILE_OFF`, cần bản VectorAI OS sau 0.751.0; bản cũ bỏ qua và dừng
+# như trước). Tin của người bot không trả lời (bot chỉ trả lời người được chọn) vào Hộp thư như cuộc chat thường do lõi
+# VectorAI OS mới tự ghi, gói không cần làm gì thêm.
+format: vectorai-pack
+spec: 1
+id: vectorai.zernio
+version: 1.3.0
+name: {vi: "Zernio: Đăng bài và nhắn tin đa kênh", en: "Zernio: Multi-channel posting and messaging"}
+description: {vi: "Đăng bài khắp mạng xã hội qua MCP chính chủ của Zernio (Facebook, Instagram, TikTok, YouTube, LinkedIn, X, Threads, Pinterest...), và đưa tin nhắn TikTok, WeChat, LINE, X... của các tài khoản đã nối trong Zernio vào Hộp thư của VectorAI để bot trả lời khách. Dán API key là xong, không cần tên miền. Kênh tin nhắn cần VectorAI 0.675.1 trở lên.", en: "Post across social networks through Zernio's official MCP (Facebook, Instagram, TikTok, YouTube, LinkedIn, X, Threads, Pinterest...), and bring the TikTok, WeChat, LINE, X... messages of the accounts connected in Zernio into the VectorAI inbox so a bot answers customers. Paste an API key, no domain needed. The messaging channel needs VectorAI 0.675.1 or newer."}
+author: {name: Javis}
+license: MIT
+homepage: "https://github.com/Oalphavn/vectorai-dist/blob/main/store/huong-dan/zernio.md"
+compat: {app: ">=0.675.1"}
+provides:
+  connectors: [connectors/zernio.json]
+  channels: [channels/zernio.py]
+  plugins: [plugins/zernio-inbox]

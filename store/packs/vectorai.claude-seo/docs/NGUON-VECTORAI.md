@@ -1,0 +1,10 @@
+# Source of `vectorai.claude-seo`
+
+- Built from `javis.claude-seo` 1.0.2 of the javis-store catalog (commit `ac99dbe471a2bb41a4b984e079987a0687036bb1`), source zip sha256 `27533246873c23ab3b510e461c1aee3e6dbf619c68b9911e8d07a0da7af3171c`.
+- Author: AgriciDaniel (https://github.com/AgriciDaniel/claude-seo).
+- Upstream: https://github.com/AgriciDaniel/claude-seo at commit `6be93f45064ffbadced572b5d5c95f55fd263af0`. VectorAI updates the pack when it imports a newer javis-store, not daily.
+- License: MIT. `LICENSE` at the root: copy of docs/LICENSE-goc.txt.
+- License and notice files in this pack, unchanged: `LICENSE`, `docs/LICENSE-goc.txt`, `skills/seo-agentic/LICENSE.txt`, `skills/seo-audit/LICENSE.txt`, `skills/seo-backlinks/LICENSE.txt`, `skills/seo-competitor-pages/LICENSE.txt`, `skills/seo-content-brief/LICENSE.txt`, `skills/seo-content/LICENSE.txt`, `skills/seo-flow/LICENSE-CC-BY-4.0.txt`, `skills/seo-geo/LICENSE.txt`, `skills/seo-google/LICENSE.txt`, `skills/seo-hreflang/LICENSE.txt`, `skills/seo-images/LICENSE.txt`, `skills/seo-local/LICENSE.txt`, `skills/seo-maps/LICENSE.txt`, `skills/seo-page/LICENSE.txt`, `skills/seo-plan/LICENSE.txt`, `skills/seo-programmatic/LICENSE.txt`, `skills/seo-schema/LICENSE.txt`, `skills/seo-sitemap/LICENSE.txt`, `skills/seo-technical/LICENSE.txt`, `skills/seo/LICENSE.txt`.
+- `skills/seo-flow/**` is under CC-BY-4.0, © Daniel Agrici, from https://github.com/AgriciDaniel/flow (license: https://creativecommons.org/licenses/by/4.0/). The FLOW framework and prompts; each file keeps its attribution header unchanged, and the CC BY 4.0 legal code is in skills/seo-flow/LICENSE-CC-BY-4.0.txt. The rest of the pack is MIT.
+- Changes: `tools/store/build_store.py` of VectorAI OS renamed Javis to VectorAI (product name, pack id, tool, environment and file names) and moved javis addresses to VectorAI's homes. License and notice files are byte for byte the originals. Nothing else was edited.
+- Added by VectorAI: this file, `skills/seo-flow/LICENSE-CC-BY-4.0.txt`, `LICENSE`.
