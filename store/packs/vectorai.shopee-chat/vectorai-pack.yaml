@@ -15,7 +15,7 @@ id: vectorai.shopee-chat
 version: 1.0.1
 name: {vi: "Shopee: Chat với người mua", en: "Shopee: Buyer chat"}
 description: {vi: "Đưa chat của người mua Shopee vào Hộp thư của VectorAI để bot trả lời và bạn trả lời tay, nối thẳng API của Shopee. Chỉ dùng được khi Shopee đã mở quyền SellerChat cho app của bạn (phải xin Shopee); chưa có thì dùng gói Pancake. Cần VectorAI có địa chỉ https và bản 0.675.1 trở lên.", en: "Brings Shopee buyers' chats into the VectorAI inbox so a bot answers and you reply by hand, straight through Shopee's API. Works only once Shopee has opened the SellerChat API to your app (you must ask Shopee); until then use the Pancake pack. Needs VectorAI on an https address, version 0.675.1 or newer."}
-author: {name: Javis}
+author: {name: "VectorAI Store"}
 license: MIT
 homepage: "https://github.com/Oalphavn/vectorai-dist/blob/main/store/huong-dan/tiktok-shop-shopee-chat.md"
 compat: {app: ">=0.675.1"}

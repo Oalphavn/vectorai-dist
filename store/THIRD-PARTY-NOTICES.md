@@ -8,7 +8,7 @@ records its source. The machine-readable form of this page is `notices.json`.
 Logos and product names in the packs (`assets/`, connector cards) are trademarks of their owners, used only to
 name the service a pack connects to. No pack license covers them.
 
-Packs: 370. Sections below are grouped by where the content comes from; each distinct license text
+Packs: 369. Sections below are grouped by where the content comes from; each distinct license text
 appears once at the end of its section.
 
 ## javis-store (Javis)
@@ -47,7 +47,6 @@ appears once at the end of its section.
 | `vectorai.slack` | 1.0.0 | `javis.slack` | `405dc29f94438425` |
 | `vectorai.supabase` | 1.0.0 | `javis.supabase` | `b6f4a93d32fe2d06` |
 | `vectorai.systeme-io` | 1.0.0 | `javis.systeme-io` | `7886621cf1702fe7` |
-| `vectorai.tiktok-ads` | 2.0.0 | `javis.tiktok-ads` | `e8e82b3d76145923` |
 | `vectorai.tiktok-shop-chat` | 1.0.0 | `javis.tiktok-shop-chat` | `ca19fb35f88cbec9` |
 | `vectorai.tiktok-social` | 1.0.0 | `javis.tiktok-social` | `0de3e729e9202b2e` |
 | `vectorai.topview` | 1.0.0 | `javis.topview` | `e9d00cfbf8850907` |
@@ -4544,7 +4543,6 @@ downloads or calls when the connection is turned on, under that project's own li
 - `vectorai.slack`: `https://mcp.slack.com/mcp`
 - `vectorai.supabase`: `https://mcp.supabase.com/mcp?features=docs,account,database,debugging,development,functions,branching,storage`
 - `vectorai.systeme-io`: `https://mcp.systeme.io/mcp`
-- `vectorai.tiktok-ads`: `https://business-api.tiktok.com/open_mcp/tt-ads-mcp-flat`
 - `vectorai.tiktok-social`: `https://business-api.tiktok.com/open_mcp/tt-ads-mcp-organic-social`
 - `vectorai.topview`: `https://mcp.topview.ai/mcp`
 - `vectorai.webcake-landing`: `npx -y webcake-landing-mcp@1.22.0`
@@ -4575,6 +4573,7 @@ downloads or calls when the connection is turned on, under that project's own li
 | `javis.nhanh` | excluded | No clear license: package.json says ISC (npm init default), no LICENSE in Junokyo/nhanh-mcp, and Javis modified the code; also needs a javis-hosted tarball. Revisit if the author adds a LICENSE. |
 | `javis.notebooklm` | excluded | Duplicate of the built-in VectorAI connector 'notebooklm'; packs.py _kiem_connector refuses a pack connector whose id exists in core. |
 | `javis.remotion` | excluded | Remotion License is source-available, not open source: for-profit companies above the free tier need a paid license and redistribution is restricted; the zip also ships no license text. |
+| `javis.tiktok-ads` | excluded | Duplicate of the built-in VectorAI connector 'tiktok-ads' (read-only, since PR #857); packs.py _kiem_connector refuses a pack connector whose id exists in core, and build_store.py now stops on such a collision. |
 | `javis.wechat` | excluded | Uses the unofficial WeChat Web personal-account protocol, which VectorAI policy (server/wechat_bot.py) forbids because it gets accounts banned; VectorAI already ships the official WeChat Official Account channel. Also needs a javis-hosted tarball. |
 | `javis.google-flow` | blocked | Javis-hosted tarball javis-google-flow-1.0.0.tgz. Also unofficial: it borrows the user's Google browser session (pasted cookies) and javis marks it verified:false. |
 | `javis.haravan` | blocked | Javis-hosted tarball (built from pluginmd/Haravan-MCP commit c915ce0). License is Apache-2.0 per the upstream LICENSE file, although package.json, README and javis nguon.json say MIT. |

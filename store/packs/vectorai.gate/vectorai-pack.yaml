@@ -27,8 +27,7 @@ description:
   vi: Cổng cho ChatGPT, Claude, Gemini, Cursor, n8n và công cụ AI khác làm việc cùng VectorAI. AI đó đọc hội thoại của VectorAI, tư vấn cho bạn, và khi bạn đồng ý thì nhắn thẳng vào khung chat để VectorAI làm tiếp, chọn được cả model và effort. Bạn xem được tiến độ, chuông báo khi việc dài xong, VectorAI nhớ lại cho lần sau. Cần VectorAI 0.440.0 trở lên, mật khẩu quản trị và tên miền https.
   en: A gate for ChatGPT, Claude, Gemini, Cursor, n8n and other AI tools to work with VectorAI. The AI reads your VectorAI chats, advises you, and once you agree posts straight into the chat so VectorAI carries on, with the model and effort it picks. You watch the progress, the bell rings when long work is done, VectorAI remembers it next time. Needs VectorAI 0.440.0 or newer, an admin password and an https domain.
 
-author:
-  name: Javis
+author: {name: "VectorAI Store"}
 license: MIT
 homepage: https://github.com/Oalphavn/vectorai-dist/tree/main/store/packs/vectorai.gate
 

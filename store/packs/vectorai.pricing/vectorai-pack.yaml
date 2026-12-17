@@ -16,8 +16,7 @@ description:
   vi: Tính giá bán từ giá vốn theo biên lợi nhuận mong muốn, cộng VAT rồi làm tròn lên số đẹp.
   en: Work out a selling price from cost and target margin, add VAT, round up to a tidy number.
 
-author:
-  name: Javis
+author: {name: "VectorAI Store"}
 license: MIT
 homepage: https://www.vectorai.vn
 

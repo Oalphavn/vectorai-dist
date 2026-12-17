@@ -11,7 +11,7 @@ description:
     đều bị soát lại xem sản phẩm có giao nổi không.'
   en: '4 agents and 3 workflows for digital products: turn existing skills into a sellable product, build
     a sales page from a customer profile, and run a post-purchase sequence that earns testimonials.'
-author: {name: Javis}
+author: {name: "VectorAI Store"}
 license: MIT
 homepage: "https://github.com/Oalphavn/vectorai-dist/tree/main/store"
 compat: {app: ">=0.440.0"}

@@ -70,6 +70,7 @@
     "javis.nhanh": "No clear license: package.json says ISC (npm init default), no LICENSE in Junokyo/nhanh-mcp, and Javis modified the code; also needs a javis-hosted tarball. Revisit if the author adds a LICENSE.",
     "javis.notebooklm": "Duplicate of the built-in VectorAI connector 'notebooklm'; packs.py _kiem_connector refuses a pack connector whose id exists in core.",
     "javis.remotion": "Remotion License is source-available, not open source: for-profit companies above the free tier need a paid license and redistribution is restricted; the zip also ships no license text.",
+    "javis.tiktok-ads": "Duplicate of the built-in VectorAI connector 'tiktok-ads' (read-only, since PR #857); packs.py _kiem_connector refuses a pack connector whose id exists in core, and build_store.py now stops on such a collision.",
     "javis.wechat": "Uses the unofficial WeChat Web personal-account protocol, which VectorAI policy (server/wechat_bot.py) forbids because it gets accounts banned; VectorAI already ships the official WeChat Official Account channel. Also needs a javis-hosted tarball."
   },
   "format": "vectorai-store-notices",
@@ -13508,35 +13509,6 @@
       "source_sha256": "7886621cf1702fe73d7b4a7f663468dc2bd66d03d48d57693eee1d657dc4d194",
       "upstream": {},
       "version": "1.0.0"
-    },
-    "vectorai.tiktok-ads": {
-      "author": "Javis",
-      "author_url": "",
-      "edits": [],
-      "group": "javis-store (Javis)",
-      "license": "MIT",
-      "license_files": [
-        {
-          "copyright": [
-            "Copyright (c) 2026 Javis"
-          ],
-          "font": false,
-          "kind": "MIT",
-          "path": "LICENSE",
-          "sha256": "ba6cb804023a542cf84411a09d6a71b70ff655387f2aa3b0c89c9f48d0ef157d"
-        }
-      ],
-      "license_root": "Javis MIT notice (javis-store mcp-nguon)",
-      "notes": [],
-      "other_licenses": [],
-      "runtime": [
-        "https://business-api.tiktok.com/open_mcp/tt-ads-mcp-flat"
-      ],
-      "source_commit": "ac99dbe471a2bb41a4b984e079987a0687036bb1",
-      "source_id": "javis.tiktok-ads",
-      "source_sha256": "e8e82b3d76145923c93c09522f1f2fc2a4bff42ae64bc127f6984c5f9eb8228d",
-      "upstream": {},
-      "version": "2.0.0"
     },
     "vectorai.tiktok-shop-chat": {
       "author": "Javis",

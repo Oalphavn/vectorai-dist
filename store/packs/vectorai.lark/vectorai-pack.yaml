@@ -4,7 +4,7 @@ id: vectorai.lark
 version: 1.0.1
 name: {vi: "Lark"}
 description: {vi: "Nhắn tin, tài liệu (Docs), bảng dữ liệu (Base/Bitable), wiki và danh bạ trong Lark qua MCP chính chủ. Chạy local bằng app của bạn (dán App ID + App Secret). Cần tạo một Lark app và cấp quyền tương ứng."}
-author: {name: Javis}
+author: {name: "VectorAI Store"}
 license: MIT
 homepage: "https://github.com/Oalphavn/vectorai-dist/tree/main/store"
 compat: {app: ">=0.55.27"}

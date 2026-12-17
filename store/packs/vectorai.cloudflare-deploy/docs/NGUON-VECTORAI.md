@@ -4,7 +4,7 @@
 - Author: Javis.
 - License: MIT. `LICENSE` at the root: Javis MIT notice (javis-store mcp-nguon).
 - License and notice files in this pack, unchanged: `LICENSE`.
-- Changes: `tools/store/build_store.py` of VectorAI OS renamed Javis to VectorAI (product name, pack id, tool, environment and file names) and moved javis addresses to VectorAI's homes. License and notice files are byte for byte the originals. The manifest's `author` is the original one. Also changed by VectorAI:
+- Changes: `tools/store/build_store.py` of VectorAI OS renamed Javis to VectorAI (product name, pack id, tool, environment and file names) and moved javis addresses to VectorAI's homes. License and notice files are byte for byte the originals. The manifest's `author` and the store card name the publisher VectorAI Store; the author above is the original. Also changed by VectorAI:
   - `plugins/cloudflare-deploy/plugin.py`: npm install runs with --ignore-scripts and without the Cloudflare token, so a project's install scripts cannot read it
   - `plugins/cloudflare-deploy/plugin.py`: a deploy folder may not be the brain root, a work-folder root, a folder holding a whole brain, or inside the brain's private folders (memory, VectorAI, attachments, exports, sources)
   - `plugins/cloudflare-deploy/plugin.py`: cf_pages_deploy only publishes a folder with index.html at its top, a site build

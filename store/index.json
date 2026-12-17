@@ -21,7 +21,7 @@
       },
       "version": "1.1.0",
       "author": {
-        "name": "Javis"
+        "name": "VectorAI Store"
       },
       "category": "ban-hang",
       "category_label": {
@@ -57,7 +57,7 @@
       },
       "version": "2.1.0",
       "author": {
-        "name": "Javis"
+        "name": "VectorAI Store"
       },
       "category": "nhan-tin",
       "category_label": {
@@ -77,8 +77,8 @@
       "icon": "packs/vectorai.zalo/assets/zalo.png",
       "download": {
         "url": "dist/vectorai-zalo-2.1.0.zip",
-        "sha256": "b4ce4af6a7d5393b4f1fe733a1b0843181863b68ab71c6d140bdfd53a373aaa4",
-        "size": 48364
+        "sha256": "1050214f8e42b7c7eeae046e99d36945444b8e289eafa3e204b9a206f3b1a055",
+        "size": 48401
       },
       "recommended": true
     },
@@ -95,7 +95,7 @@
       },
       "version": "1.1.1",
       "author": {
-        "name": "Javis"
+        "name": "VectorAI Store"
       },
       "category": "nhan-tin",
       "category_label": {
@@ -139,7 +139,7 @@
       },
       "version": "1.1.0",
       "author": {
-        "name": "Javis"
+        "name": "VectorAI Store"
       },
       "category": "ban-hang",
       "category_label": {
@@ -153,8 +153,8 @@
       "updated": "2026-11-02",
       "download": {
         "url": "dist/vectorai-pricing-1.1.0.zip",
-        "sha256": "5c28c303c3bd7c4e8cb2ec1076c3c57bbb0ef29368e504a7b0f0bc11db9a6bfb",
-        "size": 6683
+        "sha256": "26787a8c7418039da47b85b96fb26404dbb24c35e7c3050b8a08d25b82a54db8",
+        "size": 6719
       },
       "recommended": true
     },
@@ -171,7 +171,7 @@
       },
       "version": "1.0.0",
       "author": {
-        "name": "Javis"
+        "name": "VectorAI Store"
       },
       "category": "ban-hang",
       "category_label": {
@@ -191,8 +191,8 @@
       "icon": "packs/vectorai.pancake-pos/assets/pancake-pos.png",
       "download": {
         "url": "dist/vectorai-pancake-pos-1.0.0.zip",
-        "sha256": "bcc2da2d77115b1719b61158cd6fd43fbdb7fd3bdd2c9369a4656ca439f9148b",
-        "size": 10239
+        "sha256": "e7b96326fc96069aa82c963ba98f6dff853278047ad1350b04e71ca177b31904",
+        "size": 10273
       },
       "recommended": true
     },
@@ -209,7 +209,7 @@
       },
       "version": "1.0.1",
       "author": {
-        "name": "Javis"
+        "name": "VectorAI Store"
       },
       "category": "ban-hang",
       "category_label": {
@@ -229,8 +229,8 @@
       "icon": "packs/vectorai.sapo/assets/sapo.png",
       "download": {
         "url": "dist/vectorai-sapo-1.0.1.zip",
-        "sha256": "38ff05fce243911bbde0d99c60d519def40506defcecc0280c6dc20a7ef07c31",
-        "size": 35127
+        "sha256": "8120deda314e718a34c06a7396d602dcb90d992440aede7dfcaad0fd0b46bdef",
+        "size": 35158
       },
       "recommended": true
     },
@@ -247,7 +247,7 @@
       },
       "version": "1.0.1",
       "author": {
-        "name": "Javis"
+        "name": "VectorAI Store"
       },
       "category": "nhan-tin",
       "category_label": {
@@ -270,8 +270,8 @@
       "icon": "packs/vectorai.shopee-chat/assets/shopee-chat.png",
       "download": {
         "url": "dist/vectorai-shopee-chat-1.0.1.zip",
-        "sha256": "426e30c8a7893e524ca73ee7f7c9f665643784a5ad17e0a2c28c9752d9ca9662",
-        "size": 32454
+        "sha256": "f86ef874d0f9bffa1619a3daa493f703876c3775112319bc67392da458010d70",
+        "size": 32481
       },
       "recommended": true
     },
@@ -288,7 +288,7 @@
       },
       "version": "1.0.0",
       "author": {
-        "name": "Javis"
+        "name": "VectorAI Store"
       },
       "category": "nhan-tin",
       "category_label": {
@@ -311,8 +311,8 @@
       "icon": "packs/vectorai.tiktok-shop-chat/assets/tiktok-shop-chat.webp",
       "download": {
         "url": "dist/vectorai-tiktok-shop-chat-1.0.0.zip",
-        "sha256": "e622a6bbe344a128754a880c0f42623cf6f103e0f892b4e82df08967b7d2abc9",
-        "size": 27877
+        "sha256": "d60f21fc861d25d177df39bf98b3f04186b0bbf221f3ba4f215279db117f7711",
+        "size": 27903
       },
       "recommended": true
     },
@@ -329,7 +329,7 @@
       },
       "version": "1.1.2",
       "author": {
-        "name": "Javis"
+        "name": "VectorAI Store"
       },
       "category": "ban-hang",
       "category_label": {
@@ -349,8 +349,8 @@
       "icon": "packs/vectorai.tts-dropship/assets/tts-dropship.png",
       "download": {
         "url": "dist/vectorai-tts-dropship-1.1.2.zip",
-        "sha256": "823551da0e5d686d9f7c3b487eba29fee25a81418a3b20e47092382f7f3af304",
-        "size": 67304
+        "sha256": "b80e7e12c7a96cdacce6f9c869f168efdc2d4ffff5ef1fb8b98d517bea7a9619",
+        "size": 67337
       },
       "recommended": true
     },
@@ -404,7 +404,7 @@
       },
       "version": "1.1.0",
       "author": {
-        "name": "Javis"
+        "name": "VectorAI Store"
       },
       "category": "ban-hang",
       "category_label": {
@@ -431,8 +431,8 @@
       "updated": "2026-11-02",
       "download": {
         "url": "dist/vectorai-digital-products-1.1.0.zip",
-        "sha256": "32e8e622e4c1b43335b15b290f9ce0490351f3568816bee4936938e2297158cb",
-        "size": 10915
+        "sha256": "70caf45e6941cabf1d6985d372931388485bfdf51b52a8767a11625fd5e1e9cb",
+        "size": 10952
       },
       "recommended": true
     },
@@ -449,7 +449,7 @@
       },
       "version": "1.0.1",
       "author": {
-        "name": "Javis"
+        "name": "VectorAI Store"
       },
       "category": "quang-cao",
       "category_label": {
@@ -469,46 +469,8 @@
       "icon": "packs/vectorai.meta-ads-graph/assets/meta-ads.webp",
       "download": {
         "url": "dist/vectorai-meta-ads-graph-1.0.1.zip",
-        "sha256": "7c3c1badc51b99a4821cea50ea35deb7d85f9579490a6134de8a951e45c8e5f1",
-        "size": 20000
-      },
-      "recommended": true
-    },
-    {
-      "id": "vectorai.tiktok-ads",
-      "kind": "connector",
-      "name": {
-        "vi": "TikTok Ads",
-        "en": "TikTok Ads"
-      },
-      "description": {
-        "vi": "Mặc định chỉ đọc; tạo, sửa, bật tắt chiến dịch và đổi ngân sách là tiêu tiền thật nên chỉ chạy ở mức Toàn quyền. Quản lý quảng cáo TikTok qua MCP chính chủ: tài khoản, số dư, chiến dịch, nhóm quảng cáo, Smart+, GMV Max, báo cáo, đối tượng, catalog. Đăng nhập TikTok for Business 1 chạm.",
-        "en": "Read-only by default; creating, editing, pausing or resuming campaigns and changing budgets spend real money, so they only run at Full access. Manage TikTok ads through the official MCP: accounts, balance, campaigns, ad groups, Smart+, GMV Max, reports, audiences, catalogs. One-tap sign-in."
-      },
-      "version": "2.0.0",
-      "author": {
-        "name": "Javis"
-      },
-      "category": "quang-cao",
-      "category_label": {
-        "vi": "Quảng cáo",
-        "en": "Advertising"
-      },
-      "homepage": "https://github.com/Oalphavn/vectorai-dist/tree/main/store/packs/vectorai.tiktok-ads",
-      "provides": {
-        "connectors": [
-          "tiktok-ads"
-        ]
-      },
-      "license": "MIT",
-      "tier": "data",
-      "verified": true,
-      "updated": "2026-11-15",
-      "icon": "packs/vectorai.tiktok-ads/assets/tiktok-ads.webp",
-      "download": {
-        "url": "dist/vectorai-tiktok-ads-2.0.0.zip",
-        "sha256": "0e4be77fef29d3d755e4e6c938fca950c7887378102d1f3abd4221d7b540430c",
-        "size": 12636
+        "sha256": "30839c90e2bf7c493d3719f8fe1445aa87a7e29e0d68fc52159bd46af077af2b",
+        "size": 20034
       },
       "recommended": true
     },
@@ -525,7 +487,7 @@
       },
       "version": "1.1.0",
       "author": {
-        "name": "Javis"
+        "name": "VectorAI Store"
       },
       "category": "quang-cao",
       "category_label": {
@@ -551,8 +513,8 @@
       "updated": "2026-11-02",
       "download": {
         "url": "dist/vectorai-ads-analytics-1.1.0.zip",
-        "sha256": "90c11bda04bbf65cf0a4023205c90cd9cb0048a8e8d6897a1fe6e7aaadbbae06",
-        "size": 9604
+        "sha256": "9d55c74e65d8765909079b0a2eeae94d15da5acdccd57407d4625800de411db4",
+        "size": 9640
       },
       "recommended": true
     },
@@ -569,7 +531,7 @@
       },
       "version": "1.1.0",
       "author": {
-        "name": "Javis"
+        "name": "VectorAI Store"
       },
       "category": "mang-xa-hoi",
       "category_label": {
@@ -591,8 +553,8 @@
       "updated": "2026-11-12",
       "download": {
         "url": "dist/vectorai-facebook-monitor-1.1.0.zip",
-        "sha256": "22849fc5ab1e1d1af5c4839ac0088c7ead881d18b2240a6366ce568be71e7ef7",
-        "size": 22878
+        "sha256": "0f56c50f9cdadd3fa16c1295744d15ea43d3e604d1620d3fcb5fc4b255909d6f",
+        "size": 22908
       },
       "recommended": true
     },
@@ -609,7 +571,7 @@
       },
       "version": "1.0.0",
       "author": {
-        "name": "Javis"
+        "name": "VectorAI Store"
       },
       "category": "quang-cao",
       "category_label": {
@@ -629,8 +591,8 @@
       "icon": "packs/vectorai.google-merchant-center/assets/google-merchant-center.png",
       "download": {
         "url": "dist/vectorai-google-merchant-center-1.0.0.zip",
-        "sha256": "c74cb2280983224dd02d5c7be2233cb6794a0f5b04d34309cdd4765ae7a1102e",
-        "size": 16370
+        "sha256": "f89bf19b5b6da6dfce5bb1d8c1d6a4863d7f9e0e3103ba21c927a1c96ec6351d",
+        "size": 16403
       },
       "recommended": true
     },
@@ -647,7 +609,7 @@
       },
       "version": "1.0.0",
       "author": {
-        "name": "Javis"
+        "name": "VectorAI Store"
       },
       "category": "marketing",
       "category_label": {
@@ -667,8 +629,8 @@
       "icon": "packs/vectorai.google-tag-manager/assets/google-tag-manager.png",
       "download": {
         "url": "dist/vectorai-google-tag-manager-1.0.0.zip",
-        "sha256": "173fba668d57f24ba8909f5ad5ae8d0ff29c40b0385b5284adee9990c3dd888c",
-        "size": 12550
+        "sha256": "d8501dc73182f52b06f858274ff9cfc5dbca16cd2239ced4208543168c2ee2b4",
+        "size": 12579
       },
       "recommended": true
     },
@@ -685,7 +647,7 @@
       },
       "version": "1.1.0",
       "author": {
-        "name": "Javis"
+        "name": "VectorAI Store"
       },
       "category": "mang-xa-hoi",
       "category_label": {
@@ -712,8 +674,8 @@
       "updated": "2026-11-02",
       "download": {
         "url": "dist/vectorai-content-social-1.1.0.zip",
-        "sha256": "d8cd3c414eb04a9ea002a2f94417d03c25934296cb3725f4c392e7147aae83e4",
-        "size": 10605
+        "sha256": "99b833df19a76035e168fc247765786865221eedf02f737c6a2614dc986bd601",
+        "size": 10641
       },
       "recommended": true
     },
@@ -730,7 +692,7 @@
       },
       "version": "1.0.0",
       "author": {
-        "name": "Javis"
+        "name": "VectorAI Store"
       },
       "category": "mang-xa-hoi",
       "category_label": {
@@ -750,8 +712,8 @@
       "icon": "packs/vectorai.tiktok-social/assets/tiktok.webp",
       "download": {
         "url": "dist/vectorai-tiktok-social-1.0.0.zip",
-        "sha256": "4b8944e5112210e628859780ea89dd168954867dc7343c9a5935e5007c39c3cc",
-        "size": 11203
+        "sha256": "ac84fd3ca300ae25d60ad3d99bf91e31af2bfceed822ab948fc70d2480c3ada6",
+        "size": 11240
       },
       "recommended": true
     },
@@ -768,7 +730,7 @@
       },
       "version": "1.3.0",
       "author": {
-        "name": "Javis"
+        "name": "VectorAI Store"
       },
       "category": "mang-xa-hoi",
       "category_label": {
@@ -794,8 +756,8 @@
       "icon": "packs/vectorai.zernio/assets/zernio.png",
       "download": {
         "url": "dist/vectorai-zernio-1.3.0.zip",
-        "sha256": "adb40881d9f17de80e38b7a321504f35dc51fe2296b29e41f220338c2c8f0ab2",
-        "size": 32994
+        "sha256": "973ef8ed272067dfc5dc6cd6f72abe805fc94e30fcb038b170cdc0dca41c1d4e",
+        "size": 33020
       },
       "recommended": true
     },
@@ -812,7 +774,7 @@
       },
       "version": "1.0.0",
       "author": {
-        "name": "Javis"
+        "name": "VectorAI Store"
       },
       "category": "mang-xa-hoi",
       "category_label": {
@@ -832,8 +794,8 @@
       "icon": "packs/vectorai.x-twitter/assets/x.png",
       "download": {
         "url": "dist/vectorai-x-twitter-1.0.0.zip",
-        "sha256": "abae36d24f07177c529e149978804b6cc3cf8a28aa8a585fcfd8c6f2797d78f2",
-        "size": 277230
+        "sha256": "7c67a09c3e19b7c38c414a87003f19e7d770f59d44d50a2f50ea9fb9ebe39205",
+        "size": 277265
       },
       "recommended": true
     },
@@ -850,7 +812,7 @@
       },
       "version": "1.1.0",
       "author": {
-        "name": "Javis"
+        "name": "VectorAI Store"
       },
       "category": "marketing",
       "category_label": {
@@ -876,8 +838,8 @@
       "updated": "2026-11-02",
       "download": {
         "url": "dist/vectorai-email-funnel-1.1.0.zip",
-        "sha256": "aec40899183a7ee35cdfa6053abb02d021c1d296ea74e7197456474d0e02df14",
-        "size": 9337
+        "sha256": "c84c6e9fcec1ce186cfbe533fd0b11f8943dcb9636f18d3e413ba44257d0f5b0",
+        "size": 9370
       },
       "recommended": true
     },
@@ -894,7 +856,7 @@
       },
       "version": "1.0.0",
       "author": {
-        "name": "Javis"
+        "name": "VectorAI Store"
       },
       "category": "marketing",
       "category_label": {
@@ -914,8 +876,8 @@
       "icon": "packs/vectorai.resend/assets/resend.png",
       "download": {
         "url": "dist/vectorai-resend-1.0.0.zip",
-        "sha256": "91bf8d51d03ee54cc461efd4105b62d3c46eb30c352b40c4d7e1817c276097b2",
-        "size": 15807
+        "sha256": "41b135eace6f881b07a430277f6d2e700b081db60fb28a0af52e333fd67e80f5",
+        "size": 15845
       },
       "recommended": true
     },
@@ -932,7 +894,7 @@
       },
       "version": "1.0.0",
       "author": {
-        "name": "Javis"
+        "name": "VectorAI Store"
       },
       "category": "marketing",
       "category_label": {
@@ -952,8 +914,8 @@
       "icon": "packs/vectorai.systeme-io/assets/systeme-io.png",
       "download": {
         "url": "dist/vectorai-systeme-io-1.0.0.zip",
-        "sha256": "0206c3983228a5b00a1c82d5e350af6251cc90c7696212f83a5a7112e6f232fa",
-        "size": 14096
+        "sha256": "bbae134a647ef92bbbf89fac25c8360536bc9f5a767f39f3ce2d35e2cb36f73b",
+        "size": 14132
       },
       "recommended": true
     },
@@ -970,7 +932,7 @@
       },
       "version": "1.0.1",
       "author": {
-        "name": "Javis"
+        "name": "VectorAI Store"
       },
       "category": "marketing",
       "category_label": {
@@ -990,8 +952,8 @@
       "icon": "packs/vectorai.mineflow/assets/mineflow.png",
       "download": {
         "url": "dist/vectorai-mineflow-1.0.1.zip",
-        "sha256": "dd8707a907ffee3f0e5c61f76f3a142dee2533b65fc378df6622fc7714819062",
-        "size": 55907
+        "sha256": "8262e1ea59e9470c26e944769511427f7ac965f1896353daa28f9a5d79b6e91c",
+        "size": 55940
       },
       "recommended": true
     },
@@ -1008,7 +970,7 @@
       },
       "version": "1.0.1",
       "author": {
-        "name": "Javis"
+        "name": "VectorAI Store"
       },
       "category": "marketing",
       "category_label": {
@@ -1028,8 +990,8 @@
       "icon": "packs/vectorai.webcake-landing/assets/webcake.jpg",
       "download": {
         "url": "dist/vectorai-webcake-landing-1.0.1.zip",
-        "sha256": "c716dc346279ea947eb644d9081a40f4745827bcef70e2c15867701a4ccfd41e",
-        "size": 11821
+        "sha256": "4654d9b03f8540bed485f7ea2376a593471f9fa30c053feed20581cd43eaea1c",
+        "size": 11856
       },
       "recommended": true
     },
@@ -1046,7 +1008,7 @@
       },
       "version": "1.0.0",
       "author": {
-        "name": "Javis"
+        "name": "VectorAI Store"
       },
       "category": "marketing",
       "category_label": {
@@ -1066,8 +1028,8 @@
       "icon": "packs/vectorai.webcake-landing-web/assets/webcake.jpg",
       "download": {
         "url": "dist/vectorai-webcake-landing-web-1.0.0.zip",
-        "sha256": "4a4c0af24f5ae445632aa46f460dbd4d569a2b5f50a1aab113a6a5fe423f3b1f",
-        "size": 11920
+        "sha256": "97c746d2fb1199c48d39467e07d0591d0a592a348e14a8ec1a7bbdd0a54ea6ce",
+        "size": 11952
       },
       "recommended": true
     },
@@ -1084,7 +1046,7 @@
       },
       "version": "1.0.0",
       "author": {
-        "name": "Javis"
+        "name": "VectorAI Store"
       },
       "category": "sang-tao",
       "category_label": {
@@ -1104,8 +1066,8 @@
       "icon": "packs/vectorai.capcut/assets/capcut.png",
       "download": {
         "url": "dist/vectorai-capcut-1.0.0.zip",
-        "sha256": "7618e0f31c9f67813a5b68ce8f68a64b651d353c17ce66fa1b13a0b48b4ee66c",
-        "size": 10399
+        "sha256": "9fa31cd1cc84f9877e0f8c6bdd525b30fc290fd1726d2c0da2392556e4fc81a8",
+        "size": 10434
       },
       "recommended": true
     },
@@ -1122,7 +1084,7 @@
       },
       "version": "1.0.0",
       "author": {
-        "name": "Javis"
+        "name": "VectorAI Store"
       },
       "category": "sang-tao",
       "category_label": {
@@ -1142,8 +1104,8 @@
       "icon": "packs/vectorai.higgsfield/assets/higgsfield.png",
       "download": {
         "url": "dist/vectorai-higgsfield-1.0.0.zip",
-        "sha256": "d23afe41160518526eb6c3bdc1147e9ba7105e750ac60e543486291701742405",
-        "size": 93362
+        "sha256": "56d71f5ef99e87fc2259be519ee2156fa2c7455ea3634b2d76ada973cac67600",
+        "size": 93399
       },
       "recommended": true
     },
@@ -1160,7 +1122,7 @@
       },
       "version": "1.0.0",
       "author": {
-        "name": "Javis"
+        "name": "VectorAI Store"
       },
       "category": "sang-tao",
       "category_label": {
@@ -1180,8 +1142,8 @@
       "icon": "packs/vectorai.topview/assets/topview.webp",
       "download": {
         "url": "dist/vectorai-topview-1.0.0.zip",
-        "sha256": "2ec020a75564fa541d50d5d9072f786bc2b5ea052b1db1c7a7ac7166d1f7c497",
-        "size": 10866
+        "sha256": "5e0e3bb91be6893ce1f927745dc8176d7296e0af5c09759afcbc94605d9ea78e",
+        "size": 10903
       },
       "recommended": true
     },
@@ -1198,7 +1160,7 @@
       },
       "version": "1.1.0",
       "author": {
-        "name": "Javis"
+        "name": "VectorAI Store"
       },
       "category": "van-phong",
       "category_label": {
@@ -1219,8 +1181,8 @@
       "updated": "2026-11-02",
       "download": {
         "url": "dist/vectorai-everyday-assistants-1.1.0.zip",
-        "sha256": "0a0d3353cbb704d8cd96e26fb53d3a11188da420bfe1215daab0601ba0078dbf",
-        "size": 6725
+        "sha256": "2cdab9ed624d6ae27e362c69a0cb7c175713389f31697ce8be09e11f15b1df27",
+        "size": 6760
       },
       "recommended": true
     },
@@ -1237,7 +1199,7 @@
       },
       "version": "1.1.0",
       "author": {
-        "name": "Javis"
+        "name": "VectorAI Store"
       },
       "category": "nghien-cuu",
       "category_label": {
@@ -1258,8 +1220,8 @@
       "updated": "2026-11-02",
       "download": {
         "url": "dist/vectorai-research-assistants-1.1.0.zip",
-        "sha256": "f0875695d1b77d41cd5554e90caba2990f9fe8ae8694fb922f4d42bdf55b3486",
-        "size": 6774
+        "sha256": "8734c8b1a2f5192cd99f7aa06c161c2dd27c737e7d9e3932b30a91dabd7a3efd",
+        "size": 6808
       },
       "recommended": true
     },
@@ -1325,7 +1287,7 @@
       },
       "version": "1.0.1",
       "author": {
-        "name": "Javis"
+        "name": "VectorAI Store"
       },
       "category": "van-phong",
       "category_label": {
@@ -1345,8 +1307,8 @@
       "icon": "packs/vectorai.lark/assets/lark.png",
       "download": {
         "url": "dist/vectorai-lark-1.0.1.zip",
-        "sha256": "73e1634e78299c115cee2b6f5f9b83daedab5c3ec05d6a402b78c59cf5366d30",
-        "size": 53477
+        "sha256": "5908bb0c90d8a36f7752151470d2f17575710d8aa94655e83b0e9d52f8c42c3a",
+        "size": 53511
       },
       "recommended": true
     },
@@ -1363,7 +1325,7 @@
       },
       "version": "1.0.0",
       "author": {
-        "name": "Javis"
+        "name": "VectorAI Store"
       },
       "category": "van-phong",
       "category_label": {
@@ -1383,8 +1345,8 @@
       "icon": "packs/vectorai.slack/assets/slack.webp",
       "download": {
         "url": "dist/vectorai-slack-1.0.0.zip",
-        "sha256": "f15e2dc9663aed277f784aecba51106107ed3fe1aa64c50b610a65c3f8e2ea8c",
-        "size": 27419
+        "sha256": "9955a414d8a632424dfe88607bc4321c0afcef597e204d534a25978ff0924735",
+        "size": 27455
       },
       "recommended": true
     },
@@ -1401,7 +1363,7 @@
       },
       "version": "1.0.2",
       "author": {
-        "name": "Javis"
+        "name": "VectorAI Store"
       },
       "category": "van-phong",
       "category_label": {
@@ -1421,8 +1383,8 @@
       "icon": "packs/vectorai.n8n/assets/n8n.png",
       "download": {
         "url": "dist/vectorai-n8n-1.0.2.zip",
-        "sha256": "5859a7098efc8770b39baa44b90de32962515cb8a6db6d9719494ce773796f67",
-        "size": 12280
+        "sha256": "bdef60956d2f968a50b9f738d512e56a601f0c623fbfa425c32e04302204d748",
+        "size": 12316
       },
       "recommended": true
     },
@@ -1439,7 +1401,7 @@
       },
       "version": "2.3.0",
       "author": {
-        "name": "Javis"
+        "name": "VectorAI Store"
       },
       "category": "tro-ly-ai",
       "category_label": {
@@ -1453,8 +1415,8 @@
       "updated": "2026-12-14",
       "download": {
         "url": "dist/vectorai-gate-2.3.0.zip",
-        "sha256": "e9f31f3345583e265e61cd3a0a0135b40527edaccdee2202541c449b08898160",
-        "size": 46022
+        "sha256": "50e93c6ca5ee3315c59b43b571e87fb1b20e1b608d8c19bcb1a1aae9294ae561",
+        "size": 46056
       },
       "recommended": true
     },
@@ -2129,7 +2091,7 @@
       },
       "version": "1.0.3",
       "author": {
-        "name": "Javis"
+        "name": "VectorAI Store"
       },
       "category": "lap-trinh",
       "category_label": {
@@ -2152,8 +2114,8 @@
       "icon": "packs/vectorai.cloudflare-deploy/assets/cloudflare-deploy.jpg",
       "download": {
         "url": "dist/vectorai-cloudflare-deploy-1.0.3.zip",
-        "sha256": "1490379b0c20d83deaba519aa571d4f20a60b088d5bee09004f0181f5aae4bd8",
-        "size": 17054
+        "sha256": "056059e67f8c180da8cbf8181a4dc87f67b79331fb031ac3e3da2c0bdede97d2",
+        "size": 17083
       }
     },
     {
@@ -2669,7 +2631,7 @@
       },
       "version": "1.0.5",
       "author": {
-        "name": "Javis"
+        "name": "VectorAI Store"
       },
       "category": "lap-trinh",
       "category_label": {
@@ -2689,8 +2651,8 @@
       "icon": "packs/vectorai.github/assets/github.png",
       "download": {
         "url": "dist/vectorai-github-1.0.5.zip",
-        "sha256": "020b645b5cae9f1d91dbbb00385df3bf6c90d398850587f9cabf17328c2b7454",
-        "size": 11179
+        "sha256": "0d59958226daabe0f548c990320032e6e0b60e430de899e9e4e3b092dabffcd6",
+        "size": 11218
       }
     },
     {
@@ -3134,7 +3096,7 @@
       },
       "version": "1.0.3",
       "author": {
-        "name": "Javis"
+        "name": "VectorAI Store"
       },
       "category": "website",
       "category_label": {
@@ -3154,8 +3116,8 @@
       "icon": "packs/vectorai.hostinger/assets/hostinger.png",
       "download": {
         "url": "dist/vectorai-hostinger-1.0.3.zip",
-        "sha256": "e97d918c9d010eecd1966af58c1c8aef807b7f33d6119f7fb1ed0f8dbacf80f8",
-        "size": 12612
+        "sha256": "de6059e68ef87a152194be8403ed0476c83d7bb175329a7ba8277c3acbf1652b",
+        "size": 12644
       }
     },
     {
@@ -3676,7 +3638,7 @@
       },
       "version": "1.0.0",
       "author": {
-        "name": "Javis"
+        "name": "VectorAI Store"
       },
       "category": "lap-trinh",
       "category_label": {
@@ -3696,8 +3658,8 @@
       "icon": "packs/vectorai.supabase/assets/supabase.png",
       "download": {
         "url": "dist/vectorai-supabase-1.0.0.zip",
-        "sha256": "482ea40aa9df6b1b534af70a02ada686da5c23511e581e699c62270f473f7864",
-        "size": 10209
+        "sha256": "e939b855569cd4c70cc35fcb5a70de50725227c5de38f873581320154d1f7881",
+        "size": 10242
       }
     },
     {

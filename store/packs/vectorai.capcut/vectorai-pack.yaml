@@ -4,7 +4,7 @@ id: vectorai.capcut
 version: 1.0.0
 name: {vi: "CapCut"}
 description: {vi: "Tạo ảnh và video bằng AI của CapCut từ mô tả chữ, tìm template CapCut theo ý tưởng, qua MCP chính chủ của CapCut. Đăng nhập CapCut 1 chạm - không cần tạo app hay dán key. Lưu ý: mỗi lần tạo tiêu credit CapCut của bạn, CapCut không phục vụ mạng đặt ở Mỹ, và chưa hỗ trợ tải file từ máy lên để dựng."}
-author: {name: Javis}
+author: {name: "VectorAI Store"}
 license: MIT
 homepage: "https://github.com/Oalphavn/vectorai-dist/tree/main/store"
 compat: {app: ">=0.55.27"}
