@@ -1,0 +1,22 @@
+format: vectorai-pack
+spec: 1
+id: vectorai.remotion
+version: 1.0.0
+name: {vi: "Remotion: làm video bằng code", en: "Remotion: videos from code"}
+description: {vi: "Dựng video bằng code React với Remotion. Gói này không chứa mã của Remotion: máy bạn tự tải từ npm sau khi bạn đọc và đồng ý giấy phép của họ (miễn phí cho cá nhân và công ty tới 3 nhân viên).",
+              en: "Make videos from React code with Remotion. This pack holds none of Remotion's code: your machine downloads it from npm after you accept its licence (free for individuals and companies up to 3 people)."}
+author: {name: "VectorAI Store"}
+license: MIT
+homepage: "https://github.com/Oalphavn/vectorai-dist/tree/main/store/packs/vectorai.remotion"
+compat: {app: ">=0.55.27"}
+license_gate:
+  id: remotion-license
+  name: {vi: "Giấy phép của Remotion", en: "Remotion licence"}
+  summary: {vi: "Remotion miễn phí cho cá nhân, công ty vì lợi nhuận có tối đa 3 nhân viên, tổ chức phi lợi nhuận và người đang dùng thử. Công ty lớn hơn phải mua Company License của Remotion. Gói này không chứa mã Remotion: máy bạn tự tải từ npm (bản 4.0.550) sau khi bạn đồng ý.",
+            en: "Remotion is free for individuals, for-profit companies with up to 3 employees, non-profits and people evaluating it. Larger companies must buy a Company License from Remotion. This pack holds no Remotion code: your machine downloads it from npm (version 4.0.550) after you accept."}
+  links:
+    - {label: {vi: "Bảng giá và điều kiện", en: "Pricing and terms"}, url: "https://www.remotion.dev/docs/license/pricing"}
+    - {label: {vi: "Văn bản giấy phép (LICENSE.md)", en: "Licence text (LICENSE.md)"}, url: "https://github.com/remotion-dev/remotion/blob/main/LICENSE.md"}
+provides:
+  connectors: [connectors/remotion.json]
+  skills: [remotion-video]

@@ -1,0 +1,63 @@
+{
+  "id": "gitnexus",
+  "name": "GitNexus",
+  "category": "Công cụ",
+  "description": "Bản đồ mã nguồn cho trợ lý: hỏi cấu trúc, ai gọi hàm nào, thay đổi này ảnh hưởng chỗ nào. CHỈ DÙNG PHI THƯƠNG MẠI (PolyForm Noncommercial). Máy bạn tự tải GitNexus từ npm sau khi bạn đồng ý giấy phép.",
+  "status": "beta",
+  "transport": "stdio",
+  "command": "npx",
+  "args": [
+    "-y",
+    "gitnexus@1.6.12",
+    "mcp"
+  ],
+  "requires": {
+    "node": ">=18"
+  },
+  "auth": {
+    "type": "apikey",
+    "fields": [],
+    "guide": "Không cần khoá hay tài khoản. Bấm Kết nối: VectorAI chạy thử GitNexus (bản 1.6.12, tải từ npm lần đầu) và chỉ báo sẵn sàng khi khởi động được thật.\n\nGitNexus chỉ được dùng cho mục đích phi thương mại (PolyForm Noncommercial 1.0.0). Dùng cho công việc kinh doanh là không được phép: doanh nghiệp hãy dùng tìm kiếm mã có sẵn trong VectorAI.\n\nSau khi kết nối, lập chỉ mục một kho code bằng lệnh `npx gitnexus@1.6.12 analyze` chạy trong thư mục kho đó.",
+    "guide_url": "https://github.com/abhigyanpatwari/GitNexus",
+    "steps": [
+      {
+        "text": "Đọc giấy phép và tick đồng ý ở màn hình cài. Chỉ dùng phi thương mại.",
+        "link": "https://polyformproject.org/licenses/noncommercial/1.0.0/",
+        "link_label": "PolyForm Noncommercial 1.0.0"
+      },
+      {
+        "text": "Bấm Kết nối. Lần đầu máy tải GitNexus nên chờ một lúc."
+      },
+      {
+        "text": "Trong thư mục kho code, chạy: npx gitnexus@1.6.12 analyze để lập chỉ mục. Sau đó trợ lý hỏi được bản đồ mã."
+      }
+    ]
+  },
+  "tool_meta": {
+    "read": [
+      "list_repos",
+      "query",
+      "context",
+      "detect_changes",
+      "check",
+      "impact",
+      "explain",
+      "pdg_query",
+      "route_map",
+      "tool_map",
+      "shape_check",
+      "api_impact",
+      "group_list",
+      "trace"
+    ],
+    "write": [
+      "cypher",
+      "group_sync"
+    ],
+    "danger": [
+      "rename"
+    ]
+  },
+  "default_perm": "readonly",
+  "risk": "Mức Chỉ đọc (mặc định) chỉ hỏi bản đồ mã đã lập: cấu trúc, ai gọi ai, ảnh hưởng của thay đổi. An toàn.\n\nMức Ghi nháp thêm truy vấn đồ thị tự do (cypher) và đồng bộ nhóm kho. Mức Toàn quyền thêm công cụ đổi tên (rename), SỬA TỆP mã nguồn trong kho đã lập chỉ mục.\n\nGiấy phép chỉ cho dùng phi thương mại, xem thẻ của gói này."
+}

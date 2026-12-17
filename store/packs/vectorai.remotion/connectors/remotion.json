@@ -1,0 +1,57 @@
+{
+  "id": "remotion",
+  "name": "Remotion",
+  "icon": "assets/remotion.png",
+  "category": "Sáng tạo",
+  "description": "Dựng video bằng code React với Remotion: liệt kê video trong dự án, dựng ra tệp mp4, xuất ảnh một khung hình. Máy bạn tự tải Remotion từ npm sau khi bạn đồng ý giấy phép của họ.",
+  "status": "beta",
+  "transport": "stdio",
+  "command": "npx",
+  "args": [
+    "-y",
+    "--package=https://www.vectorai.vn/dl/remotion/vectorai-remotion-mcp-1.0.0.tgz",
+    "vectorai-remotion-mcp"
+  ],
+  "requires": {
+    "node": ">=18"
+  },
+  "auth": {
+    "type": "apikey",
+    "fields": [],
+    "guide": "Không cần khoá hay tài khoản. Bấm Kết nối: VectorAI chạy thử Remotion (bản 4.0.550, tải từ npm lần đầu, mất vài chục giây) và chỉ báo sẵn sàng khi chạy được thật.\n\nRemotion có giấy phép riêng: miễn phí cho cá nhân, công ty vì lợi nhuận có tối đa 3 nhân viên, tổ chức phi lợi nhuận và người đang dùng thử; công ty lớn hơn phải mua Company License của Remotion.",
+    "guide_url": "https://www.remotion.dev/docs/license/pricing",
+    "steps": [
+      {
+        "text": "Đọc điều kiện giấy phép của Remotion rồi tick đồng ý ở màn hình cài.",
+        "link": "https://www.remotion.dev/docs/license/pricing",
+        "link_label": "Giấy phép Remotion"
+      },
+      {
+        "text": "Bấm Kết nối. Lần đầu máy tải Remotion nên chờ khoảng một phút."
+      },
+      {
+        "text": "Nhờ trợ lý tạo dự án và dựng video. Dựng video cần Chrome, Remotion tự tải khi dùng lần đầu."
+      }
+    ]
+  },
+  "validate": {
+    "tool": "remotion_check",
+    "args": {},
+    "label_paths": [
+      "cli"
+    ]
+  },
+  "tool_meta": {
+    "read": [
+      "remotion_check",
+      "remotion_compositions"
+    ],
+    "write": [
+      "remotion_render",
+      "remotion_still"
+    ],
+    "danger": []
+  },
+  "default_perm": "readonly",
+  "risk": "Mức Chỉ đọc (mặc định) chỉ kiểm tra Remotion chạy được và liệt kê video trong dự án.\n\nMức Ghi nháp cho phép VectorAI DỰNG video và ảnh thành tệp mới trong thư mục dự án (ví dụ out/video.mp4). Việc dựng tốn CPU và có thể chạy lâu; đường dẫn đầu ra chỉ được nằm trong thư mục dự án.\n\nRemotion có giấy phép riêng, xem thẻ của gói này."
+}

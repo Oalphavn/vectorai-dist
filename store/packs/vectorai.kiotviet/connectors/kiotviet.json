@@ -1,0 +1,91 @@
+{
+  "id": "kiotviet",
+  "name": "KiotViet",
+  "icon": "assets/kiotviet.png",
+  "category": "Bán hàng",
+  "description": "Hàng hoá, tồn kho, khách hàng, đơn đặt hàng, hoá đơn và doanh thu từ KiotViet. Lấy Client ID và Client Secret trong phần Thiết lập cửa hàng, dán vào là xong.",
+  "status": "beta",
+  "transport": "stdio",
+  "command": "npx",
+  "args": [
+    "-y",
+    "--package=https://www.vectorai.vn/dl/kiotviet/vectorai-kiotviet-mcp-1.0.0.tgz",
+    "vectorai-kiotviet-mcp"
+  ],
+  "requires": {
+    "node": ">=18"
+  },
+  "auth": {
+    "type": "apikey",
+    "fields": [
+      {
+        "key": "retailer",
+        "label": "Tên gian hàng (Retailer)",
+        "placeholder": "Ví dụ: tencuahang (phần trước .kiotviet.vn)",
+        "env": "KIOTVIET_RETAILER"
+      },
+      {
+        "key": "client_id",
+        "label": "Client ID",
+        "placeholder": "Dán Client ID...",
+        "env": "KIOTVIET_CLIENT_ID"
+      },
+      {
+        "key": "client_secret",
+        "label": "Client Secret",
+        "placeholder": "Dán Client Secret...",
+        "env": "KIOTVIET_CLIENT_SECRET"
+      }
+    ],
+    "guide": "Làm 1 lần trong KiotViet:\n1. Đăng nhập KiotViet bằng tài khoản quản trị, vào Thiết lập cửa hàng > Thiết lập kết nối API.\n2. Bật kết nối, copy Client ID và Client Secret.\n3. Tên gian hàng (Retailer) là phần đứng trước .kiotviet.vn trong địa chỉ cửa hàng.\n4. Dán 3 ô dưới rồi bấm Kết nối.\n\nSecret thấy mọi dữ liệu bán hàng của cửa hàng. Lộ thì vào đúng chỗ đó cấp lại.",
+    "guide_url": "https://www.kiotviet.vn/huong-dan-su-dung-public-api-retail/",
+    "steps": [
+      {
+        "text": "Đăng nhập KiotViet bằng tài khoản quản trị, vào Thiết lập cửa hàng > Thiết lập kết nối API.",
+        "link": "https://www.kiotviet.vn/huong-dan-su-dung-public-api-retail/",
+        "link_label": "Hướng dẫn của KiotViet"
+      },
+      {
+        "text": "Bật kết nối API, copy Client ID và Client Secret."
+      },
+      {
+        "text": "Tên gian hàng (Retailer) là phần đứng trước .kiotviet.vn trong địa chỉ cửa hàng của bạn."
+      },
+      {
+        "text": "Dán cả 3 ô dưới rồi bấm Kết nối. VectorAI gọi thử thật, thấy tên chi nhánh là xong; sai thì báo rõ ô nào sai."
+      }
+    ]
+  },
+  "validate": {
+    "tool": "kiotviet_branches_list",
+    "args": {},
+    "label_paths": [
+      "data.0.branchName",
+      "data.0.name"
+    ]
+  },
+  "tool_meta": {
+    "read": [
+      "kiotviet_branches_list",
+      "kiotviet_categories_list",
+      "kiotviet_products_list",
+      "kiotviet_product_get",
+      "kiotviet_stock_list",
+      "kiotviet_customers_list",
+      "kiotviet_customer_get",
+      "kiotviet_customer_groups_list",
+      "kiotviet_orders_list",
+      "kiotviet_order_get",
+      "kiotviet_invoices_list",
+      "kiotviet_invoice_get",
+      "kiotviet_revenue_summary"
+    ],
+    "write": [
+      "kiotviet_customer_create",
+      "kiotviet_customer_update"
+    ],
+    "danger": []
+  },
+  "default_perm": "readonly",
+  "risk": "Mức Chỉ đọc (mặc định) chỉ xem hàng hoá, tồn kho, khách hàng, đơn đặt hàng, hoá đơn và doanh thu. An toàn.\n\nMức Ghi nháp cho phép VectorAI TẠO khách hàng mới và SỬA thông tin khách hàng thật trong KiotViet. Chưa có thao tác nào xoá hay sửa đơn, hoá đơn, giá hay tồn kho.\n\nMột lượt xem doanh thu đọc nhiều trang hoá đơn; KiotViet cho 5000 lượt đọc mỗi giờ, VectorAI tự giữ dưới mức đó và báo rõ khi phải dừng."
+}

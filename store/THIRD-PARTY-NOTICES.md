@@ -8,13 +8,13 @@ The machine-readable form of this page is `notices.json`.
 Logos and product names in the packs (`assets/`, connector cards) are trademarks of their owners, used only to
 name the service a pack connects to. No pack license covers them.
 
-Packs: 372. Sections below are grouped by where the content comes from; each distinct license text
+Packs: 376. Sections below are grouped by where the content comes from; each distinct license text
 appears once at the end of its section.
 
 ## VectorAI Store
 
 - License: MIT
-- Copyright: Copyright (c) 2026 Javis
+- Copyright: Copyright (c) 2026 Javis; Copyright (c) 2026 VectorAI
 
 | Pack | Version |
 |---|---|
@@ -29,19 +29,23 @@ appears once at the end of its section.
 | `vectorai.facebook-monitor` | 1.1.0 |
 | `vectorai.gate` | 2.3.0 |
 | `vectorai.github` | 1.0.5 |
+| `vectorai.gitnexus` | 1.0.0 |
 | `vectorai.google-flow` | 1.0.0 |
 | `vectorai.google-merchant-center` | 1.0.0 |
 | `vectorai.google-tag-manager` | 1.0.0 |
 | `vectorai.haravan` | 1.0.2 |
 | `vectorai.higgsfield` | 1.0.0 |
 | `vectorai.hostinger` | 1.0.3 |
+| `vectorai.kiotviet` | 1.0.0 |
 | `vectorai.lark` | 1.0.1 |
 | `vectorai.meta-ads-graph` | 1.0.1 |
 | `vectorai.mineflow` | 1.0.1 |
 | `vectorai.n8n` | 1.0.2 |
+| `vectorai.nhanh` | 1.0.0 |
 | `vectorai.pancake-chat` | 1.3.1 |
 | `vectorai.pancake-pos` | 1.0.0 |
 | `vectorai.pricing` | 1.1.0 |
+| `vectorai.remotion` | 1.0.0 |
 | `vectorai.research-assistants` | 1.1.0 |
 | `vectorai.resend` | 1.0.0 |
 | `vectorai.sapo` | 1.0.1 |
@@ -62,7 +66,11 @@ appears once at the end of its section.
 
 Notes:
 
+- `vectorai.gitnexus`: GitNexus itself is not in this pack: the connector runs the gitnexus package that the user's machine downloads from npm at version 1.6.12, under the PolyForm Noncommercial License 1.0.0 (non-commercial use only), which the user accepts before the pack installs.
 - `vectorai.haravan`: The Haravan server the connector downloads when it is turned on (vectorai-haravan-mcp, the haravan-mcp project) is under the Apache License 2.0. Its license text travels inside the downloaded package; VectorAI changed only the package name, the command and the license field of its package.json.
+- `vectorai.kiotviet`: The KiotViet server the connector downloads when it is turned on (vectorai-kiotviet-mcp) is VectorAI's own code under the MIT licence, written from KiotViet's public API documentation. KiotViet and its logo are trademarks of their owner.
+- `vectorai.nhanh`: The Nhanh server the connector downloads when it is turned on (vectorai-nhanh-mcp) is VectorAI's own code under the MIT licence, written from Nhanh's Open API documentation. Nhanh and its logo are trademarks of their owner.
+- `vectorai.remotion`: Remotion itself is not in this pack: the connector (vectorai-remotion-mcp, VectorAI's own MIT code) runs the Remotion command line that the user's machine downloads from npm at version 4.0.550, under Remotion's own licence (https://github.com/remotion-dev/remotion/blob/main/LICENSE.md), which the user accepts before the pack installs. Remotion and its logo are trademarks of their owner.
 - `vectorai.sapo`: The Sapo server is the npm package sapo-omni-mcp, published on npm by the author of the Sapo connector. VectorAI pins 0.2.1, reviewed on 2026-12-12 (npm tarball sha256 f6d2fc763d630a2f2bbb023954b0bb923d24c4993f74792eafb50bf5f3c4abb1): it sends the store credentials only to the shop's own Sapo address. A later release reaches users only after VectorAI reviews it and moves the pin.
 
 Changed by VectorAI beyond the rename (each listed in the pack's `docs/NGUON-VECTORAI.md`):
@@ -116,6 +124,34 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR
 COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR
 OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+```
+
+</details>
+
+<details><summary>License text <code>8d581c17ede7</code></summary>
+
+```
+MIT License
+
+Copyright (c) 2026 VectorAI
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
 ```
 
 </details>
@@ -4533,6 +4569,7 @@ downloads or calls when the connection is turned on, under that project's own li
 
 - `vectorai.capcut`: `https://www.capcut.com/api/external_mcp`
 - `vectorai.github`: `https://api.githubcopilot.com/mcp/x/all`
+- `vectorai.gitnexus`: `npx -y gitnexus@1.6.12 mcp`
 - `vectorai.google-flow`: `npx -y --package=https://www.vectorai.vn/dl/google-flow/vectorai-google-flow-1.0.0.tgz vectorai-google-flow` (released file sha256 `af76bb8819d94aac8ab913acfbf1ad539d36efb8a5cc62c44270ebe0b6335d6f`)
 - `vectorai.google-merchant-center`: `https://merchantapi.googleapis.com/mcp`
 - `vectorai.google-tag-manager`: `npx -y google-tag-manager-mcp-server@6.0.1`
@@ -4540,11 +4577,14 @@ downloads or calls when the connection is turned on, under that project's own li
 - `vectorai.higgsfield`: `https://mcp.higgsfield.ai/mcp`
 - `vectorai.hostinger`: `npx -y hostinger-api-mcp@7.3.0`
 - `vectorai.kakaotalk`: `uvx --with mcp~=1.3 --from https://github.com/kronenz/kakaotalk-mcp/archive/7b41dd9da473e7a9e2f4b07ec27bdf3289fcc5fb.zip kakaotalk-mcp`
+- `vectorai.kiotviet`: `npx -y --package=https://www.vectorai.vn/dl/kiotviet/vectorai-kiotviet-mcp-1.0.0.tgz vectorai-kiotviet-mcp` (released file sha256 `f039ac2415466e741be965e15b9b2177915b8ee14e554ad3b426ea27b0db2893`)
 - `vectorai.lark`: `npx -y @larksuiteoapi/lark-mcp@0.5.1 mcp -d https://open.larksuite.com`
 - `vectorai.mineflow`: `https://mcp.mineflow.dev/mcp`
+- `vectorai.nhanh`: `npx -y --package=https://www.vectorai.vn/dl/nhanh/vectorai-nhanh-mcp-1.0.0.tgz vectorai-nhanh-mcp` (released file sha256 `22326adfd04f281b42162afd6aec03028f39d543af2edeee10a5978162c7e883`)
 - `vectorai.pancake-chat`: `npx -y --package=https://www.vectorai.vn/dl/pancake-chat/vectorai-pancake-chat-mcp-1.1.0.tgz pancake-chat-mcp` (released file sha256 `192c185797b8f19abca8038c90b684c51b7e3bdf91fc77ee1dd0ef49b79930fe`)
 - `vectorai.pancake-pos`: `https://mcp-pos.pancake.biz/mcp`
 - `vectorai.playwright`: `npx -y @playwright/mcp@0.0.87`
+- `vectorai.remotion`: `npx -y --package=https://www.vectorai.vn/dl/remotion/vectorai-remotion-mcp-1.0.0.tgz vectorai-remotion-mcp` (released file sha256 `c31ab99fd1ca87478edd813a136ef8603653379d9a2db50aaa32e64455f699b3`)
 - `vectorai.resend`: `https://mcp.resend.com/mcp`
 - `vectorai.sapo`: `npx -y sapo-omni-mcp@0.2.1`
 - `vectorai.scrapling`: `uvx --from scrapling[ai]==0.5.3 scrapling mcp`

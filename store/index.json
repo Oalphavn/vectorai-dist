@@ -37,8 +37,8 @@
       ],
       "download": {
         "url": "dist/vectorai-crm-1.1.1.zip",
-        "sha256": "2dfc9792725ea4687e55344dca721c2976825c4fa48093de8ceebed3a8e93666",
-        "size": 15084
+        "sha256": "228185739d3da7781483c123d1dcecc61fd996e049e9985d9144094fb6ebea1f",
+        "size": 14975
       },
       "icon": "packs/vectorai.crm/assets/crm.png",
       "license": "MIT",
@@ -119,8 +119,8 @@
       },
       "download": {
         "url": "dist/vectorai-whatsapp-1.1.2.zip",
-        "sha256": "bdef0c2ef60f39ee82f2e2284cb22b3c0307ec39a19e34b36349413c8f794ae5",
-        "size": 37942
+        "sha256": "b2f417e8128769e0f1ee09a3dbc3c074e72b8ddfb0d9e88fb6253603e69a2529",
+        "size": 37913
       },
       "icon": "packs/vectorai.whatsapp/assets/whatsapp.png",
       "license": "MIT",
@@ -2656,6 +2656,45 @@
       }
     },
     {
+      "id": "vectorai.gitnexus",
+      "kind": "connector",
+      "name": {
+        "vi": "GitNexus: bản đồ mã nguồn",
+        "en": "GitNexus: code map"
+      },
+      "description": {
+        "vi": "Lập bản đồ mã nguồn một kho code để trợ lý hiểu cấu trúc và ảnh hưởng của thay đổi. CHỈ DÙNG PHI THƯƠNG MẠI (PolyForm Noncommercial). Doanh nghiệp dùng tìm kiếm mã có sẵn của VectorAI. Máy bạn tự tải từ npm.",
+        "en": "Maps a code repository so the assistant understands its structure and what a change affects. NON-COMMERCIAL USE ONLY (PolyForm Noncommercial). Businesses use VectorAI's built-in code search. Your machine downloads it from npm."
+      },
+      "version": "1.0.0",
+      "author": {
+        "name": "VectorAI Store"
+      },
+      "category": "lap-trinh",
+      "category_label": {
+        "vi": "Lập trình",
+        "en": "Development"
+      },
+      "homepage": "https://github.com/Oalphavn/vectorai-dist/tree/main/store/packs/vectorai.gitnexus",
+      "provides": {
+        "connectors": [
+          "gitnexus"
+        ],
+        "skills": [
+          "gitnexus-code-map"
+        ]
+      },
+      "license": "MIT",
+      "tier": "code",
+      "verified": true,
+      "updated": "2026-12-17",
+      "download": {
+        "url": "dist/vectorai-gitnexus-1.0.0.zip",
+        "sha256": "7babbb4a2b56d22aedb4912b332e6856fb4593d16007c7c0a88558c3123b1a54",
+        "size": 4917
+      }
+    },
+    {
       "id": "vectorai.google-flow",
       "kind": "connector",
       "name": {
@@ -3287,6 +3326,43 @@
       }
     },
     {
+      "id": "vectorai.kiotviet",
+      "kind": "connector",
+      "name": {
+        "vi": "KiotViet",
+        "en": "KiotViet"
+      },
+      "description": {
+        "vi": "Hàng hoá, tồn kho, khách hàng, đơn đặt hàng, hoá đơn và doanh thu từ KiotViet. Lấy Client ID và Client Secret trong phần Thiết lập cửa hàng, dán vào là xong.",
+        "en": "Products, stock, customers, orders, invoices and revenue from KiotViet. Take the Client ID and Client Secret from the store settings and paste them in."
+      },
+      "version": "1.0.0",
+      "author": {
+        "name": "VectorAI Store"
+      },
+      "category": "ban-hang",
+      "category_label": {
+        "vi": "Bán hàng",
+        "en": "Sales"
+      },
+      "homepage": "https://github.com/Oalphavn/vectorai-dist/tree/main/store/packs/vectorai.kiotviet",
+      "provides": {
+        "connectors": [
+          "kiotviet"
+        ]
+      },
+      "license": "MIT",
+      "tier": "code",
+      "verified": true,
+      "updated": "2026-12-17",
+      "icon": "packs/vectorai.kiotviet/assets/kiotviet.png",
+      "download": {
+        "url": "dist/vectorai-kiotviet-1.0.0.zip",
+        "sha256": "90a123b401320f12ee2dad2afa2832b31d831fbb5de135a75f2131a70af1f958",
+        "size": 42139
+      }
+    },
+    {
       "id": "vectorai.lemo-opuscar",
       "kind": "skill",
       "name": {
@@ -3493,6 +3569,43 @@
       }
     },
     {
+      "id": "vectorai.nhanh",
+      "kind": "connector",
+      "name": {
+        "vi": "Nhanh.vn",
+        "en": "Nhanh.vn"
+      },
+      "description": {
+        "vi": "Kho, sản phẩm, tồn kho, khách hàng và đơn hàng từ Nhanh.vn. Tạo một ứng dụng trên Nhanh, dán App ID, Business ID và Access Token là xong.",
+        "en": "Depots, products, stock, customers and orders from Nhanh.vn. Create an app on Nhanh and paste its App ID, Business ID and Access Token."
+      },
+      "version": "1.0.0",
+      "author": {
+        "name": "VectorAI Store"
+      },
+      "category": "ban-hang",
+      "category_label": {
+        "vi": "Bán hàng",
+        "en": "Sales"
+      },
+      "homepage": "https://github.com/Oalphavn/vectorai-dist/tree/main/store/packs/vectorai.nhanh",
+      "provides": {
+        "connectors": [
+          "nhanh"
+        ]
+      },
+      "license": "MIT",
+      "tier": "code",
+      "verified": true,
+      "updated": "2026-12-17",
+      "icon": "packs/vectorai.nhanh/assets/nhanh.png",
+      "download": {
+        "url": "dist/vectorai-nhanh-1.0.0.zip",
+        "sha256": "1702b84e5ed608a0aca94708dcc75cd5e0eac93b200b37bf5261c34c5e531242",
+        "size": 6649
+      }
+    },
+    {
       "id": "vectorai.pancake-chat",
       "kind": "connector",
       "name": {
@@ -3658,6 +3771,46 @@
         "url": "dist/vectorai-rea-1.0.10.zip",
         "sha256": "512bd98e5af078ba46ea7c97df03c8b0a11bcb23fac2c833ed4a5ac6b4e2a394",
         "size": 77236
+      }
+    },
+    {
+      "id": "vectorai.remotion",
+      "kind": "connector",
+      "name": {
+        "vi": "Remotion: làm video bằng code",
+        "en": "Remotion: videos from code"
+      },
+      "description": {
+        "vi": "Dựng video bằng code React với Remotion. Cần bạn đọc và đồng ý giấy phép của Remotion khi cài: miễn phí cho cá nhân và công ty tới 3 nhân viên, công ty lớn hơn phải mua giấy phép. Máy bạn tự tải Remotion từ npm.",
+        "en": "Make videos from React code with Remotion. You read and accept Remotion's licence when you install: free for individuals and companies up to 3 people, larger companies must buy a licence. Your machine downloads Remotion from npm."
+      },
+      "version": "1.0.0",
+      "author": {
+        "name": "VectorAI Store"
+      },
+      "category": "sang-tao",
+      "category_label": {
+        "vi": "Sáng tạo",
+        "en": "Creative"
+      },
+      "homepage": "https://github.com/Oalphavn/vectorai-dist/tree/main/store/packs/vectorai.remotion",
+      "provides": {
+        "connectors": [
+          "remotion"
+        ],
+        "skills": [
+          "remotion-video"
+        ]
+      },
+      "license": "MIT",
+      "tier": "code",
+      "verified": true,
+      "updated": "2026-12-17",
+      "icon": "packs/vectorai.remotion/assets/remotion.png",
+      "download": {
+        "url": "dist/vectorai-remotion-1.0.0.zip",
+        "sha256": "738070cc69a1f2d196e6b44a122525315da575bcc41b2d58e39d307270e28a15",
+        "size": 6511
       }
     },
     {

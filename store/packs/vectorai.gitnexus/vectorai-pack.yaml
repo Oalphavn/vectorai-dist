@@ -1,0 +1,22 @@
+format: vectorai-pack
+spec: 1
+id: vectorai.gitnexus
+version: 1.0.0
+name: {vi: "GitNexus: bản đồ mã nguồn", en: "GitNexus: code map"}
+description: {vi: "Lập bản đồ mã nguồn của một kho code để trợ lý hiểu cấu trúc, tìm ảnh hưởng của thay đổi. CHỈ DÙNG PHI THƯƠNG MẠI (PolyForm Noncommercial). Doanh nghiệp dùng tìm kiếm mã có sẵn của VectorAI.",
+              en: "Maps a code repository so the assistant understands its structure and what a change affects. NON-COMMERCIAL USE ONLY (PolyForm Noncommercial). Businesses use VectorAI's built-in code search."}
+author: {name: "VectorAI Store"}
+license: MIT
+homepage: "https://github.com/Oalphavn/vectorai-dist/tree/main/store/packs/vectorai.gitnexus"
+compat: {app: ">=0.55.27"}
+license_gate:
+  id: polyform-noncommercial-1.0.0
+  name: {vi: "GitNexus chỉ dùng phi thương mại", en: "GitNexus is non-commercial only"}
+  summary: {vi: "GitNexus theo giấy phép PolyForm Noncommercial 1.0.0: chỉ được dùng cho mục đích phi thương mại (cá nhân, học tập, nghiên cứu, tổ chức phi lợi nhuận). Dùng trong công việc kinh doanh là không được phép. Doanh nghiệp hãy dùng tìm kiếm mã có sẵn trong VectorAI. Gói này không chứa mã GitNexus: máy bạn tự tải từ npm (bản 1.6.12) sau khi bạn đồng ý.",
+            en: "GitNexus is under the PolyForm Noncommercial 1.0.0 licence: use is allowed only for non-commercial purposes (personal, study, research, non-profits). Use in a business is not allowed. Businesses should use VectorAI's built-in code search. This pack holds no GitNexus code: your machine downloads it from npm (version 1.6.12) after you accept."}
+  links:
+    - {label: {vi: "Văn bản giấy phép PolyForm Noncommercial 1.0.0", en: "PolyForm Noncommercial 1.0.0 text"}, url: "https://polyformproject.org/licenses/noncommercial/1.0.0/"}
+    - {label: {vi: "Trang của GitNexus", en: "GitNexus page"}, url: "https://github.com/abhigyanpatwari/GitNexus"}
+provides:
+  connectors: [connectors/gitnexus.json]
+  skills: [gitnexus-code-map]

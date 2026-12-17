@@ -1,0 +1,82 @@
+{
+  "id": "nhanh",
+  "name": "Nhanh.vn",
+  "icon": "assets/nhanh.png",
+  "category": "Bán hàng",
+  "description": "Kho, sản phẩm, tồn kho, khách hàng và đơn hàng từ Nhanh.vn. Tạo một ứng dụng trên Nhanh, dán App ID, Business ID và Access Token là xong.",
+  "status": "beta",
+  "transport": "stdio",
+  "command": "npx",
+  "args": [
+    "-y",
+    "--package=https://www.vectorai.vn/dl/nhanh/vectorai-nhanh-mcp-1.0.0.tgz",
+    "vectorai-nhanh-mcp"
+  ],
+  "requires": {
+    "node": ">=18"
+  },
+  "auth": {
+    "type": "apikey",
+    "fields": [
+      {
+        "key": "app_id",
+        "label": "App ID",
+        "placeholder": "Dán App ID...",
+        "env": "NHANH_APP_ID"
+      },
+      {
+        "key": "business_id",
+        "label": "Business ID",
+        "placeholder": "Dán Business ID...",
+        "env": "NHANH_BUSINESS_ID"
+      },
+      {
+        "key": "access_token",
+        "label": "Access Token",
+        "placeholder": "Dán Access Token...",
+        "env": "NHANH_ACCESS_TOKEN"
+      }
+    ],
+    "guide": "Làm 1 lần trên Nhanh:\n1. Vào trang dành cho nhà phát triển của Nhanh, tạo một ứng dụng cho doanh nghiệp của bạn và chọn quyền. Chỉ xem số liệu thì chỉ chọn quyền xem.\n2. Cấp quyền cho ứng dụng trong tài khoản Nhanh của bạn, lấy Access Token.\n3. App ID là mã của ứng dụng, Business ID là mã doanh nghiệp.\n4. Dán 3 ô dưới rồi bấm Kết nối.\n\nQuyền chọn trên Nhanh là hàng rào thứ hai: chỉ chọn quyền xem thì dù VectorAI ở mức nào cũng không sửa được gì. Token lộ thì thu hồi và cấp lại.",
+    "guide_url": "https://developers.nhanh.group/pos/",
+    "steps": [
+      {
+        "text": "Vào trang nhà phát triển của Nhanh, tạo một ứng dụng và chọn quyền (chỉ xem số liệu thì chọn quyền xem).",
+        "link": "https://developers.nhanh.group/pos/",
+        "link_label": "Tài liệu Nhanh Open API"
+      },
+      {
+        "text": "Cấp quyền cho ứng dụng trong tài khoản Nhanh của bạn rồi lấy Access Token."
+      },
+      {
+        "text": "Ghi lại App ID (mã ứng dụng) và Business ID (mã doanh nghiệp)."
+      },
+      {
+        "text": "Dán cả 3 ô dưới rồi bấm Kết nối. VectorAI gọi thử thật, thấy tên kho là xong; sai thì báo rõ ô nào sai."
+      }
+    ]
+  },
+  "validate": {
+    "tool": "nhanh_depots_list",
+    "args": {},
+    "label_paths": [
+      "data.0.name"
+    ]
+  },
+  "tool_meta": {
+    "read": [
+      "nhanh_depots_list",
+      "nhanh_products_list",
+      "nhanh_stock_list",
+      "nhanh_customers_list",
+      "nhanh_orders_list",
+      "nhanh_orders_summary"
+    ],
+    "write": [
+      "nhanh_customer_add"
+    ],
+    "danger": []
+  },
+  "default_perm": "readonly",
+  "risk": "Mức Chỉ đọc (mặc định) chỉ xem kho, sản phẩm, tồn kho, khách hàng và đơn hàng. An toàn.\n\nMức Ghi nháp cho phép VectorAI THÊM khách hàng mới vào Nhanh. Chưa có thao tác nào xoá hay sửa đơn hàng, giá hay tồn kho.\n\nNhanh cho 150 lượt gọi mỗi 30 giây; VectorAI tự giữ dưới mức đó và chờ khi Nhanh báo tạm khoá."
+}

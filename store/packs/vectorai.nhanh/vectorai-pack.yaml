@@ -1,0 +1,13 @@
+format: vectorai-pack
+spec: 1
+id: vectorai.nhanh
+version: 1.0.0
+name: {vi: "Nhanh.vn", en: "Nhanh.vn"}
+description: {vi: "Kho, sản phẩm, tồn kho, khách hàng và đơn hàng từ Nhanh.vn. Tạo một ứng dụng trên Nhanh, dán App ID, Business ID và Access Token là xong.",
+              en: "Depots, products, stock, customers and orders from Nhanh.vn. Create an app on Nhanh and paste its App ID, Business ID and Access Token."}
+author: {name: "VectorAI Store"}
+license: MIT
+homepage: "https://github.com/Oalphavn/vectorai-dist/tree/main/store/packs/vectorai.nhanh"
+compat: {app: ">=0.55.27"}
+provides:
+  connectors: [connectors/nhanh.json]

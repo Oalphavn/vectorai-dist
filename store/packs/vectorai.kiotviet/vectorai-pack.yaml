@@ -1,0 +1,13 @@
+format: vectorai-pack
+spec: 1
+id: vectorai.kiotviet
+version: 1.0.0
+name: {vi: "KiotViet", en: "KiotViet"}
+description: {vi: "Hàng hoá, tồn kho, khách hàng, đơn đặt hàng, hoá đơn và doanh thu từ KiotViet. Lấy Client ID và Client Secret trong phần Thiết lập cửa hàng, dán vào là xong.",
+              en: "Products, stock, customers, orders, invoices and revenue from KiotViet. Take the Client ID and Client Secret from the store settings and paste them in."}
+author: {name: "VectorAI Store"}
+license: MIT
+homepage: "https://github.com/Oalphavn/vectorai-dist/tree/main/store/packs/vectorai.kiotviet"
+compat: {app: ">=0.55.27"}
+provides:
+  connectors: [connectors/kiotviet.json]
