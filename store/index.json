@@ -2656,6 +2656,80 @@
       }
     },
     {
+      "id": "vectorai.google-flow",
+      "kind": "connector",
+      "name": {
+        "vi": "Google Flow",
+        "en": "Google Flow"
+      },
+      "description": {
+        "vi": "KHÔNG chính thức: Google không có API cho Flow, nên gói mượn phiên đăng nhập trình duyệt của bạn bằng cookie. Cookie như chìa khoá tài khoản Google, dùng có thể vi phạm điều khoản Google và làm tài khoản bị khoá. Nên dùng tài khoản phụ. Quản lý dự án, xem và tải video, ảnh trên Flow.",
+        "en": "UNOFFICIAL: Google has no API for Flow, so this borrows your browser sign-in through cookies. Cookies are a key to your Google account; using them may breach Google's terms and get the account locked. Use a spare account. Manage Flow projects, view and download videos and images."
+      },
+      "version": "1.0.0",
+      "author": {
+        "name": "VectorAI Store"
+      },
+      "category": "sang-tao",
+      "category_label": {
+        "vi": "Sáng tạo",
+        "en": "Creative"
+      },
+      "homepage": "https://github.com/Oalphavn/vectorai-dist/blob/main/store/huong-dan/google-flow.md",
+      "provides": {
+        "connectors": [
+          "google-flow"
+        ]
+      },
+      "license": "MIT",
+      "tier": "code",
+      "verified": false,
+      "updated": "2026-12-03",
+      "icon": "packs/vectorai.google-flow/assets/google-flow.png",
+      "download": {
+        "url": "dist/vectorai-google-flow-1.0.0.zip",
+        "sha256": "4af35c777396d75e9c9f48a920b7e335b58f6ec62c38378513beddc47b56872c",
+        "size": 6894
+      }
+    },
+    {
+      "id": "vectorai.haravan",
+      "kind": "connector",
+      "name": {
+        "vi": "Haravan",
+        "en": "Haravan"
+      },
+      "description": {
+        "vi": "Đơn hàng, sản phẩm, khách hàng, tồn kho và báo cáo doanh thu từ Haravan. Tạo một ứng dụng riêng trong Haravan, dán Access Token là xong.",
+        "en": "Orders, products, customers, stock and revenue reports from Haravan. Create a private app in Haravan and paste its Access Token."
+      },
+      "version": "1.0.2",
+      "author": {
+        "name": "VectorAI Store"
+      },
+      "category": "ban-hang",
+      "category_label": {
+        "vi": "Bán hàng",
+        "en": "Sales"
+      },
+      "homepage": "https://github.com/Oalphavn/vectorai-dist/tree/main/store/packs/vectorai.haravan",
+      "provides": {
+        "connectors": [
+          "haravan"
+        ]
+      },
+      "license": "MIT",
+      "tier": "code",
+      "verified": true,
+      "updated": "2026-12-01",
+      "icon": "packs/vectorai.haravan/assets/haravan.png",
+      "download": {
+        "url": "dist/vectorai-haravan-1.0.2.zip",
+        "sha256": "c7f9c2cfb02ecc161935995bd3a17b72cf53a51492f20c1c1d357247ee77d6bf",
+        "size": 25560
+      }
+    },
+    {
       "id": "vectorai.hermes-ai-agents",
       "kind": "skill",
       "name": {
@@ -3416,6 +3490,49 @@
         "url": "dist/vectorai-mattpocock-1.0.2.zip",
         "sha256": "7deb4567a6b4686cf8024da0c06c9fde481732a1e816a60c834e49c42babf580",
         "size": 114335
+      }
+    },
+    {
+      "id": "vectorai.pancake-chat",
+      "kind": "connector",
+      "name": {
+        "vi": "Pancake hội thoại",
+        "en": "Pancake chat"
+      },
+      "description": {
+        "vi": "Hộp thư fanpage trên Pancake (pages.fm): đọc hội thoại, tin nhắn, bình luận, khách hàng, thẻ và thống kê nhân viên; gắn thẻ, phân công, ghi chú, trả lời khách bằng chữ hoặc ảnh. Chỉ dùng API công khai chính thức của Pancake, mỗi page một kết nối.",
+        "en": "Pancake (pages.fm) page inbox: read conversations, messages, comments, customers, tags and staff stats; tag, assign, add notes and reply with text or images. Uses only Pancake's official public API, one connection per page."
+      },
+      "version": "1.3.1",
+      "author": {
+        "name": "VectorAI Store"
+      },
+      "category": "nhan-tin",
+      "category_label": {
+        "vi": "Nhắn tin",
+        "en": "Messaging"
+      },
+      "homepage": "https://github.com/Oalphavn/vectorai-dist/blob/main/store/huong-dan/pancake-inbox.md",
+      "provides": {
+        "connectors": [
+          "pancake-chat"
+        ],
+        "channels": [
+          "pancake"
+        ],
+        "plugins": [
+          "pancake-inbox"
+        ]
+      },
+      "license": "MIT",
+      "tier": "code",
+      "verified": true,
+      "updated": "2026-12-15",
+      "icon": "packs/vectorai.pancake-chat/assets/pancake-chat.png",
+      "download": {
+        "url": "dist/vectorai-pancake-chat-1.3.1.zip",
+        "sha256": "04246030190c36976e122e6e83ddad9db18048d85532baac04a48818e0fe9b8a",
+        "size": 56692
       }
     },
     {

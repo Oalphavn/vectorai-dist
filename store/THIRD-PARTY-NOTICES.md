@@ -8,7 +8,7 @@ The machine-readable form of this page is `notices.json`.
 Logos and product names in the packs (`assets/`, connector cards) are trademarks of their owners, used only to
 name the service a pack connects to. No pack license covers them.
 
-Packs: 369. Sections below are grouped by where the content comes from; each distinct license text
+Packs: 372. Sections below are grouped by where the content comes from; each distinct license text
 appears once at the end of its section.
 
 ## VectorAI Store
@@ -29,14 +29,17 @@ appears once at the end of its section.
 | `vectorai.facebook-monitor` | 1.1.0 |
 | `vectorai.gate` | 2.3.0 |
 | `vectorai.github` | 1.0.5 |
+| `vectorai.google-flow` | 1.0.0 |
 | `vectorai.google-merchant-center` | 1.0.0 |
 | `vectorai.google-tag-manager` | 1.0.0 |
+| `vectorai.haravan` | 1.0.2 |
 | `vectorai.higgsfield` | 1.0.0 |
 | `vectorai.hostinger` | 1.0.3 |
 | `vectorai.lark` | 1.0.1 |
 | `vectorai.meta-ads-graph` | 1.0.1 |
 | `vectorai.mineflow` | 1.0.1 |
 | `vectorai.n8n` | 1.0.2 |
+| `vectorai.pancake-chat` | 1.3.1 |
 | `vectorai.pancake-pos` | 1.0.0 |
 | `vectorai.pricing` | 1.1.0 |
 | `vectorai.research-assistants` | 1.1.0 |
@@ -59,6 +62,7 @@ appears once at the end of its section.
 
 Notes:
 
+- `vectorai.haravan`: The Haravan server the connector downloads when it is turned on (vectorai-haravan-mcp, the haravan-mcp project) is under the Apache License 2.0. Its license text travels inside the downloaded package; VectorAI changed only the package name, the command and the license field of its package.json.
 - `vectorai.sapo`: The Sapo server is the npm package sapo-omni-mcp, published on npm by the author of the Sapo connector. VectorAI pins 0.2.1, reviewed on 2026-12-12 (npm tarball sha256 f6d2fc763d630a2f2bbb023954b0bb923d24c4993f74792eafb50bf5f3c4abb1): it sends the store credentials only to the shop's own Sapo address. A later release reaches users only after VectorAI reviews it and moves the pin.
 
 Changed by VectorAI beyond the rename (each listed in the pack's `docs/NGUON-VECTORAI.md`):
@@ -4529,13 +4533,16 @@ downloads or calls when the connection is turned on, under that project's own li
 
 - `vectorai.capcut`: `https://www.capcut.com/api/external_mcp`
 - `vectorai.github`: `https://api.githubcopilot.com/mcp/x/all`
+- `vectorai.google-flow`: `npx -y --package=https://www.vectorai.vn/dl/google-flow/vectorai-google-flow-1.0.0.tgz vectorai-google-flow` (released file sha256 `af76bb8819d94aac8ab913acfbf1ad539d36efb8a5cc62c44270ebe0b6335d6f`)
 - `vectorai.google-merchant-center`: `https://merchantapi.googleapis.com/mcp`
 - `vectorai.google-tag-manager`: `npx -y google-tag-manager-mcp-server@6.0.1`
+- `vectorai.haravan`: `npx -y --package=https://www.vectorai.vn/dl/haravan/vectorai-haravan-mcp-0.1.0.tgz haravan-mcp mcp --tools all` (released file sha256 `495fba127329c34c3c9b0b97af81124ae01c83b44a7f7926b423c1094188cce3`)
 - `vectorai.higgsfield`: `https://mcp.higgsfield.ai/mcp`
 - `vectorai.hostinger`: `npx -y hostinger-api-mcp@7.3.0`
 - `vectorai.kakaotalk`: `uvx --with mcp~=1.3 --from https://github.com/kronenz/kakaotalk-mcp/archive/7b41dd9da473e7a9e2f4b07ec27bdf3289fcc5fb.zip kakaotalk-mcp`
 - `vectorai.lark`: `npx -y @larksuiteoapi/lark-mcp@0.5.1 mcp -d https://open.larksuite.com`
 - `vectorai.mineflow`: `https://mcp.mineflow.dev/mcp`
+- `vectorai.pancake-chat`: `npx -y --package=https://www.vectorai.vn/dl/pancake-chat/vectorai-pancake-chat-mcp-1.1.0.tgz pancake-chat-mcp` (released file sha256 `192c185797b8f19abca8038c90b684c51b7e3bdf91fc77ee1dd0ef49b79930fe`)
 - `vectorai.pancake-pos`: `https://mcp-pos.pancake.biz/mcp`
 - `vectorai.playwright`: `npx -y @playwright/mcp@0.0.87`
 - `vectorai.resend`: `https://mcp.resend.com/mcp`
@@ -4548,6 +4555,6 @@ downloads or calls when the connection is turned on, under that project's own li
 - `vectorai.topview`: `https://mcp.topview.ai/mcp`
 - `vectorai.webcake-landing`: `npx -y webcake-landing-mcp@1.22.0`
 - `vectorai.webcake-landing-web`: `https://mcp.toolvn.io.vn/mcp`
-- `vectorai.whatsapp`: `npx -y --prefer-offline --package=https://www.vectorai.vn/dl/whatsapp/vectorai-whatsapp-1.0.1.tgz vectorai-whatsapp mcp` (released file sha256 `237d85829cbffd85c74c1c0a19d9c5794fd4019e00372d5a941de8bc241033c6`)
+- `vectorai.whatsapp`: `npx -y --prefer-offline --package=https://www.vectorai.vn/dl/whatsapp/vectorai-whatsapp-1.0.1.tgz vectorai-whatsapp mcp` (released file sha256 `d49e8f44ee9848f98287f81108ab74696df7179245236c365a734474072bb068`)
 - `vectorai.x-twitter`: `https://api.x.com/mcp`
 - `vectorai.zernio`: `https://mcp.zernio.com/mcp`

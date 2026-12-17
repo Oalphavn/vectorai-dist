@@ -10701,6 +10701,31 @@
       "upstream": {},
       "version": "1.0.5"
     },
+    "vectorai.google-flow": {
+      "author": "VectorAI Store",
+      "author_url": "",
+      "edits": [],
+      "group": "VectorAI Store",
+      "license": "MIT",
+      "license_files": [
+        {
+          "copyright": [
+            "Copyright (c) 2026 Javis"
+          ],
+          "font": false,
+          "kind": "MIT",
+          "path": "LICENSE",
+          "sha256": "ba6cb804023a542cf84411a09d6a71b70ff655387f2aa3b0c89c9f48d0ef157d"
+        }
+      ],
+      "notes": [],
+      "other_licenses": [],
+      "runtime": [
+        "npx -y --package=https://www.vectorai.vn/dl/google-flow/vectorai-google-flow-1.0.0.tgz vectorai-google-flow"
+      ],
+      "upstream": {},
+      "version": "1.0.0"
+    },
     "vectorai.google-merchant-center": {
       "author": "VectorAI Store",
       "author_url": "",
@@ -10753,6 +10778,33 @@
       ],
       "upstream": {},
       "version": "1.0.0"
+    },
+    "vectorai.haravan": {
+      "author": "VectorAI Store",
+      "author_url": "",
+      "edits": [],
+      "group": "VectorAI Store",
+      "license": "MIT",
+      "license_files": [
+        {
+          "copyright": [
+            "Copyright (c) 2026 Javis"
+          ],
+          "font": false,
+          "kind": "MIT",
+          "path": "LICENSE",
+          "sha256": "ba6cb804023a542cf84411a09d6a71b70ff655387f2aa3b0c89c9f48d0ef157d"
+        }
+      ],
+      "notes": [
+        "The Haravan server the connector downloads when it is turned on (vectorai-haravan-mcp, the haravan-mcp project) is under the Apache License 2.0. Its license text travels inside the downloaded package; VectorAI changed only the package name, the command and the license field of its package.json."
+      ],
+      "other_licenses": [],
+      "runtime": [
+        "npx -y --package=https://www.vectorai.vn/dl/haravan/vectorai-haravan-mcp-0.1.0.tgz haravan-mcp mcp --tools all"
+      ],
+      "upstream": {},
+      "version": "1.0.2"
     },
     "vectorai.hermes-ai-agents": {
       "author": "Nous Research",
@@ -11565,6 +11617,31 @@
       "runtime": [],
       "upstream": {},
       "version": "1.0.2"
+    },
+    "vectorai.pancake-chat": {
+      "author": "VectorAI Store",
+      "author_url": "",
+      "edits": [],
+      "group": "VectorAI Store",
+      "license": "MIT",
+      "license_files": [
+        {
+          "copyright": [
+            "Copyright (c) 2026 Javis"
+          ],
+          "font": false,
+          "kind": "MIT",
+          "path": "LICENSE",
+          "sha256": "ba6cb804023a542cf84411a09d6a71b70ff655387f2aa3b0c89c9f48d0ef157d"
+        }
+      ],
+      "notes": [],
+      "other_licenses": [],
+      "runtime": [
+        "npx -y --package=https://www.vectorai.vn/dl/pancake-chat/vectorai-pancake-chat-mcp-1.1.0.tgz pancake-chat-mcp"
+      ],
+      "upstream": {},
+      "version": "1.3.1"
     },
     "vectorai.pancake-pos": {
       "author": "VectorAI Store",
