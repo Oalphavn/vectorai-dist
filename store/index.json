@@ -367,7 +367,7 @@
       },
       "version": "1.1.1",
       "author": {
-        "name": "Nguyễn Minh Quý"
+        "name": "VectorAI Store"
       },
       "category": "ban-hang",
       "category_label": {
@@ -386,8 +386,8 @@
       "updated": "2026-12-01",
       "download": {
         "url": "dist/vectorai-vectorai-vu-soul-1.1.1.zip",
-        "sha256": "876263be33d56c3d383ba763aed35341d72ba22c8e9c8699ec6c9382042a9ccd",
-        "size": 9539
+        "sha256": "bc79d6cabd6a0f7344b29b3622a90f44b8b54910288a158449dc8a1be350a2e5",
+        "size": 9492
       },
       "recommended": true
     },
