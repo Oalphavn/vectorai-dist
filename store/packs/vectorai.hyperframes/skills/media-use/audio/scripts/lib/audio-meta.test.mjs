@@ -29,8 +29,8 @@ test("updates the read file from byte zero, truncates, and retains its mode", (t
   const originalMode = statSync(path).mode;
   const handle = openAudioMeta(path);
   assert.deepEqual(handle.value, { voices: ["long existing voice metadata"] });
-  handle.write({ voices: ["声"] });
-  assert.equal(readFileSync(path, "utf8"), JSON.stringify({ voices: ["声"] }, null, 2));
+  handle.write({ voices: ["giọng"] });
+  assert.equal(readFileSync(path, "utf8"), JSON.stringify({ voices: ["giọng"] }, null, 2));
   assert.equal(statSync(path).mode, originalMode);
 });
 

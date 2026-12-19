@@ -201,14 +201,14 @@ phase_status() {
                 next
             }
             if (fence != "") next
-            if (line ~ /^ ? ? ?###[ \t]+(Phase|Fase|المرحلة|阶段|階段)[ \t]+[0-9]+([^0-9A-Za-z_]|$)/) {
+            if (line ~ /^ ? ? ?###[ \t]+(Phase|Fase|المرحلة|Giai đoạn)[ \t]+[0-9]+([^0-9A-Za-z_]|$)/) {
                 finish(); phase = 1; total++
                 if (match(line, /\[(complete|in_progress|pending)\]/))
                     inline_status = substr(line, RSTART + 1, RLENGTH - 2)
             } else if (line ~ /^ ? ? ?(###|##|#)([ \t]|$)/) {
                 finish()
-            } else if (phase && primary == "" && line ~ /^ ? ? ?(-[ \t]+)?\*\*(Status:|Estado:|الحالة:|状态：|狀態：)\*\*[ \t]+(complete|in_progress|pending)([ \t]|$)/) {
-                sub(/^ ? ? ?(-[ \t]+)?\*\*(Status:|Estado:|الحالة:|状态：|狀態：)\*\*[ \t]+/, "", line)
+            } else if (phase && primary == "" && line ~ /^ ? ? ?(-[ \t]+)?\*\*(Status:|Estado:|الحالة:|Trạng thái:)\*\*[ \t]+(complete|in_progress|pending)([ \t]|$)/) {
+                sub(/^ ? ? ?(-[ \t]+)?\*\*(Status:|Estado:|الحالة:|Trạng thái:)\*\*[ \t]+/, "", line)
                 sub(/[ \t].*$/, "", line)
                 primary = line
             }

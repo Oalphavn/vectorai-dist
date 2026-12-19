@@ -69,7 +69,74 @@
     "vectorai.agency-agents": {
       "author": "msitarzewski",
       "author_url": "https://github.com/msitarzewski/agency-agents",
-      "edits": [],
+      "edits": [
+        "removed `agents/agency-engineering-china-network-engineer.md`: VectorAI ships no Chinese-market content and no Chinese text (owner decision, 2026-12-19): this agent's whole subject is the Chinese market (networks inside China: MLPS, ICP filing, the Great Firewall).",
+        "removed `agents/agency-engineering-gaussdb-expert.md`: VectorAI ships no Chinese-market content and no Chinese text (owner decision, 2026-12-19): this agent's whole subject is the Chinese market (Huawei's GaussDB, a database built for the Chinese domestic IT program).",
+        "removed `agents/agency-engineering-wechat-mini-program-developer.md`: VectorAI ships no Chinese-market content and no Chinese text (owner decision, 2026-12-19): this agent's whole subject is the Chinese market (WeChat Mini Programs).",
+        "removed `agents/agency-marketing-baidu-seo-specialist.md`: VectorAI ships no Chinese-market content and no Chinese text (owner decision, 2026-12-19): this agent's whole subject is the Chinese market (Baidu search).",
+        "removed `agents/agency-marketing-bilibili-content-strategist.md`: VectorAI ships no Chinese-market content and no Chinese text (owner decision, 2026-12-19): this agent's whole subject is the Chinese market (the Bilibili video platform).",
+        "removed `agents/agency-marketing-china-ecommerce-operator.md`: VectorAI ships no Chinese-market content and no Chinese text (owner decision, 2026-12-19): this agent's whole subject is the Chinese market (Taobao, Tmall, Pinduoduo, JD).",
+        "removed `agents/agency-marketing-china-market-localization-strategist.md`: VectorAI ships no Chinese-market content and no Chinese text (owner decision, 2026-12-19): this agent's whole subject is the Chinese market (localizing for the Chinese market).",
+        "removed `agents/agency-marketing-kuaishou-strategist.md`: VectorAI ships no Chinese-market content and no Chinese text (owner decision, 2026-12-19): this agent's whole subject is the Chinese market (the Kuaishou video platform).",
+        "removed `agents/agency-marketing-wechat-official-account.md`: VectorAI ships no Chinese-market content and no Chinese text (owner decision, 2026-12-19): this agent's whole subject is the Chinese market (WeChat Official Accounts).",
+        "removed `agents/agency-marketing-xiaohongshu-specialist.md`: VectorAI ships no Chinese-market content and no Chinese text (owner decision, 2026-12-19): this agent's whole subject is the Chinese market (Xiaohongshu (RED)).",
+        "removed `agents/agency-marketing-zhihu-strategist.md`: VectorAI ships no Chinese-market content and no Chinese text (owner decision, 2026-12-19): this agent's whole subject is the Chinese market (Zhihu).",
+        "removed `agents/agency-marketing-multi-platform-publisher.md`: VectorAI ships no Chinese-market content and no Chinese text (owner decision, 2026-12-19): this agent's whole subject is the Chinese market (publishing to Chinese blog platforms: Zhihu, Xiaohongshu, CSDN, Bilibili, WeChat, Juejin).",
+        "removed `agents/agency-supply-chain-strategist.md`: VectorAI ships no Chinese-market content and no Chinese text (owner decision, 2026-12-19): this agent's whole subject is the Chinese market (sourcing in China's manufacturing ecosystem, Chinese B2B platforms and trade fairs).",
+        "removed `agents/agency-recruitment-specialist.md`: VectorAI ships no Chinese-market content and no Chinese text (owner decision, 2026-12-19): this agent's whole subject is the Chinese market (hiring through Chinese job platforms under Chinese labor law).",
+        "removed `agents/agency-marketing-douyin-strategist.md`: VectorAI ships no Chinese-market content and no Chinese text (owner decision, 2026-12-19): this agent's whole subject is the Chinese market (Douyin, the Chinese TikTok).",
+        "removed `agents/agency-marketing-weibo-strategist.md`: VectorAI ships no Chinese-market content and no Chinese text (owner decision, 2026-12-19): this agent's whole subject is the Chinese market (Sina Weibo).",
+        "removed `agents/agency-marketing-private-domain-operator.md`: VectorAI ships no Chinese-market content and no Chinese text (owner decision, 2026-12-19): this agent's whole subject is the Chinese market (WeChat Work (WeCom) private-domain communities).",
+        "removed `agents/agency-marketing-livestream-commerce-coach.md`: VectorAI ships no Chinese-market content and no Chinese text (owner decision, 2026-12-19): this agent's whole subject is the Chinese market (livestream selling on Douyin, Kuaishou, Taobao Live and WeChat Channels).",
+        "removed `agents/agency-marketing-podcast-strategist.md`: VectorAI ships no Chinese-market content and no Chinese text (owner decision, 2026-12-19): this agent's whole subject is the Chinese market (the Chinese podcast market: Xiaoyuzhou, Ximalaya).",
+        "removed `agents/agency-healthcare-marketing-compliance.md`: VectorAI ships no Chinese-market content and no Chinese text (owner decision, 2026-12-19): this agent's whole subject is the Chinese market (Chinese healthcare advertising law).",
+        "removed `agents/agency-government-digital-presales-consultant.md`: VectorAI ships no Chinese-market content and no Chinese text (owner decision, 2026-12-19): this agent's whole subject is the Chinese market (selling to Chinese government digital programs (MLPS, Xinchuang)).",
+        "`vectorai-pack.yaml`: `agency-engineering-china-network-engineer` is dropped (no Chinese-market content)",
+        "`docs/NGUON.md`: `agency-engineering-china-network-engineer` is dropped (no Chinese-market content)",
+        "`vectorai-pack.yaml`: `agency-engineering-gaussdb-expert` is dropped (no Chinese-market content)",
+        "`docs/NGUON.md`: `agency-engineering-gaussdb-expert` is dropped (no Chinese-market content)",
+        "`vectorai-pack.yaml`: `agency-engineering-wechat-mini-program-developer` is dropped (no Chinese-market content)",
+        "`docs/NGUON.md`: `agency-engineering-wechat-mini-program-developer` is dropped (no Chinese-market content)",
+        "`vectorai-pack.yaml`: `agency-marketing-baidu-seo-specialist` is dropped (no Chinese-market content)",
+        "`docs/NGUON.md`: `agency-marketing-baidu-seo-specialist` is dropped (no Chinese-market content)",
+        "`vectorai-pack.yaml`: `agency-marketing-bilibili-content-strategist` is dropped (no Chinese-market content)",
+        "`docs/NGUON.md`: `agency-marketing-bilibili-content-strategist` is dropped (no Chinese-market content)",
+        "`vectorai-pack.yaml`: `agency-marketing-china-ecommerce-operator` is dropped (no Chinese-market content)",
+        "`docs/NGUON.md`: `agency-marketing-china-ecommerce-operator` is dropped (no Chinese-market content)",
+        "`vectorai-pack.yaml`: `agency-marketing-china-market-localization-strategist` is dropped (no Chinese-market content)",
+        "`docs/NGUON.md`: `agency-marketing-china-market-localization-strategist` is dropped (no Chinese-market content)",
+        "`vectorai-pack.yaml`: `agency-marketing-kuaishou-strategist` is dropped (no Chinese-market content)",
+        "`docs/NGUON.md`: `agency-marketing-kuaishou-strategist` is dropped (no Chinese-market content)",
+        "`vectorai-pack.yaml`: `agency-marketing-wechat-official-account` is dropped (no Chinese-market content)",
+        "`docs/NGUON.md`: `agency-marketing-wechat-official-account` is dropped (no Chinese-market content)",
+        "`vectorai-pack.yaml`: `agency-marketing-xiaohongshu-specialist` is dropped (no Chinese-market content)",
+        "`docs/NGUON.md`: `agency-marketing-xiaohongshu-specialist` is dropped (no Chinese-market content)",
+        "`vectorai-pack.yaml`: `agency-marketing-zhihu-strategist` is dropped (no Chinese-market content)",
+        "`docs/NGUON.md`: `agency-marketing-zhihu-strategist` is dropped (no Chinese-market content)",
+        "`vectorai-pack.yaml`: `agency-marketing-multi-platform-publisher` is dropped (no Chinese-market content)",
+        "`docs/NGUON.md`: `agency-marketing-multi-platform-publisher` is dropped (no Chinese-market content)",
+        "`vectorai-pack.yaml`: `agency-supply-chain-strategist` is dropped (no Chinese-market content)",
+        "`docs/NGUON.md`: `agency-supply-chain-strategist` is dropped (no Chinese-market content)",
+        "`vectorai-pack.yaml`: `agency-recruitment-specialist` is dropped (no Chinese-market content)",
+        "`docs/NGUON.md`: `agency-recruitment-specialist` is dropped (no Chinese-market content)",
+        "`vectorai-pack.yaml`: `agency-marketing-douyin-strategist` is dropped (no Chinese-market content)",
+        "`docs/NGUON.md`: `agency-marketing-douyin-strategist` is dropped (no Chinese-market content)",
+        "`vectorai-pack.yaml`: `agency-marketing-weibo-strategist` is dropped (no Chinese-market content)",
+        "`docs/NGUON.md`: `agency-marketing-weibo-strategist` is dropped (no Chinese-market content)",
+        "`vectorai-pack.yaml`: `agency-marketing-private-domain-operator` is dropped (no Chinese-market content)",
+        "`docs/NGUON.md`: `agency-marketing-private-domain-operator` is dropped (no Chinese-market content)",
+        "`vectorai-pack.yaml`: `agency-marketing-livestream-commerce-coach` is dropped (no Chinese-market content)",
+        "`docs/NGUON.md`: `agency-marketing-livestream-commerce-coach` is dropped (no Chinese-market content)",
+        "`vectorai-pack.yaml`: `agency-marketing-podcast-strategist` is dropped (no Chinese-market content)",
+        "`docs/NGUON.md`: `agency-marketing-podcast-strategist` is dropped (no Chinese-market content)",
+        "`vectorai-pack.yaml`: `agency-healthcare-marketing-compliance` is dropped (no Chinese-market content)",
+        "`docs/NGUON.md`: `agency-healthcare-marketing-compliance` is dropped (no Chinese-market content)",
+        "`vectorai-pack.yaml`: `agency-government-digital-presales-consultant` is dropped (no Chinese-market content)",
+        "`docs/NGUON.md`: `agency-government-digital-presales-consultant` is dropped (no Chinese-market content)",
+        "`vectorai-pack.yaml`: 262 agents once the Chinese-market ones are dropped",
+        "`vectorai-pack.yaml`: 262 agents once the Chinese-market ones are dropped",
+        "`agents/agency-engineering-i18n-engineer.md`: Chinese text translated or removed (VectorAI ships no Chinese text, owner decision 2026-12-19)"
+      ],
       "group": "msitarzewski/agency-agents",
       "license": "MIT",
       "license_files": [
@@ -1253,38 +1320,6 @@
       "upstream": {},
       "version": "1.0.1"
     },
-    "vectorai.agency.engineering-china-network-engineer": {
-      "author": "msitarzewski",
-      "author_url": "https://github.com/msitarzewski/agency-agents",
-      "edits": [],
-      "group": "msitarzewski/agency-agents",
-      "license": "MIT",
-      "license_files": [
-        {
-          "copyright": [
-            "Copyright (c) 2025 AgentLand Contributors"
-          ],
-          "font": false,
-          "kind": "MIT",
-          "path": "LICENSE",
-          "sha256": "9a45258434d5cedf0af73c9ad4771373701225038d246c49219026c33677f66f"
-        },
-        {
-          "copyright": [
-            "Copyright (c) 2025 AgentLand Contributors"
-          ],
-          "font": false,
-          "kind": "MIT",
-          "path": "docs/LICENSE-goc.txt",
-          "sha256": "9a45258434d5cedf0af73c9ad4771373701225038d246c49219026c33677f66f"
-        }
-      ],
-      "notes": [],
-      "other_licenses": [],
-      "runtime": [],
-      "upstream": {},
-      "version": "1.0.0"
-    },
     "vectorai.agency.engineering-cms-developer": {
       "author": "msitarzewski",
       "author_url": "https://github.com/msitarzewski/agency-agents",
@@ -1893,38 +1928,6 @@
       "upstream": {},
       "version": "1.0.1"
     },
-    "vectorai.agency.engineering-gaussdb-expert": {
-      "author": "msitarzewski",
-      "author_url": "https://github.com/msitarzewski/agency-agents",
-      "edits": [],
-      "group": "msitarzewski/agency-agents",
-      "license": "MIT",
-      "license_files": [
-        {
-          "copyright": [
-            "Copyright (c) 2025 AgentLand Contributors"
-          ],
-          "font": false,
-          "kind": "MIT",
-          "path": "LICENSE",
-          "sha256": "9a45258434d5cedf0af73c9ad4771373701225038d246c49219026c33677f66f"
-        },
-        {
-          "copyright": [
-            "Copyright (c) 2025 AgentLand Contributors"
-          ],
-          "font": false,
-          "kind": "MIT",
-          "path": "docs/LICENSE-goc.txt",
-          "sha256": "9a45258434d5cedf0af73c9ad4771373701225038d246c49219026c33677f66f"
-        }
-      ],
-      "notes": [],
-      "other_licenses": [],
-      "runtime": [],
-      "upstream": {},
-      "version": "1.0.0"
-    },
     "vectorai.agency.engineering-git-workflow-master": {
       "author": "msitarzewski",
       "author_url": "https://github.com/msitarzewski/agency-agents",
@@ -1960,7 +1963,9 @@
     "vectorai.agency.engineering-i18n-engineer": {
       "author": "msitarzewski",
       "author_url": "https://github.com/msitarzewski/agency-agents",
-      "edits": [],
+      "edits": [
+        "`agents/agency-engineering-i18n-engineer.md`: Chinese text translated or removed (VectorAI ships no Chinese text, owner decision 2026-12-19)"
+      ],
       "group": "msitarzewski/agency-agents",
       "license": "MIT",
       "license_files": [
@@ -3077,38 +3082,6 @@
       "upstream": {},
       "version": "1.0.0"
     },
-    "vectorai.agency.engineering-wechat-mini-program-developer": {
-      "author": "msitarzewski",
-      "author_url": "https://github.com/msitarzewski/agency-agents",
-      "edits": [],
-      "group": "msitarzewski/agency-agents",
-      "license": "MIT",
-      "license_files": [
-        {
-          "copyright": [
-            "Copyright (c) 2025 AgentLand Contributors"
-          ],
-          "font": false,
-          "kind": "MIT",
-          "path": "LICENSE",
-          "sha256": "9a45258434d5cedf0af73c9ad4771373701225038d246c49219026c33677f66f"
-        },
-        {
-          "copyright": [
-            "Copyright (c) 2025 AgentLand Contributors"
-          ],
-          "font": false,
-          "kind": "MIT",
-          "path": "docs/LICENSE-goc.txt",
-          "sha256": "9a45258434d5cedf0af73c9ad4771373701225038d246c49219026c33677f66f"
-        }
-      ],
-      "notes": [],
-      "other_licenses": [],
-      "runtime": [],
-      "upstream": {},
-      "version": "1.0.0"
-    },
     "vectorai.agency.engineering-wordpress-performance": {
       "author": "msitarzewski",
       "author_url": "https://github.com/msitarzewski/agency-agents",
@@ -3941,38 +3914,6 @@
       "upstream": {},
       "version": "1.0.0"
     },
-    "vectorai.agency.government-digital-presales-consultant": {
-      "author": "msitarzewski",
-      "author_url": "https://github.com/msitarzewski/agency-agents",
-      "edits": [],
-      "group": "msitarzewski/agency-agents",
-      "license": "MIT",
-      "license_files": [
-        {
-          "copyright": [
-            "Copyright (c) 2025 AgentLand Contributors"
-          ],
-          "font": false,
-          "kind": "MIT",
-          "path": "LICENSE",
-          "sha256": "9a45258434d5cedf0af73c9ad4771373701225038d246c49219026c33677f66f"
-        },
-        {
-          "copyright": [
-            "Copyright (c) 2025 AgentLand Contributors"
-          ],
-          "font": false,
-          "kind": "MIT",
-          "path": "docs/LICENSE-goc.txt",
-          "sha256": "9a45258434d5cedf0af73c9ad4771373701225038d246c49219026c33677f66f"
-        }
-      ],
-      "notes": [],
-      "other_licenses": [],
-      "runtime": [],
-      "upstream": {},
-      "version": "1.0.0"
-    },
     "vectorai.agency.grant-writer": {
       "author": "msitarzewski",
       "author_url": "https://github.com/msitarzewski/agency-agents",
@@ -4102,38 +4043,6 @@
       "version": "1.0.0"
     },
     "vectorai.agency.healthcare-innovation-strategist": {
-      "author": "msitarzewski",
-      "author_url": "https://github.com/msitarzewski/agency-agents",
-      "edits": [],
-      "group": "msitarzewski/agency-agents",
-      "license": "MIT",
-      "license_files": [
-        {
-          "copyright": [
-            "Copyright (c) 2025 AgentLand Contributors"
-          ],
-          "font": false,
-          "kind": "MIT",
-          "path": "LICENSE",
-          "sha256": "9a45258434d5cedf0af73c9ad4771373701225038d246c49219026c33677f66f"
-        },
-        {
-          "copyright": [
-            "Copyright (c) 2025 AgentLand Contributors"
-          ],
-          "font": false,
-          "kind": "MIT",
-          "path": "docs/LICENSE-goc.txt",
-          "sha256": "9a45258434d5cedf0af73c9ad4771373701225038d246c49219026c33677f66f"
-        }
-      ],
-      "notes": [],
-      "other_licenses": [],
-      "runtime": [],
-      "upstream": {},
-      "version": "1.0.0"
-    },
-    "vectorai.agency.healthcare-marketing-compliance": {
       "author": "msitarzewski",
       "author_url": "https://github.com/msitarzewski/agency-agents",
       "edits": [],
@@ -4709,70 +4618,6 @@
       "upstream": {},
       "version": "1.0.0"
     },
-    "vectorai.agency.marketing-baidu-seo-specialist": {
-      "author": "msitarzewski",
-      "author_url": "https://github.com/msitarzewski/agency-agents",
-      "edits": [],
-      "group": "msitarzewski/agency-agents",
-      "license": "MIT",
-      "license_files": [
-        {
-          "copyright": [
-            "Copyright (c) 2025 AgentLand Contributors"
-          ],
-          "font": false,
-          "kind": "MIT",
-          "path": "LICENSE",
-          "sha256": "9a45258434d5cedf0af73c9ad4771373701225038d246c49219026c33677f66f"
-        },
-        {
-          "copyright": [
-            "Copyright (c) 2025 AgentLand Contributors"
-          ],
-          "font": false,
-          "kind": "MIT",
-          "path": "docs/LICENSE-goc.txt",
-          "sha256": "9a45258434d5cedf0af73c9ad4771373701225038d246c49219026c33677f66f"
-        }
-      ],
-      "notes": [],
-      "other_licenses": [],
-      "runtime": [],
-      "upstream": {},
-      "version": "1.0.0"
-    },
-    "vectorai.agency.marketing-bilibili-content-strategist": {
-      "author": "msitarzewski",
-      "author_url": "https://github.com/msitarzewski/agency-agents",
-      "edits": [],
-      "group": "msitarzewski/agency-agents",
-      "license": "MIT",
-      "license_files": [
-        {
-          "copyright": [
-            "Copyright (c) 2025 AgentLand Contributors"
-          ],
-          "font": false,
-          "kind": "MIT",
-          "path": "LICENSE",
-          "sha256": "9a45258434d5cedf0af73c9ad4771373701225038d246c49219026c33677f66f"
-        },
-        {
-          "copyright": [
-            "Copyright (c) 2025 AgentLand Contributors"
-          ],
-          "font": false,
-          "kind": "MIT",
-          "path": "docs/LICENSE-goc.txt",
-          "sha256": "9a45258434d5cedf0af73c9ad4771373701225038d246c49219026c33677f66f"
-        }
-      ],
-      "notes": [],
-      "other_licenses": [],
-      "runtime": [],
-      "upstream": {},
-      "version": "1.0.0"
-    },
     "vectorai.agency.marketing-book-co-author": {
       "author": "msitarzewski",
       "author_url": "https://github.com/msitarzewski/agency-agents",
@@ -4806,70 +4651,6 @@
       "version": "1.0.0"
     },
     "vectorai.agency.marketing-carousel-growth-engine": {
-      "author": "msitarzewski",
-      "author_url": "https://github.com/msitarzewski/agency-agents",
-      "edits": [],
-      "group": "msitarzewski/agency-agents",
-      "license": "MIT",
-      "license_files": [
-        {
-          "copyright": [
-            "Copyright (c) 2025 AgentLand Contributors"
-          ],
-          "font": false,
-          "kind": "MIT",
-          "path": "LICENSE",
-          "sha256": "9a45258434d5cedf0af73c9ad4771373701225038d246c49219026c33677f66f"
-        },
-        {
-          "copyright": [
-            "Copyright (c) 2025 AgentLand Contributors"
-          ],
-          "font": false,
-          "kind": "MIT",
-          "path": "docs/LICENSE-goc.txt",
-          "sha256": "9a45258434d5cedf0af73c9ad4771373701225038d246c49219026c33677f66f"
-        }
-      ],
-      "notes": [],
-      "other_licenses": [],
-      "runtime": [],
-      "upstream": {},
-      "version": "1.0.0"
-    },
-    "vectorai.agency.marketing-china-ecommerce-operator": {
-      "author": "msitarzewski",
-      "author_url": "https://github.com/msitarzewski/agency-agents",
-      "edits": [],
-      "group": "msitarzewski/agency-agents",
-      "license": "MIT",
-      "license_files": [
-        {
-          "copyright": [
-            "Copyright (c) 2025 AgentLand Contributors"
-          ],
-          "font": false,
-          "kind": "MIT",
-          "path": "LICENSE",
-          "sha256": "9a45258434d5cedf0af73c9ad4771373701225038d246c49219026c33677f66f"
-        },
-        {
-          "copyright": [
-            "Copyright (c) 2025 AgentLand Contributors"
-          ],
-          "font": false,
-          "kind": "MIT",
-          "path": "docs/LICENSE-goc.txt",
-          "sha256": "9a45258434d5cedf0af73c9ad4771373701225038d246c49219026c33677f66f"
-        }
-      ],
-      "notes": [],
-      "other_licenses": [],
-      "runtime": [],
-      "upstream": {},
-      "version": "1.0.0"
-    },
-    "vectorai.agency.marketing-china-market-localization-strategist": {
       "author": "msitarzewski",
       "author_url": "https://github.com/msitarzewski/agency-agents",
       "edits": [],
@@ -4966,38 +4747,6 @@
       "version": "1.0.0"
     },
     "vectorai.agency.marketing-developer-community-builder": {
-      "author": "msitarzewski",
-      "author_url": "https://github.com/msitarzewski/agency-agents",
-      "edits": [],
-      "group": "msitarzewski/agency-agents",
-      "license": "MIT",
-      "license_files": [
-        {
-          "copyright": [
-            "Copyright (c) 2025 AgentLand Contributors"
-          ],
-          "font": false,
-          "kind": "MIT",
-          "path": "LICENSE",
-          "sha256": "9a45258434d5cedf0af73c9ad4771373701225038d246c49219026c33677f66f"
-        },
-        {
-          "copyright": [
-            "Copyright (c) 2025 AgentLand Contributors"
-          ],
-          "font": false,
-          "kind": "MIT",
-          "path": "docs/LICENSE-goc.txt",
-          "sha256": "9a45258434d5cedf0af73c9ad4771373701225038d246c49219026c33677f66f"
-        }
-      ],
-      "notes": [],
-      "other_licenses": [],
-      "runtime": [],
-      "upstream": {},
-      "version": "1.0.0"
-    },
-    "vectorai.agency.marketing-douyin-strategist": {
       "author": "msitarzewski",
       "author_url": "https://github.com/msitarzewski/agency-agents",
       "edits": [],
@@ -5157,38 +4906,6 @@
       "upstream": {},
       "version": "1.0.0"
     },
-    "vectorai.agency.marketing-kuaishou-strategist": {
-      "author": "msitarzewski",
-      "author_url": "https://github.com/msitarzewski/agency-agents",
-      "edits": [],
-      "group": "msitarzewski/agency-agents",
-      "license": "MIT",
-      "license_files": [
-        {
-          "copyright": [
-            "Copyright (c) 2025 AgentLand Contributors"
-          ],
-          "font": false,
-          "kind": "MIT",
-          "path": "LICENSE",
-          "sha256": "9a45258434d5cedf0af73c9ad4771373701225038d246c49219026c33677f66f"
-        },
-        {
-          "copyright": [
-            "Copyright (c) 2025 AgentLand Contributors"
-          ],
-          "font": false,
-          "kind": "MIT",
-          "path": "docs/LICENSE-goc.txt",
-          "sha256": "9a45258434d5cedf0af73c9ad4771373701225038d246c49219026c33677f66f"
-        }
-      ],
-      "notes": [],
-      "other_licenses": [],
-      "runtime": [],
-      "upstream": {},
-      "version": "1.0.0"
-    },
     "vectorai.agency.marketing-linkedin-content-creator": {
       "author": "msitarzewski",
       "author_url": "https://github.com/msitarzewski/agency-agents",
@@ -5221,135 +4938,7 @@
       "upstream": {},
       "version": "1.0.0"
     },
-    "vectorai.agency.marketing-livestream-commerce-coach": {
-      "author": "msitarzewski",
-      "author_url": "https://github.com/msitarzewski/agency-agents",
-      "edits": [],
-      "group": "msitarzewski/agency-agents",
-      "license": "MIT",
-      "license_files": [
-        {
-          "copyright": [
-            "Copyright (c) 2025 AgentLand Contributors"
-          ],
-          "font": false,
-          "kind": "MIT",
-          "path": "LICENSE",
-          "sha256": "9a45258434d5cedf0af73c9ad4771373701225038d246c49219026c33677f66f"
-        },
-        {
-          "copyright": [
-            "Copyright (c) 2025 AgentLand Contributors"
-          ],
-          "font": false,
-          "kind": "MIT",
-          "path": "docs/LICENSE-goc.txt",
-          "sha256": "9a45258434d5cedf0af73c9ad4771373701225038d246c49219026c33677f66f"
-        }
-      ],
-      "notes": [],
-      "other_licenses": [],
-      "runtime": [],
-      "upstream": {},
-      "version": "1.0.0"
-    },
-    "vectorai.agency.marketing-multi-platform-publisher": {
-      "author": "msitarzewski",
-      "author_url": "https://github.com/msitarzewski/agency-agents",
-      "edits": [],
-      "group": "msitarzewski/agency-agents",
-      "license": "MIT",
-      "license_files": [
-        {
-          "copyright": [
-            "Copyright (c) 2025 AgentLand Contributors"
-          ],
-          "font": false,
-          "kind": "MIT",
-          "path": "LICENSE",
-          "sha256": "9a45258434d5cedf0af73c9ad4771373701225038d246c49219026c33677f66f"
-        },
-        {
-          "copyright": [
-            "Copyright (c) 2025 AgentLand Contributors"
-          ],
-          "font": false,
-          "kind": "MIT",
-          "path": "docs/LICENSE-goc.txt",
-          "sha256": "9a45258434d5cedf0af73c9ad4771373701225038d246c49219026c33677f66f"
-        }
-      ],
-      "notes": [],
-      "other_licenses": [],
-      "runtime": [],
-      "upstream": {},
-      "version": "1.0.0"
-    },
-    "vectorai.agency.marketing-podcast-strategist": {
-      "author": "msitarzewski",
-      "author_url": "https://github.com/msitarzewski/agency-agents",
-      "edits": [],
-      "group": "msitarzewski/agency-agents",
-      "license": "MIT",
-      "license_files": [
-        {
-          "copyright": [
-            "Copyright (c) 2025 AgentLand Contributors"
-          ],
-          "font": false,
-          "kind": "MIT",
-          "path": "LICENSE",
-          "sha256": "9a45258434d5cedf0af73c9ad4771373701225038d246c49219026c33677f66f"
-        },
-        {
-          "copyright": [
-            "Copyright (c) 2025 AgentLand Contributors"
-          ],
-          "font": false,
-          "kind": "MIT",
-          "path": "docs/LICENSE-goc.txt",
-          "sha256": "9a45258434d5cedf0af73c9ad4771373701225038d246c49219026c33677f66f"
-        }
-      ],
-      "notes": [],
-      "other_licenses": [],
-      "runtime": [],
-      "upstream": {},
-      "version": "1.0.0"
-    },
     "vectorai.agency.marketing-pr-communications-manager": {
-      "author": "msitarzewski",
-      "author_url": "https://github.com/msitarzewski/agency-agents",
-      "edits": [],
-      "group": "msitarzewski/agency-agents",
-      "license": "MIT",
-      "license_files": [
-        {
-          "copyright": [
-            "Copyright (c) 2025 AgentLand Contributors"
-          ],
-          "font": false,
-          "kind": "MIT",
-          "path": "LICENSE",
-          "sha256": "9a45258434d5cedf0af73c9ad4771373701225038d246c49219026c33677f66f"
-        },
-        {
-          "copyright": [
-            "Copyright (c) 2025 AgentLand Contributors"
-          ],
-          "font": false,
-          "kind": "MIT",
-          "path": "docs/LICENSE-goc.txt",
-          "sha256": "9a45258434d5cedf0af73c9ad4771373701225038d246c49219026c33677f66f"
-        }
-      ],
-      "notes": [],
-      "other_licenses": [],
-      "runtime": [],
-      "upstream": {},
-      "version": "1.0.0"
-    },
-    "vectorai.agency.marketing-private-domain-operator": {
       "author": "msitarzewski",
       "author_url": "https://github.com/msitarzewski/agency-agents",
       "edits": [],
@@ -5605,135 +5194,7 @@
       "upstream": {},
       "version": "1.0.0"
     },
-    "vectorai.agency.marketing-wechat-official-account": {
-      "author": "msitarzewski",
-      "author_url": "https://github.com/msitarzewski/agency-agents",
-      "edits": [],
-      "group": "msitarzewski/agency-agents",
-      "license": "MIT",
-      "license_files": [
-        {
-          "copyright": [
-            "Copyright (c) 2025 AgentLand Contributors"
-          ],
-          "font": false,
-          "kind": "MIT",
-          "path": "LICENSE",
-          "sha256": "9a45258434d5cedf0af73c9ad4771373701225038d246c49219026c33677f66f"
-        },
-        {
-          "copyright": [
-            "Copyright (c) 2025 AgentLand Contributors"
-          ],
-          "font": false,
-          "kind": "MIT",
-          "path": "docs/LICENSE-goc.txt",
-          "sha256": "9a45258434d5cedf0af73c9ad4771373701225038d246c49219026c33677f66f"
-        }
-      ],
-      "notes": [],
-      "other_licenses": [],
-      "runtime": [],
-      "upstream": {},
-      "version": "1.0.0"
-    },
-    "vectorai.agency.marketing-weibo-strategist": {
-      "author": "msitarzewski",
-      "author_url": "https://github.com/msitarzewski/agency-agents",
-      "edits": [],
-      "group": "msitarzewski/agency-agents",
-      "license": "MIT",
-      "license_files": [
-        {
-          "copyright": [
-            "Copyright (c) 2025 AgentLand Contributors"
-          ],
-          "font": false,
-          "kind": "MIT",
-          "path": "LICENSE",
-          "sha256": "9a45258434d5cedf0af73c9ad4771373701225038d246c49219026c33677f66f"
-        },
-        {
-          "copyright": [
-            "Copyright (c) 2025 AgentLand Contributors"
-          ],
-          "font": false,
-          "kind": "MIT",
-          "path": "docs/LICENSE-goc.txt",
-          "sha256": "9a45258434d5cedf0af73c9ad4771373701225038d246c49219026c33677f66f"
-        }
-      ],
-      "notes": [],
-      "other_licenses": [],
-      "runtime": [],
-      "upstream": {},
-      "version": "1.0.0"
-    },
     "vectorai.agency.marketing-x-twitter-intelligence-analyst": {
-      "author": "msitarzewski",
-      "author_url": "https://github.com/msitarzewski/agency-agents",
-      "edits": [],
-      "group": "msitarzewski/agency-agents",
-      "license": "MIT",
-      "license_files": [
-        {
-          "copyright": [
-            "Copyright (c) 2025 AgentLand Contributors"
-          ],
-          "font": false,
-          "kind": "MIT",
-          "path": "LICENSE",
-          "sha256": "9a45258434d5cedf0af73c9ad4771373701225038d246c49219026c33677f66f"
-        },
-        {
-          "copyright": [
-            "Copyright (c) 2025 AgentLand Contributors"
-          ],
-          "font": false,
-          "kind": "MIT",
-          "path": "docs/LICENSE-goc.txt",
-          "sha256": "9a45258434d5cedf0af73c9ad4771373701225038d246c49219026c33677f66f"
-        }
-      ],
-      "notes": [],
-      "other_licenses": [],
-      "runtime": [],
-      "upstream": {},
-      "version": "1.0.0"
-    },
-    "vectorai.agency.marketing-xiaohongshu-specialist": {
-      "author": "msitarzewski",
-      "author_url": "https://github.com/msitarzewski/agency-agents",
-      "edits": [],
-      "group": "msitarzewski/agency-agents",
-      "license": "MIT",
-      "license_files": [
-        {
-          "copyright": [
-            "Copyright (c) 2025 AgentLand Contributors"
-          ],
-          "font": false,
-          "kind": "MIT",
-          "path": "LICENSE",
-          "sha256": "9a45258434d5cedf0af73c9ad4771373701225038d246c49219026c33677f66f"
-        },
-        {
-          "copyright": [
-            "Copyright (c) 2025 AgentLand Contributors"
-          ],
-          "font": false,
-          "kind": "MIT",
-          "path": "docs/LICENSE-goc.txt",
-          "sha256": "9a45258434d5cedf0af73c9ad4771373701225038d246c49219026c33677f66f"
-        }
-      ],
-      "notes": [],
-      "other_licenses": [],
-      "runtime": [],
-      "upstream": {},
-      "version": "1.0.0"
-    },
-    "vectorai.agency.marketing-zhihu-strategist": {
       "author": "msitarzewski",
       "author_url": "https://github.com/msitarzewski/agency-agents",
       "edits": [],
@@ -6566,38 +6027,6 @@
       "version": "1.0.0"
     },
     "vectorai.agency.real-estate-buyer-seller": {
-      "author": "msitarzewski",
-      "author_url": "https://github.com/msitarzewski/agency-agents",
-      "edits": [],
-      "group": "msitarzewski/agency-agents",
-      "license": "MIT",
-      "license_files": [
-        {
-          "copyright": [
-            "Copyright (c) 2025 AgentLand Contributors"
-          ],
-          "font": false,
-          "kind": "MIT",
-          "path": "LICENSE",
-          "sha256": "9a45258434d5cedf0af73c9ad4771373701225038d246c49219026c33677f66f"
-        },
-        {
-          "copyright": [
-            "Copyright (c) 2025 AgentLand Contributors"
-          ],
-          "font": false,
-          "kind": "MIT",
-          "path": "docs/LICENSE-goc.txt",
-          "sha256": "9a45258434d5cedf0af73c9ad4771373701225038d246c49219026c33677f66f"
-        }
-      ],
-      "notes": [],
-      "other_licenses": [],
-      "runtime": [],
-      "upstream": {},
-      "version": "1.0.0"
-    },
-    "vectorai.agency.recruitment-specialist": {
       "author": "msitarzewski",
       "author_url": "https://github.com/msitarzewski/agency-agents",
       "edits": [],
@@ -8134,38 +7563,6 @@
       "version": "1.0.0"
     },
     "vectorai.agency.study-abroad-advisor": {
-      "author": "msitarzewski",
-      "author_url": "https://github.com/msitarzewski/agency-agents",
-      "edits": [],
-      "group": "msitarzewski/agency-agents",
-      "license": "MIT",
-      "license_files": [
-        {
-          "copyright": [
-            "Copyright (c) 2025 AgentLand Contributors"
-          ],
-          "font": false,
-          "kind": "MIT",
-          "path": "LICENSE",
-          "sha256": "9a45258434d5cedf0af73c9ad4771373701225038d246c49219026c33677f66f"
-        },
-        {
-          "copyright": [
-            "Copyright (c) 2025 AgentLand Contributors"
-          ],
-          "font": false,
-          "kind": "MIT",
-          "path": "docs/LICENSE-goc.txt",
-          "sha256": "9a45258434d5cedf0af73c9ad4771373701225038d246c49219026c33677f66f"
-        }
-      ],
-      "notes": [],
-      "other_licenses": [],
-      "runtime": [],
-      "upstream": {},
-      "version": "1.0.0"
-    },
-    "vectorai.agency.supply-chain-strategist": {
       "author": "msitarzewski",
       "author_url": "https://github.com/msitarzewski/agency-agents",
       "edits": [],
@@ -9884,7 +9281,12 @@
     "vectorai.claude-seo": {
       "author": "AgriciDaniel",
       "author_url": "https://github.com/AgriciDaniel/claude-seo",
-      "edits": [],
+      "edits": [
+        "`skills/seo-hreflang/references/cultural-profiles.md`: Chinese text translated or removed (VectorAI ships no Chinese text, owner decision 2026-12-19)",
+        "`skills/seo-hreflang/references/locale-formats.md`: Chinese text translated or removed (VectorAI ships no Chinese text, owner decision 2026-12-19)",
+        "`skills/seo-hreflang/references/locale-formats.md`: Chinese text translated or removed (VectorAI ships no Chinese text, owner decision 2026-12-19)",
+        "`skills/seo-hreflang/references/locale-formats.md`: Chinese text translated or removed (VectorAI ships no Chinese text, owner decision 2026-12-19)"
+      ],
       "group": "AgriciDaniel/claude-seo",
       "license": "MIT",
       "license_files": [
@@ -10230,7 +9632,9 @@
     "vectorai.ecc-ai-agents": {
       "author": "Affaan Mustafa",
       "author_url": "https://github.com/affaan-m/ECC",
-      "edits": [],
+      "edits": [
+        "`skills/loop-design-check/SKILL.md`: Chinese text translated or removed (VectorAI ships no Chinese text, owner decision 2026-12-19)"
+      ],
       "group": "affaan-m/ECC",
       "license": "MIT",
       "license_files": [
@@ -10900,7 +10304,14 @@
     "vectorai.hermes-creative": {
       "author": "Nous Research",
       "author_url": "https://github.com/NousResearch/hermes-agent",
-      "edits": [],
+      "edits": [
+        "`skills/baoyu-infographic/SKILL.md`: Chinese text translated or removed (VectorAI ships no Chinese text, owner decision 2026-12-19)",
+        "`skills/baoyu-infographic/SKILL.md`: Chinese text translated or removed (VectorAI ships no Chinese text, owner decision 2026-12-19)",
+        "`skills/baoyu-infographic/SKILL.md`: Chinese text translated or removed (VectorAI ships no Chinese text, owner decision 2026-12-19)",
+        "`skills/baoyu-infographic/SKILL.md`: Chinese text translated or removed (VectorAI ships no Chinese text, owner decision 2026-12-19)",
+        "`skills/baoyu-infographic/SKILL.md`: Chinese text translated or removed (VectorAI ships no Chinese text, owner decision 2026-12-19)",
+        "`skills/baoyu-infographic/references/layouts/dense-modules.md`: Chinese text translated or removed (VectorAI ships no Chinese text, owner decision 2026-12-19)"
+      ],
       "group": "NousResearch/hermes-agent",
       "license": "MIT",
       "license_files": [
@@ -11349,7 +10760,9 @@
         "removed `skills/media-use/audio/assets/sfx/typing.mp3`: Pixabay Content License: the 19 sound effects may not be redistributed on a standalone basis, so the Apache-2.0 grant of HeyGen does not cover them. skills/media-use/audio/references/sfx.md still names them; the skill falls back to the open Openverse (CC0 / CC-BY) search. Reviewed 2026-12-17.",
         "removed `skills/media-use/audio/assets/sfx/whoosh-cinematic.mp3`: Pixabay Content License: the 19 sound effects may not be redistributed on a standalone basis, so the Apache-2.0 grant of HeyGen does not cover them. skills/media-use/audio/references/sfx.md still names them; the skill falls back to the open Openverse (CC0 / CC-BY) search. Reviewed 2026-12-17.",
         "removed `skills/media-use/audio/assets/sfx/whoosh-short.mp3`: Pixabay Content License: the 19 sound effects may not be redistributed on a standalone basis, so the Apache-2.0 grant of HeyGen does not cover them. skills/media-use/audio/references/sfx.md still names them; the skill falls back to the open Openverse (CC0 / CC-BY) search. Reviewed 2026-12-17.",
-        "removed `skills/media-use/audio/assets/sfx/whoosh.mp3`: Pixabay Content License: the 19 sound effects may not be redistributed on a standalone basis, so the Apache-2.0 grant of HeyGen does not cover them. skills/media-use/audio/references/sfx.md still names them; the skill falls back to the open Openverse (CC0 / CC-BY) search. Reviewed 2026-12-17."
+        "removed `skills/media-use/audio/assets/sfx/whoosh.mp3`: Pixabay Content License: the 19 sound effects may not be redistributed on a standalone basis, so the Apache-2.0 grant of HeyGen does not cover them. skills/media-use/audio/references/sfx.md still names them; the skill falls back to the open Openverse (CC0 / CC-BY) search. Reviewed 2026-12-17.",
+        "`skills/media-use/audio/scripts/lib/audio-meta.test.mjs`: Chinese text translated or removed (VectorAI ships no Chinese text, owner decision 2026-12-19)",
+        "`skills/media-use/audio/scripts/wait-bgm.test.mjs`: Chinese text translated or removed (VectorAI ships no Chinese text, owner decision 2026-12-19)"
       ],
       "group": "heygen-com/hyperframes",
       "license": "Apache-2.0",
@@ -11496,7 +10909,9 @@
     "vectorai.lemo-opuscar": {
       "author": "Lemomo",
       "author_url": "https://github.com/lemomo-ai/lemo-opuscar",
-      "edits": [],
+      "edits": [
+        "`skills/lemo-opuscar/SKILL.md`: Chinese text translated or removed (VectorAI ships no Chinese text, owner decision 2026-12-19)"
+      ],
       "group": "lemomo-ai/lemo-opuscar",
       "license": "MIT",
       "license_files": [
@@ -11752,7 +11167,10 @@
     "vectorai.planning-with-files": {
       "author": "Ahmad Othman Adi",
       "author_url": "https://github.com/OthmanAdi/planning-with-files",
-      "edits": [],
+      "edits": [
+        "`skills/planning-with-files/scripts/set-active-plan.sh`: Chinese text translated or removed (VectorAI ships no Chinese text, owner decision 2026-12-19)",
+        "`skills/planning-with-files/scripts/set-active-plan.sh`: Chinese text translated or removed (VectorAI ships no Chinese text, owner decision 2026-12-19)"
+      ],
       "group": "OthmanAdi/planning-with-files",
       "license": "MIT",
       "license_files": [
@@ -12301,7 +11719,9 @@
     "vectorai.ui-ux-pro-max": {
       "author": "Next Level Builder",
       "author_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-      "edits": [],
+      "edits": [
+        "`skills/ui-ux-pro-max/data/styles.csv`: Chinese text translated or removed (VectorAI ships no Chinese text, owner decision 2026-12-19)"
+      ],
       "group": "nextlevelbuilder/ui-ux-pro-max-skill",
       "license": "MIT",
       "license_files": [

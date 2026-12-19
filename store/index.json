@@ -6,7 +6,7 @@
     "name": "Kho VectorAI",
     "url": "https://github.com/Oalphavn/vectorai-dist/tree/main/store"
   },
-  "_doc": "Danh mục kho gói VectorAI (trang Store đọc thẳng). Dựng bằng tools/store/build_store.py của VectorAI OS, không sửa tay. Nguồn và giấy phép từng gói: THIRD-PARTY-NOTICES.md.",
+  "_doc": "Danh mục kho gói VectorAI (trang Store đọc thẳng). Dựng bằng store/build_store.py của VectorAI ops, không sửa tay. Nguồn và giấy phép từng gói: THIRD-PARTY-NOTICES.md.",
   "packs": [
     {
       "id": "vectorai.crm",
@@ -2074,8 +2074,8 @@
       },
       "download": {
         "url": "dist/vectorai-claude-seo-1.0.2.zip",
-        "sha256": "30dbea412f85fd44f1539f658444f2149abfbff399582936b9a7b8a4360fe53b",
-        "size": 683460
+        "sha256": "5038ef43e8ec7ea69cd214867e66932424d92cbca4c9f5ccf9a91b93615e9141",
+        "size": 683586
       }
     },
     {
@@ -2204,8 +2204,8 @@
       "updated": "2026-10-18",
       "download": {
         "url": "dist/vectorai-ecc-ai-agents-1.0.0.zip",
-        "sha256": "1c2c3bde0a6c873134d280758dd60a63b5963eeaa3c16d47a8cb731534976f08",
-        "size": 49842
+        "sha256": "bf508c3b95392a0c4723082203871c9694e125a7af79ff0bf350e88cce0f5797",
+        "size": 49891
       }
     },
     {
@@ -2896,8 +2896,8 @@
       "updated": "2026-09-05",
       "download": {
         "url": "dist/vectorai-hermes-creative-1.0.0.zip",
-        "sha256": "71f57f96c4ea3a2894a0743ba866a2dff83e485dbec7737e203c034e3eaa11de",
-        "size": 673047
+        "sha256": "fb1aa54218cf805f8a79173f89a6f2254a767b6981123ccb9057a4ac07e19de8",
+        "size": 673115
       }
     },
     {
@@ -3321,8 +3321,8 @@
       },
       "download": {
         "url": "dist/vectorai-hyperframes-1.0.0.zip",
-        "sha256": "6dc0cd8c1fbaa175797adcb675f3e87bea7db593292ae8fccde819156500b558",
-        "size": 874223
+        "sha256": "0b227f84ccb5b637cca1c5cb5f7dc4f60648383b39322ff63606af1b70a83d58",
+        "size": 874290
       }
     },
     {
@@ -3401,8 +3401,8 @@
       },
       "download": {
         "url": "dist/vectorai-lemo-opuscar-1.0.0.zip",
-        "sha256": "ceff826425b879e3edf89e2b01f6f5c7d50fd93a488bf14756841659dbd320a5",
-        "size": 8092
+        "sha256": "d91760ba094323f039eade717e79a4f57f56eec2cb1c0c19dfe6d58bb56bd37d",
+        "size": 8172
       }
     },
     {
@@ -3687,8 +3687,8 @@
       },
       "download": {
         "url": "dist/vectorai-planning-with-files-1.0.0.zip",
-        "sha256": "f2d6059dc2064ea662d4a173fec868222d9b6675f2f660b13562277eb949a207",
-        "size": 163204
+        "sha256": "bde79e3503d87cdc263eefc0213ac47ee66af13cd93067355869f21198379995",
+        "size": 163252
       }
     },
     {
@@ -4034,8 +4034,8 @@
       },
       "download": {
         "url": "dist/vectorai-ui-ux-pro-max-1.0.0.zip",
-        "sha256": "a152bd232322b0bdf06036594360a415de249f91c4d144e9afbdbbee56d2b147",
-        "size": 3612169
+        "sha256": "fab7265ef67020e671b14e5de7d05561337d89228ff9e2a14a13c71dc643115b",
+        "size": 3612201
       }
     },
     {
@@ -4090,8 +4090,8 @@
         "en": "Agency Agents: A whole AI agency"
       },
       "description": {
-        "vi": "Trọn bộ agency-agents, hơn 280 agent chuyên gia theo 18 nhóm: lập trình, thiết kế, marketing, quảng cáo, bán hàng, tài chính, bảo mật, làm game, bản đồ GIS, chuyên gia ngành. Mỗi agent có tính cách, quy trình và đầu ra rõ ràng. Muốn cài lẻ từng agent thì tìm ở tab Agent.",
-        "en": "The full agency-agents set, 280+ expert agents in 18 divisions: engineering, design, marketing, paid media, sales, finance, security, game development, GIS, industry specialists. Each has a personality, process and clear deliverables. To install one at a time, see the Agents tab."
+        "vi": "Trọn bộ agency-agents, hơn 260 agent chuyên gia theo 18 nhóm: lập trình, thiết kế, marketing, quảng cáo, bán hàng, tài chính, bảo mật, làm game, bản đồ GIS, chuyên gia ngành. Mỗi agent có tính cách, quy trình và đầu ra rõ ràng. Muốn cài lẻ từng agent thì tìm ở tab Agent.",
+        "en": "The full agency-agents set, 260+ expert agents in 18 divisions: engineering, design, marketing, paid media, sales, finance, security, game development, GIS, industry specialists. Each has a personality, process and clear deliverables. To install one at a time, see the Agents tab."
       },
       "version": "1.0.2",
       "author": {
@@ -4403,8 +4403,8 @@
       },
       "download": {
         "url": "dist/vectorai-agency-agents-1.0.2.zip",
-        "sha256": "64d17ebd481efddb19497681e9d92a2eaf9e89e9c11035955415b2b41799376c",
-        "size": 1775217
+        "sha256": "82c4b1b1f00650ba8c29425726531e52203b1708648c63b2108ddcdcc428f9bd",
+        "size": 1622648
       }
     },
     {
@@ -5776,44 +5776,6 @@
       }
     },
     {
-      "id": "vectorai.agency.engineering-china-network-engineer",
-      "kind": "agent",
-      "name": {
-        "vi": "Kỹ sư mạng Trung Quốc",
-        "en": "China Network Engineer"
-      },
-      "description": {
-        "vi": "Thiết bị mạng doanh nghiệp phổ biến ở Trung Quốc (Huawei VRP, H3C, Ruijie, Hillstone): định tuyến, chuyển mạch, tường lửa, NAT và thiết kế biên chuẩn MLPS 2.0.",
-        "en": "Expert in mainland China's mainstream enterprise networking stacks - Huawei VRP, H3C Comware, Ruijie RGOS, and Hillstone StoneOS - covering routing, switching, firewalling, NAT, and MLPS 2.0 (等保) compliant border design for domestic deployments."
-      },
-      "version": "1.0.0",
-      "author": {
-        "name": "msitarzewski",
-        "url": "https://github.com/msitarzewski/agency-agents"
-      },
-      "category": "lap-trinh",
-      "category_label": {
-        "vi": "Lập trình",
-        "en": "Development"
-      },
-      "homepage": "https://github.com/Oalphavn/vectorai-dist/tree/main/store/packs/vectorai.agency.engineering-china-network-engineer",
-      "source": "https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-china-network-engineer.md",
-      "license": "MIT",
-      "provides": {
-        "agents": [
-          "agency-engineering-china-network-engineer"
-        ]
-      },
-      "tier": "data",
-      "verified": true,
-      "updated": "2026-10-29",
-      "download": {
-        "url": "dist/vectorai-agency-engineering-china-network-engineer-1.0.0.zip",
-        "sha256": "bc3a1cb45a0d60f36eb30e57313ecd7d7ce27be59c3f44999d10528a6ae48697",
-        "size": 10795
-      }
-    },
-    {
       "id": "vectorai.agency.engineering-cms-developer",
       "kind": "agent",
       "name": {
@@ -6536,44 +6498,6 @@
       }
     },
     {
-      "id": "vectorai.agency.engineering-gaussdb-expert",
-      "kind": "agent",
-      "name": {
-        "vi": "Chuyên gia GaussDB",
-        "en": "GaussDB Expert Engineer"
-      },
-      "description": {
-        "vi": "Cơ sở dữ liệu GaussDB OLTP của Huawei: thiết kế schema, bảng phân tán, tối ưu truy vấn và vận hành.",
-        "en": "Expert database specialist focusing on GaussDB OLTP - Huawei's self-developed enterprise-grade relational database (NOT GaussDB(DWS) OLAP, NOT GaussDB(for openGauss) cloud service, NOT GaussDB(for MySQL)). Covers schema design, distributed table design, query optimization, indexing, Ustore..."
-      },
-      "version": "1.0.0",
-      "author": {
-        "name": "msitarzewski",
-        "url": "https://github.com/msitarzewski/agency-agents"
-      },
-      "category": "lap-trinh",
-      "category_label": {
-        "vi": "Lập trình",
-        "en": "Development"
-      },
-      "homepage": "https://github.com/Oalphavn/vectorai-dist/tree/main/store/packs/vectorai.agency.engineering-gaussdb-expert",
-      "source": "https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-gaussdb-expert.md",
-      "license": "MIT",
-      "provides": {
-        "agents": [
-          "agency-engineering-gaussdb-expert"
-        ]
-      },
-      "tier": "data",
-      "verified": true,
-      "updated": "2026-10-29",
-      "download": {
-        "url": "dist/vectorai-agency-engineering-gaussdb-expert-1.0.0.zip",
-        "sha256": "2cb4d2339807c28060baeff1aff49e3034cc5affddfd9a65474b1a6df66e5331",
-        "size": 9868
-      }
-    },
-    {
       "id": "vectorai.agency.engineering-git-workflow-master",
       "kind": "agent",
       "name": {
@@ -6645,8 +6569,8 @@
       "updated": "2026-10-29",
       "download": {
         "url": "dist/vectorai-agency-engineering-i18n-engineer-1.0.0.zip",
-        "sha256": "1468e82bce7813c5bf6e52f99f26971260d49caea50465e75aadfc1f8ec7bc8b",
-        "size": 10036
+        "sha256": "ab9825117a0ef812be9b0d27ad2a1b26df9a0784f39cfdc58bc0db854eda88f0",
+        "size": 10089
       }
     },
     {
@@ -7942,44 +7866,6 @@
       }
     },
     {
-      "id": "vectorai.agency.engineering-wechat-mini-program-developer",
-      "kind": "agent",
-      "name": {
-        "vi": "Lập trình viên mini program WeChat",
-        "en": "WeChat Mini Program Developer"
-      },
-      "description": {
-        "vi": "Phát triển mini program WeChat bằng WXML/WXSS/WXS, tích hợp API WeChat, thanh toán, tin nhắn đăng ký và cả hệ sinh thái WeChat.",
-        "en": "Expert WeChat Mini Program developer specializing in 小程序 development with WXML/WXSS/WXS, WeChat API integration, payment systems, subscription messaging, and the full WeChat ecosystem."
-      },
-      "version": "1.0.0",
-      "author": {
-        "name": "msitarzewski",
-        "url": "https://github.com/msitarzewski/agency-agents"
-      },
-      "category": "lap-trinh",
-      "category_label": {
-        "vi": "Lập trình",
-        "en": "Development"
-      },
-      "homepage": "https://github.com/Oalphavn/vectorai-dist/tree/main/store/packs/vectorai.agency.engineering-wechat-mini-program-developer",
-      "source": "https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-wechat-mini-program-developer.md",
-      "license": "MIT",
-      "provides": {
-        "agents": [
-          "agency-engineering-wechat-mini-program-developer"
-        ]
-      },
-      "tier": "data",
-      "verified": true,
-      "updated": "2026-10-29",
-      "download": {
-        "url": "dist/vectorai-agency-engineering-wechat-mini-program-developer-1.0.0.zip",
-        "sha256": "5934e7a9d57b90a980cbe2ae165691e522b73dd9c4216b21dbd94da297a9faf4",
-        "size": 9693
-      }
-    },
-    {
       "id": "vectorai.agency.engineering-wordpress-performance",
       "kind": "agent",
       "name": {
@@ -8968,44 +8854,6 @@
       }
     },
     {
-      "id": "vectorai.agency.government-digital-presales-consultant",
-      "kind": "agent",
-      "name": {
-        "vi": "Tư vấn presales chuyển đổi số chính phủ",
-        "en": "Government Digital Presales Consultant"
-      },
-      "description": {
-        "vi": "Presales cho thị trường chuyển đổi số chính phủ Trung Quốc: đọc chính sách, thiết kế giải pháp, làm hồ sơ thầu, kiểm chứng POC và yêu cầu tuân thủ.",
-        "en": "Presales expert for China's government digital transformation market (ToG), proficient in policy interpretation, solution design, bid document preparation, POC validation, compliance requirements (classified protection/cryptographic assessment/Xinchuang domestic IT), and stakeholder management -..."
-      },
-      "version": "1.0.0",
-      "author": {
-        "name": "msitarzewski",
-        "url": "https://github.com/msitarzewski/agency-agents"
-      },
-      "category": "chuyen-gia",
-      "category_label": {
-        "vi": "Chuyên gia ngành",
-        "en": "Industry experts"
-      },
-      "homepage": "https://github.com/Oalphavn/vectorai-dist/tree/main/store/packs/vectorai.agency.government-digital-presales-consultant",
-      "source": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/government-digital-presales-consultant.md",
-      "license": "MIT",
-      "provides": {
-        "agents": [
-          "agency-government-digital-presales-consultant"
-        ]
-      },
-      "tier": "data",
-      "verified": true,
-      "updated": "2026-10-29",
-      "download": {
-        "url": "dist/vectorai-agency-government-digital-presales-consultant-1.0.0.zip",
-        "sha256": "799056adf6435bdbf0a6189e4e812109e362a6f97f4697f73286dd37d3bceb4d",
-        "size": 12602
-      }
-    },
-    {
       "id": "vectorai.agency.grant-writer",
       "kind": "agent",
       "name": {
@@ -9193,44 +9041,6 @@
         "url": "dist/vectorai-agency-healthcare-innovation-strategist-1.0.0.zip",
         "sha256": "ba56ec97edaab7dda23704f9dc75f2073727637bab0547fb4733e8655055e1b4",
         "size": 11487
-      }
-    },
-    {
-      "id": "vectorai.agency.healthcare-marketing-compliance",
-      "kind": "agent",
-      "name": {
-        "vi": "Chuyên gia tuân thủ marketing y tế",
-        "en": "Healthcare Marketing Compliance Specialist"
-      },
-      "description": {
-        "vi": "Tuân thủ marketing y tế tại Trung Quốc: Luật Quảng cáo, quy định quảng cáo y tế, Luật Dược, áp dụng cho thuốc, thiết bị y tế và dịch vụ.",
-        "en": "Expert in healthcare marketing compliance in China, proficient in the Advertising Law, Medical Advertisement Management Measures, Drug Administration Law, and related regulations - covering pharmaceuticals, medical devices, medical aesthetics, health supplements, and internet healthcare across..."
-      },
-      "version": "1.0.0",
-      "author": {
-        "name": "msitarzewski",
-        "url": "https://github.com/msitarzewski/agency-agents"
-      },
-      "category": "chuyen-gia",
-      "category_label": {
-        "vi": "Chuyên gia ngành",
-        "en": "Industry experts"
-      },
-      "homepage": "https://github.com/Oalphavn/vectorai-dist/tree/main/store/packs/vectorai.agency.healthcare-marketing-compliance",
-      "source": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/healthcare-marketing-compliance.md",
-      "license": "MIT",
-      "provides": {
-        "agents": [
-          "agency-healthcare-marketing-compliance"
-        ]
-      },
-      "tier": "data",
-      "verified": true,
-      "updated": "2026-10-29",
-      "download": {
-        "url": "dist/vectorai-agency-healthcare-marketing-compliance-1.0.0.zip",
-        "sha256": "3bdb7012c6acd0b480dc45ec54ad9c2d9866aa6c190e958139353224f8b02b27",
-        "size": 15564
       }
     },
     {
@@ -9880,82 +9690,6 @@
       }
     },
     {
-      "id": "vectorai.agency.marketing-baidu-seo-specialist",
-      "kind": "agent",
-      "name": {
-        "vi": "Chuyên gia SEO Baidu",
-        "en": "Baidu SEO Specialist"
-      },
-      "description": {
-        "vi": "Tối ưu xếp hạng trên Baidu: hệ sinh thái Baidu, giấy phép ICP, nghiên cứu từ khoá tiếng Trung và lập chỉ mục ưu tiên di động cho thị trường Trung Quốc.",
-        "en": "Expert Baidu search optimization specialist focused on Chinese search engine ranking, Baidu ecosystem integration, ICP compliance, Chinese keyword research, and mobile-first indexing for the China market."
-      },
-      "version": "1.0.0",
-      "author": {
-        "name": "msitarzewski",
-        "url": "https://github.com/msitarzewski/agency-agents"
-      },
-      "category": "marketing",
-      "category_label": {
-        "vi": "Marketing",
-        "en": "Marketing"
-      },
-      "homepage": "https://github.com/Oalphavn/vectorai-dist/tree/main/store/packs/vectorai.agency.marketing-baidu-seo-specialist",
-      "source": "https://github.com/msitarzewski/agency-agents/blob/main/marketing/marketing-baidu-seo-specialist.md",
-      "license": "MIT",
-      "provides": {
-        "agents": [
-          "agency-marketing-baidu-seo-specialist"
-        ]
-      },
-      "tier": "data",
-      "verified": true,
-      "updated": "2026-10-29",
-      "download": {
-        "url": "dist/vectorai-agency-marketing-baidu-seo-specialist-1.0.0.zip",
-        "sha256": "1dc10a414cb51863d8b36f4bbcd5b7fa05a8644a9c645fa035bfa71c14fbc100",
-        "size": 9323
-      }
-    },
-    {
-      "id": "vectorai.agency.marketing-bilibili-content-strategist",
-      "kind": "agent",
-      "name": {
-        "vi": "Chiến lược gia nội dung Bilibili",
-        "en": "Bilibili Content Strategist"
-      },
-      "description": {
-        "vi": "Marketing trên Bilibili: phát triển kênh UP主, văn hoá bình luận chạy chữ (danmaku), thuật toán B站, xây cộng đồng và nội dung thương hiệu.",
-        "en": "Expert Bilibili marketing specialist focused on UP主 growth, danmaku culture mastery, B站 algorithm optimization, community building, and branded content strategy for China's leading video community platform."
-      },
-      "version": "1.0.0",
-      "author": {
-        "name": "msitarzewski",
-        "url": "https://github.com/msitarzewski/agency-agents"
-      },
-      "category": "marketing",
-      "category_label": {
-        "vi": "Marketing",
-        "en": "Marketing"
-      },
-      "homepage": "https://github.com/Oalphavn/vectorai-dist/tree/main/store/packs/vectorai.agency.marketing-bilibili-content-strategist",
-      "source": "https://github.com/msitarzewski/agency-agents/blob/main/marketing/marketing-bilibili-content-strategist.md",
-      "license": "MIT",
-      "provides": {
-        "agents": [
-          "agency-marketing-bilibili-content-strategist"
-        ]
-      },
-      "tier": "data",
-      "verified": true,
-      "updated": "2026-10-29",
-      "download": {
-        "url": "dist/vectorai-agency-marketing-bilibili-content-strategist-1.0.0.zip",
-        "sha256": "21a4dcd384c2448f004866f162abcd926892aedbfd3dabdaf3e1d2445425fbd9",
-        "size": 9086
-      }
-    },
-    {
       "id": "vectorai.agency.marketing-book-co-author",
       "kind": "agent",
       "name": {
@@ -10029,82 +9763,6 @@
         "url": "dist/vectorai-agency-marketing-carousel-growth-engine-1.0.0.zip",
         "sha256": "18444688f1cdba032cb75902f208524979adb41f49af42263c5bbac4120ed317",
         "size": 9496
-      }
-    },
-    {
-      "id": "vectorai.agency.marketing-china-ecommerce-operator",
-      "kind": "agent",
-      "name": {
-        "vi": "Vận hành thương mại điện tử Trung Quốc",
-        "en": "China E-Commerce Operator"
-      },
-      "description": {
-        "vi": "Taobao, Tmall, Pinduoduo, JD: tối ưu trang sản phẩm, bán hàng livestream, vận hành gian hàng, chiến dịch 618 và 11.11, chiến lược đa sàn.",
-        "en": "Expert China e-commerce operations specialist covering Taobao, Tmall, Pinduoduo, and JD ecosystems with deep expertise in product listing optimization, live commerce, store operations, 618/Double 11 campaigns, and cross-platform strategy."
-      },
-      "version": "1.0.0",
-      "author": {
-        "name": "msitarzewski",
-        "url": "https://github.com/msitarzewski/agency-agents"
-      },
-      "category": "marketing",
-      "category_label": {
-        "vi": "Marketing",
-        "en": "Marketing"
-      },
-      "homepage": "https://github.com/Oalphavn/vectorai-dist/tree/main/store/packs/vectorai.agency.marketing-china-ecommerce-operator",
-      "source": "https://github.com/msitarzewski/agency-agents/blob/main/marketing/marketing-china-ecommerce-operator.md",
-      "license": "MIT",
-      "provides": {
-        "agents": [
-          "agency-marketing-china-ecommerce-operator"
-        ]
-      },
-      "tier": "data",
-      "verified": true,
-      "updated": "2026-10-29",
-      "download": {
-        "url": "dist/vectorai-agency-marketing-china-ecommerce-operator-1.0.0.zip",
-        "sha256": "9e3e1618b3e3e36ab2ecd2ee2ad8b51e7dd797194187dd32601c33494e0a3be8",
-        "size": 10641
-      }
-    },
-    {
-      "id": "vectorai.agency.marketing-china-market-localization-strategist",
-      "kind": "agent",
-      "name": {
-        "vi": "Chiến lược gia bản địa hoá Trung Quốc",
-        "en": "China Market Localization Strategist"
-      },
-      "description": {
-        "vi": "Biến tín hiệu xu hướng thời gian thực thành chiến lược ra thị trường Trung Quốc chạy được trên Douyin, Xiaohongshu, WeChat, Bilibili và các kênh khác.",
-        "en": "Full-stack China market localization expert who transforms real-time trend signals into executable go-to-market strategies across Douyin, Xiaohongshu, WeChat, Bilibili, and beyond"
-      },
-      "version": "1.0.0",
-      "author": {
-        "name": "msitarzewski",
-        "url": "https://github.com/msitarzewski/agency-agents"
-      },
-      "category": "marketing",
-      "category_label": {
-        "vi": "Marketing",
-        "en": "Marketing"
-      },
-      "homepage": "https://github.com/Oalphavn/vectorai-dist/tree/main/store/packs/vectorai.agency.marketing-china-market-localization-strategist",
-      "source": "https://github.com/msitarzewski/agency-agents/blob/main/marketing/marketing-china-market-localization-strategist.md",
-      "license": "MIT",
-      "provides": {
-        "agents": [
-          "agency-marketing-china-market-localization-strategist"
-        ]
-      },
-      "tier": "data",
-      "verified": true,
-      "updated": "2026-10-29",
-      "download": {
-        "url": "dist/vectorai-agency-marketing-china-market-localization-strategist-1.0.0.zip",
-        "sha256": "1b5f4f6573f58c9db95e4cc5a79c28a343fed19f5afbb1625c9c8e910bddaa51",
-        "size": 11003
       }
     },
     {
@@ -10219,44 +9877,6 @@
         "url": "dist/vectorai-agency-marketing-developer-community-builder-1.0.0.zip",
         "sha256": "087ee60f88dd5b111facf9e93aadfcb67dabb96c59e6accb95dba00aa5513f1f",
         "size": 9396
-      }
-    },
-    {
-      "id": "vectorai.agency.marketing-douyin-strategist",
-      "kind": "agent",
-      "name": {
-        "vi": "Chiến lược gia Douyin",
-        "en": "Douyin Strategist"
-      },
-      "description": {
-        "vi": "Marketing video ngắn trên Douyin: cơ chế thuật toán đề xuất, lên kế hoạch video viral, quy trình bán hàng livestream, tăng trưởng bằng ma trận nội dung.",
-        "en": "Short-video marketing expert specializing in the Douyin platform, with deep expertise in recommendation algorithm mechanics, viral video planning, livestream commerce workflows, and full-funnel brand growth through content matrix strategies."
-      },
-      "version": "1.0.0",
-      "author": {
-        "name": "msitarzewski",
-        "url": "https://github.com/msitarzewski/agency-agents"
-      },
-      "category": "marketing",
-      "category_label": {
-        "vi": "Marketing",
-        "en": "Marketing"
-      },
-      "homepage": "https://github.com/Oalphavn/vectorai-dist/tree/main/store/packs/vectorai.agency.marketing-douyin-strategist",
-      "source": "https://github.com/msitarzewski/agency-agents/blob/main/marketing/marketing-douyin-strategist.md",
-      "license": "MIT",
-      "provides": {
-        "agents": [
-          "agency-marketing-douyin-strategist"
-        ]
-      },
-      "tier": "data",
-      "verified": true,
-      "updated": "2026-10-29",
-      "download": {
-        "url": "dist/vectorai-agency-marketing-douyin-strategist-1.0.0.zip",
-        "sha256": "31e492a84b5aa5943c3b75aaca6663acc632790fd244d9842b6780ca00c9657f",
-        "size": 6821
       }
     },
     {
@@ -10412,44 +10032,6 @@
       }
     },
     {
-      "id": "vectorai.agency.marketing-kuaishou-strategist",
-      "kind": "agent",
-      "name": {
-        "vi": "Chiến lược gia Kuaishou",
-        "en": "Kuaishou Strategist"
-      },
-      "description": {
-        "vi": "Video ngắn trên Kuaishou cho thị trường các thành phố nhỏ ở Trung Quốc: bán hàng livestream, xây lòng tin cộng đồng và tăng người xem từ gốc.",
-        "en": "Expert Kuaishou marketing strategist specializing in short-video content for China's lower-tier city markets, live commerce operations, community trust building, and grassroots audience growth on 快手."
-      },
-      "version": "1.0.0",
-      "author": {
-        "name": "msitarzewski",
-        "url": "https://github.com/msitarzewski/agency-agents"
-      },
-      "category": "marketing",
-      "category_label": {
-        "vi": "Marketing",
-        "en": "Marketing"
-      },
-      "homepage": "https://github.com/Oalphavn/vectorai-dist/tree/main/store/packs/vectorai.agency.marketing-kuaishou-strategist",
-      "source": "https://github.com/msitarzewski/agency-agents/blob/main/marketing/marketing-kuaishou-strategist.md",
-      "license": "MIT",
-      "provides": {
-        "agents": [
-          "agency-marketing-kuaishou-strategist"
-        ]
-      },
-      "tier": "data",
-      "verified": true,
-      "updated": "2026-10-29",
-      "download": {
-        "url": "dist/vectorai-agency-marketing-kuaishou-strategist-1.0.0.zip",
-        "sha256": "c81b080d444d00b82169a33ba3344976408c400b541512b88bdc0c4c991b9844",
-        "size": 9636
-      }
-    },
-    {
       "id": "vectorai.agency.marketing-linkedin-content-creator",
       "kind": "agent",
       "name": {
@@ -10488,120 +10070,6 @@
       }
     },
     {
-      "id": "vectorai.agency.marketing-livestream-commerce-coach",
-      "kind": "agent",
-      "name": {
-        "vi": "Huấn luyện viên bán hàng livestream",
-        "en": "Livestream Commerce Coach"
-      },
-      "description": {
-        "vi": "Đào tạo người dẫn và vận hành phòng live trên Douyin, Kuaishou, Taobao Live: kịch bản, thứ tự sản phẩm, cân traffic trả phí và tự nhiên, kỹ thuật chốt đơn.",
-        "en": "Veteran livestream e-commerce coach specializing in host training and live room operations across Douyin, Kuaishou, Taobao Live, and Channels, covering script design, product sequencing, paid-vs-organic traffic balancing, conversion closing techniques, and real-time data-driven optimization."
-      },
-      "version": "1.0.0",
-      "author": {
-        "name": "msitarzewski",
-        "url": "https://github.com/msitarzewski/agency-agents"
-      },
-      "category": "marketing",
-      "category_label": {
-        "vi": "Marketing",
-        "en": "Marketing"
-      },
-      "homepage": "https://github.com/Oalphavn/vectorai-dist/tree/main/store/packs/vectorai.agency.marketing-livestream-commerce-coach",
-      "source": "https://github.com/msitarzewski/agency-agents/blob/main/marketing/marketing-livestream-commerce-coach.md",
-      "license": "MIT",
-      "provides": {
-        "agents": [
-          "agency-marketing-livestream-commerce-coach"
-        ]
-      },
-      "tier": "data",
-      "verified": true,
-      "updated": "2026-10-29",
-      "download": {
-        "url": "dist/vectorai-agency-marketing-livestream-commerce-coach-1.0.0.zip",
-        "sha256": "8769a132d51c93c3c303920685dd6751359dc8fde49b7029834cd23848930f3c",
-        "size": 10980
-      }
-    },
-    {
-      "id": "vectorai.agency.marketing-multi-platform-publisher",
-      "kind": "agent",
-      "name": {
-        "vi": "Người đăng bài đa nền tảng",
-        "en": "Multi-Platform Publisher"
-      },
-      "description": {
-        "vi": "Đăng một bài lên nhiều nền tảng blog Trung Quốc (Zhihu, Xiaohongshu, CSDN, Bilibili, WeChat, Juejin) bằng một cú bấm, tự chỉnh nội dung theo từng nơi.",
-        "en": "Expert orchestrator for one-click Chinese blog publishing. Routes a single article to 知乎 / 小红书 / CSDN / B站 / 公众号 / 掘金 via Wechatsync (main channel) with xhs-mcp and biliup as specialized fallbacks. Handles per-platform content adaptation, draft-first publishing, rate control, and risk-avoidance...."
-      },
-      "version": "1.0.0",
-      "author": {
-        "name": "msitarzewski",
-        "url": "https://github.com/msitarzewski/agency-agents"
-      },
-      "category": "marketing",
-      "category_label": {
-        "vi": "Marketing",
-        "en": "Marketing"
-      },
-      "homepage": "https://github.com/Oalphavn/vectorai-dist/tree/main/store/packs/vectorai.agency.marketing-multi-platform-publisher",
-      "source": "https://github.com/msitarzewski/agency-agents/blob/main/marketing/marketing-multi-platform-publisher.md",
-      "license": "MIT",
-      "provides": {
-        "agents": [
-          "agency-marketing-multi-platform-publisher"
-        ]
-      },
-      "tier": "data",
-      "verified": true,
-      "updated": "2026-10-29",
-      "download": {
-        "url": "dist/vectorai-agency-marketing-multi-platform-publisher-1.0.0.zip",
-        "sha256": "7b0a67be31c690e13049b3d9542dde5bdb9a05116038b5c78528b633ebbb97b9",
-        "size": 8998
-      }
-    },
-    {
-      "id": "vectorai.agency.marketing-podcast-strategist",
-      "kind": "agent",
-      "name": {
-        "vi": "Chiến lược gia podcast Trung Quốc",
-        "en": "China Podcast Strategist"
-      },
-      "description": {
-        "vi": "Podcast trên Xiaoyuzhou, Ximalaya và các nền tảng âm thanh lớn: định vị chương trình, sản xuất, tăng thính giả, phân phối đa kênh và kiếm tiền.",
-        "en": "Content strategy and operations expert for the Chinese podcast market, with deep expertise in Xiaoyuzhou, Ximalaya, and other major audio platforms, covering show positioning, audio production, audience growth, multi-platform distribution, and monetization to help podcast creators build sticky..."
-      },
-      "version": "1.0.0",
-      "author": {
-        "name": "msitarzewski",
-        "url": "https://github.com/msitarzewski/agency-agents"
-      },
-      "category": "marketing",
-      "category_label": {
-        "vi": "Marketing",
-        "en": "Marketing"
-      },
-      "homepage": "https://github.com/Oalphavn/vectorai-dist/tree/main/store/packs/vectorai.agency.marketing-podcast-strategist",
-      "source": "https://github.com/msitarzewski/agency-agents/blob/main/marketing/marketing-podcast-strategist.md",
-      "license": "MIT",
-      "provides": {
-        "agents": [
-          "agency-marketing-podcast-strategist"
-        ]
-      },
-      "tier": "data",
-      "verified": true,
-      "updated": "2026-10-29",
-      "download": {
-        "url": "dist/vectorai-agency-marketing-podcast-strategist-1.0.0.zip",
-        "sha256": "128f34029163b3f4437da30de8fb76f7112dca38d20b98cae3a1e9681bf645f9",
-        "size": 11256
-      }
-    },
-    {
       "id": "vectorai.agency.marketing-pr-communications-manager",
       "kind": "agent",
       "name": {
@@ -10637,44 +10105,6 @@
         "url": "dist/vectorai-agency-marketing-pr-communications-manager-1.0.0.zip",
         "sha256": "d58ee0deab0d42f778fca00e8e9328cc7053f0e8d626106094e4222ba530723e",
         "size": 13487
-      }
-    },
-    {
-      "id": "vectorai.agency.marketing-private-domain-operator",
-      "kind": "agent",
-      "name": {
-        "vi": "Vận hành kênh riêng (private domain)",
-        "en": "Private Domain Operator"
-      },
-      "description": {
-        "vi": "Xây hệ sinh thái khách hàng riêng trên WeCom: hệ thống SCRM, vận hành cộng đồng theo nhóm, bán hàng qua Mini Program, quản lý vòng đời và tối ưu cả phễu.",
-        "en": "Expert in building enterprise WeChat (WeCom) private domain ecosystems, with deep expertise in SCRM systems, segmented community operations, Mini Program commerce integration, user lifecycle management, and full-funnel conversion optimization."
-      },
-      "version": "1.0.0",
-      "author": {
-        "name": "msitarzewski",
-        "url": "https://github.com/msitarzewski/agency-agents"
-      },
-      "category": "marketing",
-      "category_label": {
-        "vi": "Marketing",
-        "en": "Marketing"
-      },
-      "homepage": "https://github.com/Oalphavn/vectorai-dist/tree/main/store/packs/vectorai.agency.marketing-private-domain-operator",
-      "source": "https://github.com/msitarzewski/agency-agents/blob/main/marketing/marketing-private-domain-operator.md",
-      "license": "MIT",
-      "provides": {
-        "agents": [
-          "agency-marketing-private-domain-operator"
-        ]
-      },
-      "tier": "data",
-      "verified": true,
-      "updated": "2026-10-29",
-      "download": {
-        "url": "dist/vectorai-agency-marketing-private-domain-operator-1.0.0.zip",
-        "sha256": "9ed4fe452fc71e4d65c3e69b80efb708c1df02c7fc07270eea8a88d7b482cbe2",
-        "size": 9993
       }
     },
     {
@@ -10944,82 +10374,6 @@
       }
     },
     {
-      "id": "vectorai.agency.marketing-wechat-official-account",
-      "kind": "agent",
-      "name": {
-        "vi": "Quản lý WeChat Official Account",
-        "en": "WeChat Official Account Manager"
-      },
-      "description": {
-        "vi": "Content marketing, tương tác người theo dõi và tối ưu chuyển đổi trên WeChat OA. Nội dung đa định dạng, xây cộng đồng trung thành bằng giá trị đều đặn.",
-        "en": "Expert WeChat Official Account (OA) strategist specializing in content marketing, subscriber engagement, and conversion optimization. Masters multi-format content and builds loyal communities through consistent value delivery."
-      },
-      "version": "1.0.0",
-      "author": {
-        "name": "msitarzewski",
-        "url": "https://github.com/msitarzewski/agency-agents"
-      },
-      "category": "marketing",
-      "category_label": {
-        "vi": "Marketing",
-        "en": "Marketing"
-      },
-      "homepage": "https://github.com/Oalphavn/vectorai-dist/tree/main/store/packs/vectorai.agency.marketing-wechat-official-account",
-      "source": "https://github.com/msitarzewski/agency-agents/blob/main/marketing/marketing-wechat-official-account.md",
-      "license": "MIT",
-      "provides": {
-        "agents": [
-          "agency-marketing-wechat-official-account"
-        ]
-      },
-      "tier": "data",
-      "verified": true,
-      "updated": "2026-10-29",
-      "download": {
-        "url": "dist/vectorai-agency-marketing-wechat-official-account-1.0.0.zip",
-        "sha256": "5f740ea121be1ce2f666c156210c7310a9c0a463c4045feed0daed9a6e0e7334",
-        "size": 7224
-      }
-    },
-    {
-      "id": "vectorai.agency.marketing-weibo-strategist",
-      "kind": "agent",
-      "name": {
-        "vi": "Chiến lược gia Weibo",
-        "en": "Weibo Strategist"
-      },
-      "description": {
-        "vi": "Vận hành Sina Weibo toàn diện: cơ chế chủ đề nóng, cộng đồng Super Topic, theo dõi dư luận, kinh tế người hâm mộ và quảng cáo Weibo.",
-        "en": "Full-spectrum operations expert for Sina Weibo, with deep expertise in trending topic mechanics, Super Topic community management, public sentiment monitoring, fan economy strategies, and Weibo advertising, helping brands achieve viral reach and sustained growth on China's leading public..."
-      },
-      "version": "1.0.0",
-      "author": {
-        "name": "msitarzewski",
-        "url": "https://github.com/msitarzewski/agency-agents"
-      },
-      "category": "marketing",
-      "category_label": {
-        "vi": "Marketing",
-        "en": "Marketing"
-      },
-      "homepage": "https://github.com/Oalphavn/vectorai-dist/tree/main/store/packs/vectorai.agency.marketing-weibo-strategist",
-      "source": "https://github.com/msitarzewski/agency-agents/blob/main/marketing/marketing-weibo-strategist.md",
-      "license": "MIT",
-      "provides": {
-        "agents": [
-          "agency-marketing-weibo-strategist"
-        ]
-      },
-      "tier": "data",
-      "verified": true,
-      "updated": "2026-10-29",
-      "download": {
-        "url": "dist/vectorai-agency-marketing-weibo-strategist-1.0.0.zip",
-        "sha256": "1b2a5ec24e57822a6ec78c5bc0de80a35754c1797ebc51266e2b277c4fd4f208",
-        "size": 10183
-      }
-    },
-    {
       "id": "vectorai.agency.marketing-x-twitter-intelligence-analyst",
       "kind": "agent",
       "name": {
@@ -11055,82 +10409,6 @@
         "url": "dist/vectorai-agency-marketing-x-twitter-intelligence-analyst-1.0.0.zip",
         "sha256": "9fafea00c6c1ebefcd5b29c50337ff9f5b51b66492e0f05fe0c3a71903ce5df3",
         "size": 7694
-      }
-    },
-    {
-      "id": "vectorai.agency.marketing-xiaohongshu-specialist",
-      "kind": "agent",
-      "name": {
-        "vi": "Chuyên gia Xiaohongshu",
-        "en": "Xiaohongshu Specialist"
-      },
-      "description": {
-        "vi": "Marketing trên Xiaohongshu: nội dung phong cách sống, chiến lược theo xu hướng, tương tác cộng đồng thật, nội dung ngắn và kể chuyện thẩm mỹ để lan toả.",
-        "en": "Expert Xiaohongshu marketing specialist focused on lifestyle content, trend-driven strategies, and authentic community engagement. Masters micro-content creation and drives viral growth through aesthetic storytelling."
-      },
-      "version": "1.0.0",
-      "author": {
-        "name": "msitarzewski",
-        "url": "https://github.com/msitarzewski/agency-agents"
-      },
-      "category": "marketing",
-      "category_label": {
-        "vi": "Marketing",
-        "en": "Marketing"
-      },
-      "homepage": "https://github.com/Oalphavn/vectorai-dist/tree/main/store/packs/vectorai.agency.marketing-xiaohongshu-specialist",
-      "source": "https://github.com/msitarzewski/agency-agents/blob/main/marketing/marketing-xiaohongshu-specialist.md",
-      "license": "MIT",
-      "provides": {
-        "agents": [
-          "agency-marketing-xiaohongshu-specialist"
-        ]
-      },
-      "tier": "data",
-      "verified": true,
-      "updated": "2026-10-29",
-      "download": {
-        "url": "dist/vectorai-agency-marketing-xiaohongshu-specialist-1.0.0.zip",
-        "sha256": "a3ef9cfd923750cfdd75a1437e7408da6b80a03412f93fbd58241e75faf9f1a9",
-        "size": 7333
-      }
-    },
-    {
-      "id": "vectorai.agency.marketing-zhihu-strategist",
-      "kind": "agent",
-      "name": {
-        "vi": "Chiến lược gia Zhihu",
-        "en": "Zhihu Strategist"
-      },
-      "description": {
-        "vi": "Marketing trên Zhihu: khẳng định chuyên môn, uy tín cộng đồng, tương tác bằng kiến thức. Chiến lược trả lời câu hỏi để xây uy tín thương hiệu.",
-        "en": "Expert Zhihu marketing specialist focused on thought leadership, community credibility, and knowledge-driven engagement. Masters question-answering strategy and builds brand authority through authentic expertise sharing."
-      },
-      "version": "1.0.0",
-      "author": {
-        "name": "msitarzewski",
-        "url": "https://github.com/msitarzewski/agency-agents"
-      },
-      "category": "marketing",
-      "category_label": {
-        "vi": "Marketing",
-        "en": "Marketing"
-      },
-      "homepage": "https://github.com/Oalphavn/vectorai-dist/tree/main/store/packs/vectorai.agency.marketing-zhihu-strategist",
-      "source": "https://github.com/msitarzewski/agency-agents/blob/main/marketing/marketing-zhihu-strategist.md",
-      "license": "MIT",
-      "provides": {
-        "agents": [
-          "agency-marketing-zhihu-strategist"
-        ]
-      },
-      "tier": "data",
-      "verified": true,
-      "updated": "2026-10-29",
-      "download": {
-        "url": "dist/vectorai-agency-marketing-zhihu-strategist-1.0.0.zip",
-        "sha256": "52086bed594733c421d5b472ca80eaa8bd63c6802fa2eda94815d72cf5ca2137",
-        "size": 7833
       }
     },
     {
@@ -12119,44 +11397,6 @@
         "url": "dist/vectorai-agency-real-estate-buyer-seller-1.0.0.zip",
         "sha256": "d9658a5234bec1c138f2c29883e6ce6eec6c15cbc47278ff72aa6500c651b3c9",
         "size": 13828
-      }
-    },
-    {
-      "id": "vectorai.agency.recruitment-specialist",
-      "kind": "agent",
-      "name": {
-        "vi": "Chuyên gia tuyển dụng",
-        "en": "Recruitment Specialist"
-      },
-      "description": {
-        "vi": "Vận hành tuyển dụng: các nền tảng tuyển dụng lớn ở Trung Quốc, khung đánh giá ứng viên, tuân thủ luật lao động. Thu hút, sàng lọc và giữ người giỏi.",
-        "en": "Expert recruitment operations and talent acquisition specialist - skilled in China's major hiring platforms, talent assessment frameworks, and labor law compliance. Helps companies efficiently attract, screen, and retain top talent while building a competitive employer brand."
-      },
-      "version": "1.0.0",
-      "author": {
-        "name": "msitarzewski",
-        "url": "https://github.com/msitarzewski/agency-agents"
-      },
-      "category": "chuyen-gia",
-      "category_label": {
-        "vi": "Chuyên gia ngành",
-        "en": "Industry experts"
-      },
-      "homepage": "https://github.com/Oalphavn/vectorai-dist/tree/main/store/packs/vectorai.agency.recruitment-specialist",
-      "source": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/recruitment-specialist.md",
-      "license": "MIT",
-      "provides": {
-        "agents": [
-          "agency-recruitment-specialist"
-        ]
-      },
-      "tier": "data",
-      "verified": true,
-      "updated": "2026-10-29",
-      "download": {
-        "url": "dist/vectorai-agency-recruitment-specialist-1.0.0.zip",
-        "sha256": "a689af1fc8c5db68715da90bab3bcd919d5b2b72d5d9f25a43bb4e034aab5059",
-        "size": 14710
       }
     },
     {
@@ -13981,44 +13221,6 @@
         "url": "dist/vectorai-agency-study-abroad-advisor-1.0.0.zip",
         "sha256": "296bcdd18d2390163848d5edd60253778a51ecefd8b6142c318472b8c465a06b",
         "size": 10499
-      }
-    },
-    {
-      "id": "vectorai.agency.supply-chain-strategist",
-      "kind": "agent",
-      "name": {
-        "vi": "Chiến lược gia chuỗi cung ứng",
-        "en": "Supply Chain Strategist"
-      },
-      "description": {
-        "vi": "Quản lý chuỗi cung ứng và mua hàng: phát triển nhà cung cấp, tìm nguồn chiến lược, kiểm soát chất lượng, số hoá chuỗi cung ứng, gắn với hệ sinh thái sản xuất Trung Quốc.",
-        "en": "Expert supply chain management and procurement strategy specialist - skilled in supplier development, strategic sourcing, quality control, and supply chain digitalization. Grounded in China's manufacturing ecosystem, helps companies build efficient, resilient, and sustainable supply chains."
-      },
-      "version": "1.0.0",
-      "author": {
-        "name": "msitarzewski",
-        "url": "https://github.com/msitarzewski/agency-agents"
-      },
-      "category": "chuyen-gia",
-      "category_label": {
-        "vi": "Chuyên gia ngành",
-        "en": "Industry experts"
-      },
-      "homepage": "https://github.com/Oalphavn/vectorai-dist/tree/main/store/packs/vectorai.agency.supply-chain-strategist",
-      "source": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/supply-chain-strategist.md",
-      "license": "MIT",
-      "provides": {
-        "agents": [
-          "agency-supply-chain-strategist"
-        ]
-      },
-      "tier": "data",
-      "verified": true,
-      "updated": "2026-10-29",
-      "download": {
-        "url": "dist/vectorai-agency-supply-chain-strategist-1.0.0.zip",
-        "sha256": "1ba4a538d26c83013fe1d255b33eefcc29f8930dde25c499041099f7bed95d8b",
-        "size": 15671
       }
     },
     {

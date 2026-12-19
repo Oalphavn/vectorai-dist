@@ -1,9 +1,9 @@
 ---
 name: "baoyu-infographic"
-description: "Infographics: 21 layouts x 21 styles (信息图, 可视化)."
+description: "Infographics: 21 layouts x 21 styles (đồ hoạ thông tin, trực quan hoá)."
 group: "Hermes · Creative"
 version: 1.56.1
-author: 宝玉 (JimLiu)
+author: Baoyu (JimLiu)
 license: MIT
 platforms: [linux, macos, windows]
 metadata:
@@ -20,7 +20,7 @@ Two dimensions: **layout** (information structure) × **style** (visual aestheti
 
 ## When to Use
 
-Trigger this skill when the user asks to create an infographic, visual summary, information graphic, or uses terms like "信息图", "可视化", or "高密度信息大图". The user provides content (text, file path, URL, or topic) and optionally specifies layout, style, aspect ratio, or language.
+Trigger this skill when the user asks to create an infographic, visual summary, information graphic, or uses terms like "đồ hoạ thông tin", "trực quan hoá", or "đồ hoạ dày thông tin". The user provides content (text, file path, URL, or topic) and optionally specifies layout, style, aspect ratio, or language.
 
 ## Options
 
@@ -119,8 +119,8 @@ If a shortcut has **Prompt Notes**, append them to the generated prompt (Step 5)
 
 | User Keyword | Layout | Recommended Styles | Default Aspect | Prompt Notes |
 |--------------|--------|--------------------|----------------|--------------|
-| 高密度信息大图 / high-density-info | `dense-modules` | `morandi-journal`, `pop-laboratory`, `retro-pop-grid` | portrait | — |
-| 信息图 / infographic | `bento-grid` | `craft-handmade` | landscape | Minimalist: clean canvas, ample whitespace, no complex background textures. Simple cartoon elements and icons only. |
+| đồ hoạ dày thông tin / high-density-info | `dense-modules` | `morandi-journal`, `pop-laboratory`, `retro-pop-grid` | portrait | — |
+| đồ hoạ thông tin / infographic | `bento-grid` | `craft-handmade` | landscape | Minimalist: clean canvas, ample whitespace, no complex background textures. Simple cartoon elements and icons only. |
 
 ## Output Structure
 

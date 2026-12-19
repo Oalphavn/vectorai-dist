@@ -25,19 +25,19 @@ The `store/` folder (index `store/index.json`) is built by VectorAI OS's `tools/
 
 | Loại / Kind | Số gói / Packs |
 |---|---|
-| Trợ lý / Agents | 289 |
+| Trợ lý / Agents | 268 |
 | Kỹ năng / Skills | 41 |
 | Quy trình / Workflows | 4 |
 | Công cụ / Tools | 6 |
 | Kết nối / Connectors | 35 |
 | Gói gộp / Bundles | 1 |
-| **Tổng / Total** | **376** |
+| **Tổng / Total** | **355** |
 
 | Giấy phép / License | Số gói / Packs |
 |---|---|
 | Apache-2.0 | 11 |
 | BSD-3-Clause | 2 |
-| MIT | 363 |
+| MIT | 342 |
 
 Kỹ năng cùng tên ở nhiều gói / Skills with the same name in several packs. Cài cả hai thì gói cài sau đặt kỹ năng vào thư mục `<tên>-2`, hai kỹ năng cùng tên hiển thị. / Installing both puts the later one in `<name>-2`, with the same display name.
 
