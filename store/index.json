@@ -42,7 +42,21 @@
       },
       "icon": "packs/vectorai.crm/assets/crm.png",
       "license": "MIT",
-      "recommended": true
+      "recommended": true,
+      "provides": {
+        "skills": [
+          "cham-soc-khach-hang"
+        ],
+        "agents": [
+          "cs-cham-soc-khach"
+        ],
+        "workflows": [
+          "ra-soat-khach-hang-ngay"
+        ],
+        "plugins": [
+          "crm"
+        ]
+      }
     },
     {
       "id": "vectorai.zalo",
@@ -156,7 +170,15 @@
         "sha256": "253b335aa14f44e5ccf42e94128ee7b154d0b14d79731320e3dd161a20feed62",
         "size": 6407
       },
-      "recommended": true
+      "recommended": true,
+      "provides": {
+        "skills": [
+          "dat-gia-ban"
+        ],
+        "plugins": [
+          "pricing"
+        ]
+      }
     },
     {
       "id": "vectorai.pancake-pos",
@@ -339,6 +361,12 @@
       "homepage": "https://github.com/Oalphavn/vectorai-dist/tree/main/store/packs/vectorai.tts-dropship",
       "provides": {
         "connectors": [
+          "tts-dropship"
+        ],
+        "skills": [
+          "len-don-tts-dropship"
+        ],
+        "plugins": [
           "tts-dropship"
         ]
       },
@@ -1418,7 +1446,12 @@
         "sha256": "6ceb1cf4ab6940e490e65b7462ae07f336e99157013a24dd53e8dd9c18dc7f89",
         "size": 45744
       },
-      "recommended": true
+      "recommended": true,
+      "provides": {
+        "plugins": [
+          "vectorai-gate"
+        ]
+      }
     },
     {
       "id": "vectorai.kakaotalk",
@@ -1489,8 +1522,7 @@
           "skill-creator",
           "claude-automation-recommender",
           "claude-md-improver",
-          "writing-hookify-rules",
-          "claude-security"
+          "writing-hookify-rules"
         ]
       },
       "tier": "code",
@@ -4114,7 +4146,6 @@
           "agency-engineering-ats-validator-architect",
           "agency-engineering-autonomous-optimization-architect",
           "agency-engineering-backend-architect",
-          "agency-engineering-china-network-engineer",
           "agency-engineering-cms-developer",
           "agency-engineering-code-reviewer",
           "agency-engineering-codebase-onboarding-engineer",
@@ -4134,7 +4165,6 @@
           "agency-engineering-filament-optimization-specialist",
           "agency-engineering-finops-engineer",
           "agency-engineering-frontend-developer",
-          "agency-engineering-gaussdb-expert",
           "agency-engineering-git-workflow-master",
           "agency-engineering-i18n-engineer",
           "agency-engineering-identity-access-engineer",
@@ -4171,7 +4201,6 @@
           "agency-engineering-video-streaming-engineer",
           "agency-engineering-voice-ai-integration-engineer",
           "agency-engineering-webassembly-engineer",
-          "agency-engineering-wechat-mini-program-developer",
           "agency-engineering-wordpress-performance",
           "agency-engineering-wordpress-shopping-cart",
           "agency-testing-accessibility-auditor",
@@ -4216,27 +4245,17 @@
           "agency-marketing-agentic-search-optimizer",
           "agency-marketing-ai-citation-strategist",
           "agency-marketing-app-store-optimizer",
-          "agency-marketing-baidu-seo-specialist",
-          "agency-marketing-bilibili-content-strategist",
           "agency-marketing-book-co-author",
           "agency-marketing-carousel-growth-engine",
-          "agency-marketing-china-ecommerce-operator",
-          "agency-marketing-china-market-localization-strategist",
           "agency-marketing-content-creator",
           "agency-marketing-cross-border-ecommerce",
           "agency-marketing-developer-community-builder",
-          "agency-marketing-douyin-strategist",
           "agency-marketing-email-strategist",
           "agency-marketing-global-podcast-strategist",
           "agency-marketing-growth-hacker",
           "agency-marketing-instagram-curator",
-          "agency-marketing-kuaishou-strategist",
           "agency-marketing-linkedin-content-creator",
-          "agency-marketing-livestream-commerce-coach",
-          "agency-marketing-multi-platform-publisher",
-          "agency-marketing-podcast-strategist",
           "agency-marketing-pr-communications-manager",
-          "agency-marketing-private-domain-operator",
           "agency-marketing-reddit-community-builder",
           "agency-marketing-seo-specialist",
           "agency-marketing-short-video-editing-coach",
@@ -4244,11 +4263,7 @@
           "agency-marketing-tiktok-strategist",
           "agency-marketing-twitter-engager",
           "agency-marketing-video-optimization-specialist",
-          "agency-marketing-wechat-official-account",
-          "agency-marketing-weibo-strategist",
           "agency-marketing-x-twitter-intelligence-analyst",
-          "agency-marketing-xiaohongshu-specialist",
-          "agency-marketing-zhihu-strategist",
           "agency-paid-media-auditor",
           "agency-paid-media-creative-strategist",
           "agency-paid-media-paid-social-strategist",
@@ -4345,11 +4360,9 @@
           "agency-data-consolidation-agent",
           "agency-data-privacy-officer",
           "agency-esg-sustainability-officer",
-          "agency-government-digital-presales-consultant",
           "agency-grant-writer",
           "agency-healthcare-aging-parent-care-companion",
           "agency-healthcare-customer-service",
-          "agency-healthcare-marketing-compliance",
           "agency-hospitality-guest-services",
           "agency-hr-onboarding",
           "agency-identity-graph-operator",
@@ -4365,7 +4378,6 @@
           "agency-organizational-psychologist",
           "agency-personal-growth-mentor",
           "agency-real-estate-buyer-seller",
-          "agency-recruitment-specialist",
           "agency-report-distribution-agent",
           "agency-resume-tailor",
           "agency-retail-customer-returns",
@@ -4389,7 +4401,6 @@
           "agency-specialized-strategy-duel-agent",
           "agency-specialized-workflow-architect",
           "agency-study-abroad-advisor",
-          "agency-supply-chain-strategist",
           "agency-zk-steward"
         ]
       },
