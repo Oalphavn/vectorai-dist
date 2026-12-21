@@ -2055,7 +2055,7 @@
         "vi": "24 skill SEO của Claude SEO: kiểm tra cả website, phân tích từng trang, SEO kỹ thuật và Core Web Vitals, schema, sitemap, nội dung E-E-A-T, SEO địa phương, thương mại điện tử, backlink, SEO cho AI (GEO). Cần Python 3.11 trở lên.",
         "en": "24 Claude SEO skills: full site audits, single-page analysis, technical SEO and Core Web Vitals, schema, sitemaps, E-E-A-T content, local SEO, ecommerce, backlinks and AI search (GEO). Needs Python 3.11 or newer."
       },
-      "version": "1.0.2",
+      "version": "1.0.201",
       "author": {
         "name": "AgriciDaniel",
         "url": "https://github.com/AgriciDaniel/claude-seo"
@@ -2105,9 +2105,9 @@
         "synced": "2026-11-06"
       },
       "download": {
-        "url": "dist/vectorai-claude-seo-1.0.2.zip",
-        "sha256": "5038ef43e8ec7ea69cd214867e66932424d92cbca4c9f5ccf9a91b93615e9141",
-        "size": 683586
+        "url": "dist/vectorai-claude-seo-1.0.201.zip",
+        "sha256": "b3872f68fa6c665a3325ce01b276db8e2326eb24a73c02818a63806c34fd234b",
+        "size": 683650
       }
     },
     {
@@ -2202,7 +2202,7 @@
         "vi": "12 skill của ECC cho người dựng hệ thống AI agent: kiến trúc hệ điều hành đa agent, vòng lặp tự chạy có cổng kiểm, soát lỗi thiết kế vòng lặp, tự gỡ lỗi agent, thiết kế bộ tool, bảo mật agent, giảm chi phí LLM, prompt caching, eval, kiểm chéo hai người duyệt.",
         "en": "12 ECC skills for people building AI agent systems: multi-agent OS architecture, gated autonomous loops, loop design review, agent self-debugging, tool design, agent security, LLM cost, prompt caching, evals, dual-reviewer verification."
       },
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": {
         "name": "Affaan Mustafa",
         "url": "https://github.com/affaan-m/ECC"
@@ -2235,9 +2235,9 @@
       "verified": true,
       "updated": "2026-10-18",
       "download": {
-        "url": "dist/vectorai-ecc-ai-agents-1.0.0.zip",
-        "sha256": "bf508c3b95392a0c4723082203871c9694e125a7af79ff0bf350e88cce0f5797",
-        "size": 49891
+        "url": "dist/vectorai-ecc-ai-agents-1.0.1.zip",
+        "sha256": "29dd96ea637cbf60c3e2e315d79d965b0ec91f4164399ff13a1bd03feab3621a",
+        "size": 49949
       }
     },
     {
@@ -2896,7 +2896,7 @@
         "vi": "10 skill sáng tạo của Hermes Agent (Nous Research): sơ đồ kiến trúc SVG, infographic, HTML artifact, video Manim, sketch p5.js, 54 design system thật, viết lời nhạc Suno, và bộ lọc bỏ giọng văn AI.",
         "en": "10 creative skills from Hermes Agent: SVG architecture diagrams, infographics, HTML artifacts, Manim videos, p5.js sketches, 54 real design systems, Suno song prompts, and an AI-slop remover."
       },
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": {
         "name": "Nous Research",
         "url": "https://github.com/NousResearch/hermes-agent"
@@ -2927,9 +2927,9 @@
       "verified": true,
       "updated": "2026-09-05",
       "download": {
-        "url": "dist/vectorai-hermes-creative-1.0.0.zip",
-        "sha256": "fb1aa54218cf805f8a79173f89a6f2254a767b6981123ccb9057a4ac07e19de8",
-        "size": 673115
+        "url": "dist/vectorai-hermes-creative-1.0.1.zip",
+        "sha256": "1b746bfa0cbb756874a5af1a9f392ee31bc20c37729ce91208ce5bac1a9eb83e",
+        "size": 673172
       }
     },
     {
@@ -3319,7 +3319,7 @@
         "vi": "Bộ skill của HeyGen để AI làm video bằng HTML: lên ý tưởng, dựng cảnh, hoạt hình, slideshow, lấy thiết kế từ Figma, rồi xuất video. Cần Node 22+ và ffmpeg. Công cụ gửi số liệu dùng ẩn danh tới PostHog, tắt bằng HYPERFRAMES_NO_TELEMETRY=1.",
         "en": "HeyGen's skills for making video in HTML: plan, build scenes, animate, slideshows, pull designs from Figma, then render. Needs Node 22+ and ffmpeg. The tool sends anonymous usage data to PostHog; turn it off with HYPERFRAMES_NO_TELEMETRY=1."
       },
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": {
         "name": "HeyGen",
         "url": "https://github.com/heygen-com/hyperframes"
@@ -3352,9 +3352,9 @@
         "synced": "2026-10-28"
       },
       "download": {
-        "url": "dist/vectorai-hyperframes-1.0.0.zip",
-        "sha256": "0b227f84ccb5b637cca1c5cb5f7dc4f60648383b39322ff63606af1b70a83d58",
-        "size": 874290
+        "url": "dist/vectorai-hyperframes-1.0.1.zip",
+        "sha256": "b9d17ebb4a733c6890065629846fd7472047ba63d1174abc2f6073e5813019b4",
+        "size": 874351
       }
     },
     {
@@ -3405,7 +3405,7 @@
         "vi": "Skill của Lemomo dựng phim ngắn hoàn toàn bằng code theo 59 phong cách (sơn dầu, màu nước, ukiyo-e, ảnh vệ tinh...): kịch bản, hình, nhạc, lồng tiếng. Cần Node 20+, ffmpeg, Python 3.11+; chạy tốt nhất với Claude.",
         "en": "Lemomo's skill for short films made entirely in code in 59 styles (oil paint, watercolor, ukiyo-e, satellite...): story, picture, score, narration. Needs Node 20+, ffmpeg, Python 3.11+; tuned for Claude."
       },
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": {
         "name": "Lemomo",
         "url": "https://github.com/lemomo-ai/lemo-opuscar"
@@ -3432,9 +3432,9 @@
         "synced": "2026-10-28"
       },
       "download": {
-        "url": "dist/vectorai-lemo-opuscar-1.0.0.zip",
-        "sha256": "d91760ba094323f039eade717e79a4f57f56eec2cb1c0c19dfe6d58bb56bd37d",
-        "size": 8172
+        "url": "dist/vectorai-lemo-opuscar-1.0.1.zip",
+        "sha256": "d3e76f68840136bac4c9cd852f3d7d3246597aea1b857178ffa8d8559dabc5df",
+        "size": 8229
       }
     },
     {
@@ -3691,7 +3691,7 @@
         "vi": "Skill lập kế hoạch kiểu Manus: việc dài được chia thành kế hoạch, ghi chú và tiến độ trong tệp markdown, nên AI không quên mục tiêu giữa chừng và làm tiếp được sau khi gián đoạn.",
         "en": "Manus-style planning: long tasks keep their plan, findings and progress in markdown files, so the AI does not lose the goal halfway and can pick up after an interruption."
       },
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": {
         "name": "Ahmad Othman Adi",
         "url": "https://github.com/OthmanAdi/planning-with-files"
@@ -3718,9 +3718,9 @@
         "synced": "2026-10-28"
       },
       "download": {
-        "url": "dist/vectorai-planning-with-files-1.0.0.zip",
-        "sha256": "bde79e3503d87cdc263eefc0213ac47ee66af13cd93067355869f21198379995",
-        "size": 163252
+        "url": "dist/vectorai-planning-with-files-1.0.1.zip",
+        "sha256": "b0ea53973c8d924fa027bd9110015fae88f6bd621b1d5592f730abc3ae18091d",
+        "size": 163312
       }
     },
     {
@@ -4032,7 +4032,7 @@
         "vi": "Bộ skill thiết kế giao diện: kho phong cách, bảng màu, cặp font và quy tắc UX để AI dựng trang web, landing page, banner, slide và hệ thống thiết kế đẹp ngay lần đầu. Cần Python 3.",
         "en": "Interface design skills: a library of styles, palettes, font pairings and UX rules so the AI builds websites, landing pages, banners, slides and design systems that look right first time. Needs Python 3."
       },
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": {
         "name": "Next Level Builder",
         "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
@@ -4065,9 +4065,9 @@
         "synced": "2026-10-28"
       },
       "download": {
-        "url": "dist/vectorai-ui-ux-pro-max-1.0.0.zip",
-        "sha256": "fab7265ef67020e671b14e5de7d05561337d89228ff9e2a14a13c71dc643115b",
-        "size": 3612201
+        "url": "dist/vectorai-ui-ux-pro-max-1.0.1.zip",
+        "sha256": "4d752f1d2507005a902e87ed009c3ed64f3e427da82818d5940a7980e07efad9",
+        "size": 3612262
       }
     },
     {
@@ -4125,7 +4125,7 @@
         "vi": "Trọn bộ agency-agents, hơn 260 agent chuyên gia theo 18 nhóm: lập trình, thiết kế, marketing, quảng cáo, bán hàng, tài chính, bảo mật, làm game, bản đồ GIS, chuyên gia ngành. Mỗi agent có tính cách, quy trình và đầu ra rõ ràng. Muốn cài lẻ từng agent thì tìm ở tab Agent.",
         "en": "The full agency-agents set, 260+ expert agents in 18 divisions: engineering, design, marketing, paid media, sales, finance, security, game development, GIS, industry specialists. Each has a personality, process and clear deliverables. To install one at a time, see the Agents tab."
       },
-      "version": "1.0.2",
+      "version": "1.0.201",
       "author": {
         "name": "msitarzewski",
         "url": "https://github.com/msitarzewski/agency-agents"
@@ -4413,9 +4413,9 @@
         "synced": "2026-11-09"
       },
       "download": {
-        "url": "dist/vectorai-agency-agents-1.0.2.zip",
-        "sha256": "82c4b1b1f00650ba8c29425726531e52203b1708648c63b2108ddcdcc428f9bd",
-        "size": 1622648
+        "url": "dist/vectorai-agency-agents-1.0.201.zip",
+        "sha256": "9dff752338b831515e1f2c22d1606b95d14d4093fdf935e0252ea45e03bbb954",
+        "size": 1622711
       }
     },
     {
@@ -6557,7 +6557,7 @@
         "vi": "ICU MessageFormat, quy tắc số nhiều CLDR, bố cục phải sang trái, định dạng ngày, số, tiền theo vùng, rút chuỗi dịch và kiểm thử bản địa hoá giả.",
         "en": "Expert i18n engineer for ICU MessageFormat, CLDR plural rules, RTL and bidirectional layouts, locale-aware date/number/currency formatting, string extraction pipelines, and pseudo-localization testing."
       },
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": {
         "name": "msitarzewski",
         "url": "https://github.com/msitarzewski/agency-agents"
@@ -6579,9 +6579,9 @@
       "verified": true,
       "updated": "2026-10-29",
       "download": {
-        "url": "dist/vectorai-agency-engineering-i18n-engineer-1.0.0.zip",
-        "sha256": "ab9825117a0ef812be9b0d27ad2a1b26df9a0784f39cfdc58bc0db854eda88f0",
-        "size": 10089
+        "url": "dist/vectorai-agency-engineering-i18n-engineer-1.0.1.zip",
+        "sha256": "27dd084c9253f8db2074628436382dce29d8086b27971c0d9909fc7fefa1e2fe",
+        "size": 10149
       }
     },
     {

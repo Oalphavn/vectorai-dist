@@ -135,7 +135,8 @@
         "`docs/NGUON.md`: `agency-government-digital-presales-consultant` is dropped (no Chinese-market content)",
         "`vectorai-pack.yaml`: 262 agents once the Chinese-market ones are dropped",
         "`vectorai-pack.yaml`: 262 agents once the Chinese-market ones are dropped",
-        "`agents/agency-engineering-i18n-engineer.md`: Chinese text translated or removed (VectorAI ships no Chinese text, owner decision 2026-12-19)"
+        "`agents/agency-engineering-i18n-engineer.md`: Chinese text translated or removed (VectorAI ships no Chinese text, owner decision 2026-12-19)",
+        "Published as version 1.0.201, VectorAI's revision of the upstream version 1.0.2, so installed copies are offered the edit."
       ],
       "group": "msitarzewski/agency-agents",
       "license": "MIT",
@@ -166,7 +167,8 @@
         "commit": "8ae6164602c95ca78828b148b9052460ee426885",
         "repo": "msitarzewski/agency-agents"
       },
-      "version": "1.0.2"
+      "upstream_version": "1.0.2",
+      "version": "1.0.201"
     },
     "vectorai.agency.academic-anthropologist": {
       "author": "msitarzewski",
@@ -1964,7 +1966,8 @@
       "author": "msitarzewski",
       "author_url": "https://github.com/msitarzewski/agency-agents",
       "edits": [
-        "`agents/agency-engineering-i18n-engineer.md`: Chinese text translated or removed (VectorAI ships no Chinese text, owner decision 2026-12-19)"
+        "`agents/agency-engineering-i18n-engineer.md`: Chinese text translated or removed (VectorAI ships no Chinese text, owner decision 2026-12-19)",
+        "Published as version 1.0.1, VectorAI's revision of the upstream version 1.0.0, so installed copies are offered the edit."
       ],
       "group": "msitarzewski/agency-agents",
       "license": "MIT",
@@ -1992,7 +1995,8 @@
       "other_licenses": [],
       "runtime": [],
       "upstream": {},
-      "version": "1.0.0"
+      "upstream_version": "1.0.0",
+      "version": "1.0.1"
     },
     "vectorai.agency.engineering-identity-access-engineer": {
       "author": "msitarzewski",
@@ -9285,7 +9289,8 @@
         "`skills/seo-hreflang/references/cultural-profiles.md`: Chinese text translated or removed (VectorAI ships no Chinese text, owner decision 2026-12-19)",
         "`skills/seo-hreflang/references/locale-formats.md`: Chinese text translated or removed (VectorAI ships no Chinese text, owner decision 2026-12-19)",
         "`skills/seo-hreflang/references/locale-formats.md`: Chinese text translated or removed (VectorAI ships no Chinese text, owner decision 2026-12-19)",
-        "`skills/seo-hreflang/references/locale-formats.md`: Chinese text translated or removed (VectorAI ships no Chinese text, owner decision 2026-12-19)"
+        "`skills/seo-hreflang/references/locale-formats.md`: Chinese text translated or removed (VectorAI ships no Chinese text, owner decision 2026-12-19)",
+        "Published as version 1.0.201, VectorAI's revision of the upstream version 1.0.2, so installed copies are offered the edit."
       ],
       "group": "AgriciDaniel/claude-seo",
       "license": "MIT",
@@ -9503,7 +9508,8 @@
         "commit": "6be93f45064ffbadced572b5d5c95f55fd263af0",
         "repo": "AgriciDaniel/claude-seo"
       },
-      "version": "1.0.2"
+      "upstream_version": "1.0.2",
+      "version": "1.0.201"
     },
     "vectorai.cloudflare-deploy": {
       "author": "VectorAI Store",
@@ -9633,7 +9639,8 @@
       "author": "Affaan Mustafa",
       "author_url": "https://github.com/affaan-m/ECC",
       "edits": [
-        "`skills/loop-design-check/SKILL.md`: Chinese text translated or removed (VectorAI ships no Chinese text, owner decision 2026-12-19)"
+        "`skills/loop-design-check/SKILL.md`: Chinese text translated or removed (VectorAI ships no Chinese text, owner decision 2026-12-19)",
+        "Published as version 1.0.1, VectorAI's revision of the upstream version 1.0.0, so installed copies are offered the edit."
       ],
       "group": "affaan-m/ECC",
       "license": "MIT",
@@ -9661,7 +9668,8 @@
       "other_licenses": [],
       "runtime": [],
       "upstream": {},
-      "version": "1.0.0"
+      "upstream_version": "1.0.0",
+      "version": "1.0.1"
     },
     "vectorai.ecc-backend-web": {
       "author": "Affaan Mustafa",
@@ -10310,7 +10318,8 @@
         "`skills/baoyu-infographic/SKILL.md`: Chinese text translated or removed (VectorAI ships no Chinese text, owner decision 2026-12-19)",
         "`skills/baoyu-infographic/SKILL.md`: Chinese text translated or removed (VectorAI ships no Chinese text, owner decision 2026-12-19)",
         "`skills/baoyu-infographic/SKILL.md`: Chinese text translated or removed (VectorAI ships no Chinese text, owner decision 2026-12-19)",
-        "`skills/baoyu-infographic/references/layouts/dense-modules.md`: Chinese text translated or removed (VectorAI ships no Chinese text, owner decision 2026-12-19)"
+        "`skills/baoyu-infographic/references/layouts/dense-modules.md`: Chinese text translated or removed (VectorAI ships no Chinese text, owner decision 2026-12-19)",
+        "Published as version 1.0.1, VectorAI's revision of the upstream version 1.0.0, so installed copies are offered the edit."
       ],
       "group": "NousResearch/hermes-agent",
       "license": "MIT",
@@ -10380,7 +10389,8 @@
       ],
       "runtime": [],
       "upstream": {},
-      "version": "1.0.0"
+      "upstream_version": "1.0.0",
+      "version": "1.0.1"
     },
     "vectorai.hermes-debug": {
       "author": "Nous Research",
@@ -10762,7 +10772,8 @@
         "removed `skills/media-use/audio/assets/sfx/whoosh-short.mp3`: Pixabay Content License: the 19 sound effects may not be redistributed on a standalone basis, so the Apache-2.0 grant of HeyGen does not cover them. skills/media-use/audio/references/sfx.md still names them; the skill falls back to the open Openverse (CC0 / CC-BY) search. Reviewed 2026-12-17.",
         "removed `skills/media-use/audio/assets/sfx/whoosh.mp3`: Pixabay Content License: the 19 sound effects may not be redistributed on a standalone basis, so the Apache-2.0 grant of HeyGen does not cover them. skills/media-use/audio/references/sfx.md still names them; the skill falls back to the open Openverse (CC0 / CC-BY) search. Reviewed 2026-12-17.",
         "`skills/media-use/audio/scripts/lib/audio-meta.test.mjs`: Chinese text translated or removed (VectorAI ships no Chinese text, owner decision 2026-12-19)",
-        "`skills/media-use/audio/scripts/wait-bgm.test.mjs`: Chinese text translated or removed (VectorAI ships no Chinese text, owner decision 2026-12-19)"
+        "`skills/media-use/audio/scripts/wait-bgm.test.mjs`: Chinese text translated or removed (VectorAI ships no Chinese text, owner decision 2026-12-19)",
+        "Published as version 1.0.1, VectorAI's revision of the upstream version 1.0.0, so installed copies are offered the edit."
       ],
       "group": "heygen-com/hyperframes",
       "license": "Apache-2.0",
@@ -10823,7 +10834,8 @@
         "commit": "7758d9b8fd507384573eb56ba84cc62fb20444c6",
         "repo": "heygen-com/hyperframes"
       },
-      "version": "1.0.0"
+      "upstream_version": "1.0.0",
+      "version": "1.0.1"
     },
     "vectorai.kakaotalk": {
       "author": "kronenz",
@@ -10910,7 +10922,8 @@
       "author": "Lemomo",
       "author_url": "https://github.com/lemomo-ai/lemo-opuscar",
       "edits": [
-        "`skills/lemo-opuscar/SKILL.md`: Chinese text translated or removed (VectorAI ships no Chinese text, owner decision 2026-12-19)"
+        "`skills/lemo-opuscar/SKILL.md`: Chinese text translated or removed (VectorAI ships no Chinese text, owner decision 2026-12-19)",
+        "Published as version 1.0.1, VectorAI's revision of the upstream version 1.0.0, so installed copies are offered the edit."
       ],
       "group": "lemomo-ai/lemo-opuscar",
       "license": "MIT",
@@ -10941,7 +10954,8 @@
         "commit": "413a6bd6d78ebd3bdd5abaec9538a26867f890df",
         "repo": "lemomo-ai/lemo-opuscar"
       },
-      "version": "1.0.0"
+      "upstream_version": "1.0.0",
+      "version": "1.0.1"
     },
     "vectorai.marketingskills": {
       "author": "Corey Haines",
@@ -11169,7 +11183,8 @@
       "author_url": "https://github.com/OthmanAdi/planning-with-files",
       "edits": [
         "`skills/planning-with-files/scripts/set-active-plan.sh`: Chinese text translated or removed (VectorAI ships no Chinese text, owner decision 2026-12-19)",
-        "`skills/planning-with-files/scripts/set-active-plan.sh`: Chinese text translated or removed (VectorAI ships no Chinese text, owner decision 2026-12-19)"
+        "`skills/planning-with-files/scripts/set-active-plan.sh`: Chinese text translated or removed (VectorAI ships no Chinese text, owner decision 2026-12-19)",
+        "Published as version 1.0.1, VectorAI's revision of the upstream version 1.0.0, so installed copies are offered the edit."
       ],
       "group": "OthmanAdi/planning-with-files",
       "license": "MIT",
@@ -11200,7 +11215,8 @@
         "commit": "dcdfb278de53fdb69b2067ea173dbb1de45345a3",
         "repo": "OthmanAdi/planning-with-files"
       },
-      "version": "1.0.0"
+      "upstream_version": "1.0.0",
+      "version": "1.0.1"
     },
     "vectorai.playwright": {
       "author": "Microsoft",
@@ -11720,7 +11736,8 @@
       "author": "Next Level Builder",
       "author_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "edits": [
-        "`skills/ui-ux-pro-max/data/styles.csv`: Chinese text translated or removed (VectorAI ships no Chinese text, owner decision 2026-12-19)"
+        "`skills/ui-ux-pro-max/data/styles.csv`: Chinese text translated or removed (VectorAI ships no Chinese text, owner decision 2026-12-19)",
+        "Published as version 1.0.1, VectorAI's revision of the upstream version 1.0.0, so installed copies are offered the edit."
       ],
       "group": "nextlevelbuilder/ui-ux-pro-max-skill",
       "license": "MIT",
@@ -12008,7 +12025,8 @@
         "commit": "28b3b8dee8c976df4fa3e94aed4e092ad43fcb03",
         "repo": "nextlevelbuilder/ui-ux-pro-max-skill"
       },
-      "version": "1.0.0"
+      "upstream_version": "1.0.0",
+      "version": "1.0.1"
     },
     "vectorai.vectorai-vu-soul": {
       "author": "VectorAI Store",

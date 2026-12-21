@@ -70,4 +70,5 @@
   - `vectorai-pack.yaml`: 262 agents once the Chinese-market ones are dropped
   - `vectorai-pack.yaml`: 262 agents once the Chinese-market ones are dropped
   - `agents/agency-engineering-i18n-engineer.md`: Chinese text translated or removed (VectorAI ships no Chinese text, owner decision 2026-12-19)
+  - Published as version 1.0.201, VectorAI's revision of the upstream version 1.0.2, so installed copies are offered the edit.
 

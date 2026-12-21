@@ -6,4 +6,5 @@
 - Changes by VectorAI: product, pack, tool, environment and file names, and addresses, were set to VectorAI's own. Also changed:
   - `skills/planning-with-files/scripts/set-active-plan.sh`: Chinese text translated or removed (VectorAI ships no Chinese text, owner decision 2026-12-19)
   - `skills/planning-with-files/scripts/set-active-plan.sh`: Chinese text translated or removed (VectorAI ships no Chinese text, owner decision 2026-12-19)
+  - Published as version 1.0.1, VectorAI's revision of the upstream version 1.0.0, so installed copies are offered the edit.
 

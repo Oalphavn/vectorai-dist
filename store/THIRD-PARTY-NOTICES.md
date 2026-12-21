@@ -189,7 +189,7 @@ OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR
 
 | Pack | Version |
 |---|---|
-| `vectorai.ecc-ai-agents` | 1.0.0 |
+| `vectorai.ecc-ai-agents` | 1.0.1 |
 | `vectorai.ecc-backend-web` | 1.0.0 |
 | `vectorai.ecc-business` | 1.1.0 |
 | `vectorai.ecc-business-agents` | 1.1.0 |
@@ -211,6 +211,7 @@ Parts of these packs under another license than the pack's:
 Changed by VectorAI beyond the rename (each listed in the pack's `docs/NGUON-VECTORAI.md`):
 
 - `vectorai.ecc-ai-agents`: `skills/loop-design-check/SKILL.md`: Chinese text translated or removed (VectorAI ships no Chinese text, owner decision 2026-12-19)
+- `vectorai.ecc-ai-agents`: Published as version 1.0.1, VectorAI's revision of the upstream version 1.0.0, so installed copies are offered the edit.
 
 <details><summary>License text <code>326146379f01</code></summary>
 
@@ -314,7 +315,7 @@ SOFTWARE.
 
 | Pack | Version |
 |---|---|
-| `vectorai.claude-seo` | 1.0.2 |
+| `vectorai.claude-seo` | 1.0.201 |
 
 Other license files inside these packs, shipped unchanged:
 
@@ -349,6 +350,7 @@ Changed by VectorAI beyond the rename (each listed in the pack's `docs/NGUON-VEC
 - `vectorai.claude-seo`: `skills/seo-hreflang/references/locale-formats.md`: Chinese text translated or removed (VectorAI ships no Chinese text, owner decision 2026-12-19)
 - `vectorai.claude-seo`: `skills/seo-hreflang/references/locale-formats.md`: Chinese text translated or removed (VectorAI ships no Chinese text, owner decision 2026-12-19)
 - `vectorai.claude-seo`: `skills/seo-hreflang/references/locale-formats.md`: Chinese text translated or removed (VectorAI ships no Chinese text, owner decision 2026-12-19)
+- `vectorai.claude-seo`: Published as version 1.0.201, VectorAI's revision of the upstream version 1.0.2, so installed copies are offered the edit.
 
 <details><summary>License text <code>a42b3b0253ce</code></summary>
 
@@ -3049,7 +3051,7 @@ SOFTWARE.
 
 | Pack | Version |
 |---|---|
-| `vectorai.hyperframes` | 1.0.0 |
+| `vectorai.hyperframes` | 1.0.1 |
 
 Notes:
 
@@ -3079,6 +3081,7 @@ Changed by VectorAI beyond the rename (each listed in the pack's `docs/NGUON-VEC
 - `vectorai.hyperframes`: removed `skills/media-use/audio/assets/sfx/whoosh.mp3`: Pixabay Content License: the 19 sound effects may not be redistributed on a standalone basis, so the Apache-2.0 grant of HeyGen does not cover them. skills/media-use/audio/references/sfx.md still names them; the skill falls back to the open Openverse (CC0 / CC-BY) search. Reviewed 2026-12-17.
 - `vectorai.hyperframes`: `skills/media-use/audio/scripts/lib/audio-meta.test.mjs`: Chinese text translated or removed (VectorAI ships no Chinese text, owner decision 2026-12-19)
 - `vectorai.hyperframes`: `skills/media-use/audio/scripts/wait-bgm.test.mjs`: Chinese text translated or removed (VectorAI ships no Chinese text, owner decision 2026-12-19)
+- `vectorai.hyperframes`: Published as version 1.0.1, VectorAI's revision of the upstream version 1.0.0, so installed copies are offered the edit.
 
 Fonts under the SIL Open Font License 1.1, each with its `*OFL*.txt` file in the zip:
 
@@ -3371,11 +3374,12 @@ SOFTWARE.
 
 | Pack | Version |
 |---|---|
-| `vectorai.lemo-opuscar` | 1.0.0 |
+| `vectorai.lemo-opuscar` | 1.0.1 |
 
 Changed by VectorAI beyond the rename (each listed in the pack's `docs/NGUON-VECTORAI.md`):
 
 - `vectorai.lemo-opuscar`: `skills/lemo-opuscar/SKILL.md`: Chinese text translated or removed (VectorAI ships no Chinese text, owner decision 2026-12-19)
+- `vectorai.lemo-opuscar`: Published as version 1.0.1, VectorAI's revision of the upstream version 1.0.0, so installed copies are offered the edit.
 
 <details><summary>License text <code>14c9ff6f14bf</code></summary>
 
@@ -3718,7 +3722,7 @@ SOFTWARE.
 
 | Pack | Version |
 |---|---|
-| `vectorai.agency-agents` | 1.0.2 |
+| `vectorai.agency-agents` | 1.0.201 |
 | `vectorai.agency.academic-anthropologist` | 1.0.0 |
 | `vectorai.agency.academic-geographer` | 1.0.0 |
 | `vectorai.agency.academic-historian` | 1.0.0 |
@@ -3775,7 +3779,7 @@ SOFTWARE.
 | `vectorai.agency.engineering-finops-engineer` | 1.0.0 |
 | `vectorai.agency.engineering-frontend-developer` | 1.0.1 |
 | `vectorai.agency.engineering-git-workflow-master` | 1.0.0 |
-| `vectorai.agency.engineering-i18n-engineer` | 1.0.0 |
+| `vectorai.agency.engineering-i18n-engineer` | 1.0.1 |
 | `vectorai.agency.engineering-identity-access-engineer` | 1.0.0 |
 | `vectorai.agency.engineering-incident-response-commander` | 1.0.0 |
 | `vectorai.agency.engineering-iot-fleet-engineer` | 1.0.0 |
@@ -4050,7 +4054,9 @@ Changed by VectorAI beyond the rename (each listed in the pack's `docs/NGUON-VEC
 - `vectorai.agency-agents`: `vectorai-pack.yaml`: 262 agents once the Chinese-market ones are dropped
 - `vectorai.agency-agents`: `vectorai-pack.yaml`: 262 agents once the Chinese-market ones are dropped
 - `vectorai.agency-agents`: `agents/agency-engineering-i18n-engineer.md`: Chinese text translated or removed (VectorAI ships no Chinese text, owner decision 2026-12-19)
+- `vectorai.agency-agents`: Published as version 1.0.201, VectorAI's revision of the upstream version 1.0.2, so installed copies are offered the edit.
 - `vectorai.agency.engineering-i18n-engineer`: `agents/agency-engineering-i18n-engineer.md`: Chinese text translated or removed (VectorAI ships no Chinese text, owner decision 2026-12-19)
+- `vectorai.agency.engineering-i18n-engineer`: Published as version 1.0.1, VectorAI's revision of the upstream version 1.0.0, so installed copies are offered the edit.
 
 <details><summary>License text <code>9a45258434d5</code></summary>
 
@@ -4088,7 +4094,7 @@ SOFTWARE.
 
 | Pack | Version |
 |---|---|
-| `vectorai.ui-ux-pro-max` | 1.0.0 |
+| `vectorai.ui-ux-pro-max` | 1.0.1 |
 
 Other license files inside these packs, shipped unchanged:
 
@@ -4101,6 +4107,7 @@ Parts of these packs under another license than the pack's:
 Changed by VectorAI beyond the rename (each listed in the pack's `docs/NGUON-VECTORAI.md`):
 
 - `vectorai.ui-ux-pro-max`: `skills/ui-ux-pro-max/data/styles.csv`: Chinese text translated or removed (VectorAI ships no Chinese text, owner decision 2026-12-19)
+- `vectorai.ui-ux-pro-max`: Published as version 1.0.1, VectorAI's revision of the upstream version 1.0.0, so installed copies are offered the edit.
 
 Fonts under the SIL Open Font License 1.1, each with its `*OFL*.txt` file in the zip:
 
@@ -4380,7 +4387,7 @@ SOFTWARE.
 |---|---|
 | `vectorai.hermes-ai-agents` | 1.0.0 |
 | `vectorai.hermes-apple` | 1.0.0 |
-| `vectorai.hermes-creative` | 1.0.0 |
+| `vectorai.hermes-creative` | 1.0.1 |
 | `vectorai.hermes-debug` | 1.0.0 |
 | `vectorai.hermes-dev` | 1.0.0 |
 | `vectorai.hermes-inbox-web` | 1.0.0 |
@@ -4412,6 +4419,7 @@ Changed by VectorAI beyond the rename (each listed in the pack's `docs/NGUON-VEC
 - `vectorai.hermes-creative`: `skills/baoyu-infographic/SKILL.md`: Chinese text translated or removed (VectorAI ships no Chinese text, owner decision 2026-12-19)
 - `vectorai.hermes-creative`: `skills/baoyu-infographic/SKILL.md`: Chinese text translated or removed (VectorAI ships no Chinese text, owner decision 2026-12-19)
 - `vectorai.hermes-creative`: `skills/baoyu-infographic/references/layouts/dense-modules.md`: Chinese text translated or removed (VectorAI ships no Chinese text, owner decision 2026-12-19)
+- `vectorai.hermes-creative`: Published as version 1.0.1, VectorAI's revision of the upstream version 1.0.0, so installed copies are offered the edit.
 
 <details><summary>License text <code>821556e63367</code></summary>
 
@@ -4603,12 +4611,13 @@ SOFTWARE.
 
 | Pack | Version |
 |---|---|
-| `vectorai.planning-with-files` | 1.0.0 |
+| `vectorai.planning-with-files` | 1.0.1 |
 
 Changed by VectorAI beyond the rename (each listed in the pack's `docs/NGUON-VECTORAI.md`):
 
 - `vectorai.planning-with-files`: `skills/planning-with-files/scripts/set-active-plan.sh`: Chinese text translated or removed (VectorAI ships no Chinese text, owner decision 2026-12-19)
 - `vectorai.planning-with-files`: `skills/planning-with-files/scripts/set-active-plan.sh`: Chinese text translated or removed (VectorAI ships no Chinese text, owner decision 2026-12-19)
+- `vectorai.planning-with-files`: Published as version 1.0.1, VectorAI's revision of the upstream version 1.0.0, so installed copies are offered the edit.
 
 <details><summary>License text <code>4f2e5ecfaa4e</code></summary>
 

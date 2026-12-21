@@ -12,4 +12,5 @@
   - `skills/baoyu-infographic/SKILL.md`: Chinese text translated or removed (VectorAI ships no Chinese text, owner decision 2026-12-19)
   - `skills/baoyu-infographic/SKILL.md`: Chinese text translated or removed (VectorAI ships no Chinese text, owner decision 2026-12-19)
   - `skills/baoyu-infographic/references/layouts/dense-modules.md`: Chinese text translated or removed (VectorAI ships no Chinese text, owner decision 2026-12-19)
+  - Published as version 1.0.1, VectorAI's revision of the upstream version 1.0.0, so installed copies are offered the edit.
 
