@@ -3,5 +3,72 @@
 - License: MIT. `LICENSE` at the root is the license of this pack.
 - Original author: msitarzewski (https://github.com/msitarzewski/agency-agents). Repository: https://github.com/msitarzewski/agency-agents.
 - License and notice files in this pack are unchanged: `LICENSE`, `docs/LICENSE-goc.txt`.
-- Changes by VectorAI: product, pack, tool, environment and file names, and addresses, were set to VectorAI's own. Nothing else was edited.
+- Changes by VectorAI: product, pack, tool, environment and file names, and addresses, were set to VectorAI's own. Also changed:
+  - removed `agents/agency-engineering-china-network-engineer.md`: VectorAI ships no Chinese-market content and no Chinese text (owner decision, 2026-12-19): this agent's whole subject is the Chinese market (networks inside China: MLPS, ICP filing, the Great Firewall).
+  - removed `agents/agency-engineering-gaussdb-expert.md`: VectorAI ships no Chinese-market content and no Chinese text (owner decision, 2026-12-19): this agent's whole subject is the Chinese market (Huawei's GaussDB, a database built for the Chinese domestic IT program).
+  - removed `agents/agency-engineering-wechat-mini-program-developer.md`: VectorAI ships no Chinese-market content and no Chinese text (owner decision, 2026-12-19): this agent's whole subject is the Chinese market (WeChat Mini Programs).
+  - removed `agents/agency-marketing-baidu-seo-specialist.md`: VectorAI ships no Chinese-market content and no Chinese text (owner decision, 2026-12-19): this agent's whole subject is the Chinese market (Baidu search).
+  - removed `agents/agency-marketing-bilibili-content-strategist.md`: VectorAI ships no Chinese-market content and no Chinese text (owner decision, 2026-12-19): this agent's whole subject is the Chinese market (the Bilibili video platform).
+  - removed `agents/agency-marketing-china-ecommerce-operator.md`: VectorAI ships no Chinese-market content and no Chinese text (owner decision, 2026-12-19): this agent's whole subject is the Chinese market (Taobao, Tmall, Pinduoduo, JD).
+  - removed `agents/agency-marketing-china-market-localization-strategist.md`: VectorAI ships no Chinese-market content and no Chinese text (owner decision, 2026-12-19): this agent's whole subject is the Chinese market (localizing for the Chinese market).
+  - removed `agents/agency-marketing-kuaishou-strategist.md`: VectorAI ships no Chinese-market content and no Chinese text (owner decision, 2026-12-19): this agent's whole subject is the Chinese market (the Kuaishou video platform).
+  - removed `agents/agency-marketing-wechat-official-account.md`: VectorAI ships no Chinese-market content and no Chinese text (owner decision, 2026-12-19): this agent's whole subject is the Chinese market (WeChat Official Accounts).
+  - removed `agents/agency-marketing-xiaohongshu-specialist.md`: VectorAI ships no Chinese-market content and no Chinese text (owner decision, 2026-12-19): this agent's whole subject is the Chinese market (Xiaohongshu (RED)).
+  - removed `agents/agency-marketing-zhihu-strategist.md`: VectorAI ships no Chinese-market content and no Chinese text (owner decision, 2026-12-19): this agent's whole subject is the Chinese market (Zhihu).
+  - removed `agents/agency-marketing-multi-platform-publisher.md`: VectorAI ships no Chinese-market content and no Chinese text (owner decision, 2026-12-19): this agent's whole subject is the Chinese market (publishing to Chinese blog platforms: Zhihu, Xiaohongshu, CSDN, Bilibili, WeChat, Juejin).
+  - removed `agents/agency-supply-chain-strategist.md`: VectorAI ships no Chinese-market content and no Chinese text (owner decision, 2026-12-19): this agent's whole subject is the Chinese market (sourcing in China's manufacturing ecosystem, Chinese B2B platforms and trade fairs).
+  - removed `agents/agency-recruitment-specialist.md`: VectorAI ships no Chinese-market content and no Chinese text (owner decision, 2026-12-19): this agent's whole subject is the Chinese market (hiring through Chinese job platforms under Chinese labor law).
+  - removed `agents/agency-marketing-douyin-strategist.md`: VectorAI ships no Chinese-market content and no Chinese text (owner decision, 2026-12-19): this agent's whole subject is the Chinese market (Douyin, the Chinese TikTok).
+  - removed `agents/agency-marketing-weibo-strategist.md`: VectorAI ships no Chinese-market content and no Chinese text (owner decision, 2026-12-19): this agent's whole subject is the Chinese market (Sina Weibo).
+  - removed `agents/agency-marketing-private-domain-operator.md`: VectorAI ships no Chinese-market content and no Chinese text (owner decision, 2026-12-19): this agent's whole subject is the Chinese market (WeChat Work (WeCom) private-domain communities).
+  - removed `agents/agency-marketing-livestream-commerce-coach.md`: VectorAI ships no Chinese-market content and no Chinese text (owner decision, 2026-12-19): this agent's whole subject is the Chinese market (livestream selling on Douyin, Kuaishou, Taobao Live and WeChat Channels).
+  - removed `agents/agency-marketing-podcast-strategist.md`: VectorAI ships no Chinese-market content and no Chinese text (owner decision, 2026-12-19): this agent's whole subject is the Chinese market (the Chinese podcast market: Xiaoyuzhou, Ximalaya).
+  - removed `agents/agency-healthcare-marketing-compliance.md`: VectorAI ships no Chinese-market content and no Chinese text (owner decision, 2026-12-19): this agent's whole subject is the Chinese market (Chinese healthcare advertising law).
+  - removed `agents/agency-government-digital-presales-consultant.md`: VectorAI ships no Chinese-market content and no Chinese text (owner decision, 2026-12-19): this agent's whole subject is the Chinese market (selling to Chinese government digital programs (MLPS, Xinchuang)).
+  - `vectorai-pack.yaml`: `agency-engineering-china-network-engineer` is dropped (no Chinese-market content)
+  - `docs/NGUON.md`: `agency-engineering-china-network-engineer` is dropped (no Chinese-market content)
+  - `vectorai-pack.yaml`: `agency-engineering-gaussdb-expert` is dropped (no Chinese-market content)
+  - `docs/NGUON.md`: `agency-engineering-gaussdb-expert` is dropped (no Chinese-market content)
+  - `vectorai-pack.yaml`: `agency-engineering-wechat-mini-program-developer` is dropped (no Chinese-market content)
+  - `docs/NGUON.md`: `agency-engineering-wechat-mini-program-developer` is dropped (no Chinese-market content)
+  - `vectorai-pack.yaml`: `agency-marketing-baidu-seo-specialist` is dropped (no Chinese-market content)
+  - `docs/NGUON.md`: `agency-marketing-baidu-seo-specialist` is dropped (no Chinese-market content)
+  - `vectorai-pack.yaml`: `agency-marketing-bilibili-content-strategist` is dropped (no Chinese-market content)
+  - `docs/NGUON.md`: `agency-marketing-bilibili-content-strategist` is dropped (no Chinese-market content)
+  - `vectorai-pack.yaml`: `agency-marketing-china-ecommerce-operator` is dropped (no Chinese-market content)
+  - `docs/NGUON.md`: `agency-marketing-china-ecommerce-operator` is dropped (no Chinese-market content)
+  - `vectorai-pack.yaml`: `agency-marketing-china-market-localization-strategist` is dropped (no Chinese-market content)
+  - `docs/NGUON.md`: `agency-marketing-china-market-localization-strategist` is dropped (no Chinese-market content)
+  - `vectorai-pack.yaml`: `agency-marketing-kuaishou-strategist` is dropped (no Chinese-market content)
+  - `docs/NGUON.md`: `agency-marketing-kuaishou-strategist` is dropped (no Chinese-market content)
+  - `vectorai-pack.yaml`: `agency-marketing-wechat-official-account` is dropped (no Chinese-market content)
+  - `docs/NGUON.md`: `agency-marketing-wechat-official-account` is dropped (no Chinese-market content)
+  - `vectorai-pack.yaml`: `agency-marketing-xiaohongshu-specialist` is dropped (no Chinese-market content)
+  - `docs/NGUON.md`: `agency-marketing-xiaohongshu-specialist` is dropped (no Chinese-market content)
+  - `vectorai-pack.yaml`: `agency-marketing-zhihu-strategist` is dropped (no Chinese-market content)
+  - `docs/NGUON.md`: `agency-marketing-zhihu-strategist` is dropped (no Chinese-market content)
+  - `vectorai-pack.yaml`: `agency-marketing-multi-platform-publisher` is dropped (no Chinese-market content)
+  - `docs/NGUON.md`: `agency-marketing-multi-platform-publisher` is dropped (no Chinese-market content)
+  - `vectorai-pack.yaml`: `agency-supply-chain-strategist` is dropped (no Chinese-market content)
+  - `docs/NGUON.md`: `agency-supply-chain-strategist` is dropped (no Chinese-market content)
+  - `vectorai-pack.yaml`: `agency-recruitment-specialist` is dropped (no Chinese-market content)
+  - `docs/NGUON.md`: `agency-recruitment-specialist` is dropped (no Chinese-market content)
+  - `vectorai-pack.yaml`: `agency-marketing-douyin-strategist` is dropped (no Chinese-market content)
+  - `docs/NGUON.md`: `agency-marketing-douyin-strategist` is dropped (no Chinese-market content)
+  - `vectorai-pack.yaml`: `agency-marketing-weibo-strategist` is dropped (no Chinese-market content)
+  - `docs/NGUON.md`: `agency-marketing-weibo-strategist` is dropped (no Chinese-market content)
+  - `vectorai-pack.yaml`: `agency-marketing-private-domain-operator` is dropped (no Chinese-market content)
+  - `docs/NGUON.md`: `agency-marketing-private-domain-operator` is dropped (no Chinese-market content)
+  - `vectorai-pack.yaml`: `agency-marketing-livestream-commerce-coach` is dropped (no Chinese-market content)
+  - `docs/NGUON.md`: `agency-marketing-livestream-commerce-coach` is dropped (no Chinese-market content)
+  - `vectorai-pack.yaml`: `agency-marketing-podcast-strategist` is dropped (no Chinese-market content)
+  - `docs/NGUON.md`: `agency-marketing-podcast-strategist` is dropped (no Chinese-market content)
+  - `vectorai-pack.yaml`: `agency-healthcare-marketing-compliance` is dropped (no Chinese-market content)
+  - `docs/NGUON.md`: `agency-healthcare-marketing-compliance` is dropped (no Chinese-market content)
+  - `vectorai-pack.yaml`: `agency-government-digital-presales-consultant` is dropped (no Chinese-market content)
+  - `docs/NGUON.md`: `agency-government-digital-presales-consultant` is dropped (no Chinese-market content)
+  - `vectorai-pack.yaml`: 262 agents once the Chinese-market ones are dropped
+  - `vectorai-pack.yaml`: 262 agents once the Chinese-market ones are dropped
+  - `agents/agency-engineering-i18n-engineer.md`: Chinese text translated or removed (VectorAI ships no Chinese text, owner decision 2026-12-19)
+  - Published as version 1.0.201, VectorAI's revision of the upstream version 1.0.2, so installed copies are offered the edit.
 

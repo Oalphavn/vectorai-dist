@@ -8,7 +8,7 @@ The machine-readable form of this page is `notices.json`.
 Logos and product names in the packs (`assets/`, connector cards) are trademarks of their owners, used only to
 name the service a pack connects to. No pack license covers them.
 
-Packs: 376. Sections below are grouped by where the content comes from; each distinct license text
+Packs: 355. Sections below are grouped by where the content comes from; each distinct license text
 appears once at the end of its section.
 
 ## VectorAI Store
@@ -189,7 +189,7 @@ OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR
 
 | Pack | Version |
 |---|---|
-| `vectorai.ecc-ai-agents` | 1.0.0 |
+| `vectorai.ecc-ai-agents` | 1.0.1 |
 | `vectorai.ecc-backend-web` | 1.0.0 |
 | `vectorai.ecc-business` | 1.1.0 |
 | `vectorai.ecc-business-agents` | 1.1.0 |
@@ -207,6 +207,11 @@ Parts of these packs under another license than the pack's:
 
 - `vectorai.ecc-backend-web`: `skills/postgres-patterns/SKILL.md` is under MIT, Copyright (c) 2026 Supabase, from https://github.com/supabase/agent-skills. The skill says it is based on Supabase Agent Skills; the MIT text is in skills/postgres-patterns/LICENSE-supabase-agent-skills.
 - `vectorai.ecc-engineering-team`: `agents/ecc-database-reviewer.md` is under MIT, Copyright (c) 2026 Supabase, from https://github.com/supabase/agent-skills. The agent says its patterns are adapted from Supabase Agent Skills; the MIT text is in docs/LICENSE-supabase-agent-skills.txt.
+
+Changed by VectorAI beyond the rename (each listed in the pack's `docs/NGUON-VECTORAI.md`):
+
+- `vectorai.ecc-ai-agents`: `skills/loop-design-check/SKILL.md`: Chinese text translated or removed (VectorAI ships no Chinese text, owner decision 2026-12-19)
+- `vectorai.ecc-ai-agents`: Published as version 1.0.1, VectorAI's revision of the upstream version 1.0.0, so installed copies are offered the edit.
 
 <details><summary>License text <code>326146379f01</code></summary>
 
@@ -310,7 +315,7 @@ SOFTWARE.
 
 | Pack | Version |
 |---|---|
-| `vectorai.claude-seo` | 1.0.2 |
+| `vectorai.claude-seo` | 1.0.201 |
 
 Other license files inside these packs, shipped unchanged:
 
@@ -338,6 +343,14 @@ Other license files inside these packs, shipped unchanged:
 Parts of these packs under another license than the pack's:
 
 - `vectorai.claude-seo`: `skills/seo-flow/**` is under CC-BY-4.0, © Daniel Agrici, from https://github.com/AgriciDaniel/flow (license: https://creativecommons.org/licenses/by/4.0/). The FLOW framework and prompts; each file keeps its attribution header unchanged, and the CC BY 4.0 legal code is in skills/seo-flow/LICENSE-CC-BY-4.0.txt. The rest of the pack is MIT.
+
+Changed by VectorAI beyond the rename (each listed in the pack's `docs/NGUON-VECTORAI.md`):
+
+- `vectorai.claude-seo`: `skills/seo-hreflang/references/cultural-profiles.md`: Chinese text translated or removed (VectorAI ships no Chinese text, owner decision 2026-12-19)
+- `vectorai.claude-seo`: `skills/seo-hreflang/references/locale-formats.md`: Chinese text translated or removed (VectorAI ships no Chinese text, owner decision 2026-12-19)
+- `vectorai.claude-seo`: `skills/seo-hreflang/references/locale-formats.md`: Chinese text translated or removed (VectorAI ships no Chinese text, owner decision 2026-12-19)
+- `vectorai.claude-seo`: `skills/seo-hreflang/references/locale-formats.md`: Chinese text translated or removed (VectorAI ships no Chinese text, owner decision 2026-12-19)
+- `vectorai.claude-seo`: Published as version 1.0.201, VectorAI's revision of the upstream version 1.0.2, so installed copies are offered the edit.
 
 <details><summary>License text <code>a42b3b0253ce</code></summary>
 
@@ -3038,7 +3051,7 @@ SOFTWARE.
 
 | Pack | Version |
 |---|---|
-| `vectorai.hyperframes` | 1.0.0 |
+| `vectorai.hyperframes` | 1.0.1 |
 
 Notes:
 
@@ -3066,6 +3079,9 @@ Changed by VectorAI beyond the rename (each listed in the pack's `docs/NGUON-VEC
 - `vectorai.hyperframes`: removed `skills/media-use/audio/assets/sfx/whoosh-cinematic.mp3`: Pixabay Content License: the 19 sound effects may not be redistributed on a standalone basis, so the Apache-2.0 grant of HeyGen does not cover them. skills/media-use/audio/references/sfx.md still names them; the skill falls back to the open Openverse (CC0 / CC-BY) search. Reviewed 2026-12-17.
 - `vectorai.hyperframes`: removed `skills/media-use/audio/assets/sfx/whoosh-short.mp3`: Pixabay Content License: the 19 sound effects may not be redistributed on a standalone basis, so the Apache-2.0 grant of HeyGen does not cover them. skills/media-use/audio/references/sfx.md still names them; the skill falls back to the open Openverse (CC0 / CC-BY) search. Reviewed 2026-12-17.
 - `vectorai.hyperframes`: removed `skills/media-use/audio/assets/sfx/whoosh.mp3`: Pixabay Content License: the 19 sound effects may not be redistributed on a standalone basis, so the Apache-2.0 grant of HeyGen does not cover them. skills/media-use/audio/references/sfx.md still names them; the skill falls back to the open Openverse (CC0 / CC-BY) search. Reviewed 2026-12-17.
+- `vectorai.hyperframes`: `skills/media-use/audio/scripts/lib/audio-meta.test.mjs`: Chinese text translated or removed (VectorAI ships no Chinese text, owner decision 2026-12-19)
+- `vectorai.hyperframes`: `skills/media-use/audio/scripts/wait-bgm.test.mjs`: Chinese text translated or removed (VectorAI ships no Chinese text, owner decision 2026-12-19)
+- `vectorai.hyperframes`: Published as version 1.0.1, VectorAI's revision of the upstream version 1.0.0, so installed copies are offered the edit.
 
 Fonts under the SIL Open Font License 1.1, each with its `*OFL*.txt` file in the zip:
 
@@ -3358,7 +3374,12 @@ SOFTWARE.
 
 | Pack | Version |
 |---|---|
-| `vectorai.lemo-opuscar` | 1.0.0 |
+| `vectorai.lemo-opuscar` | 1.0.1 |
+
+Changed by VectorAI beyond the rename (each listed in the pack's `docs/NGUON-VECTORAI.md`):
+
+- `vectorai.lemo-opuscar`: `skills/lemo-opuscar/SKILL.md`: Chinese text translated or removed (VectorAI ships no Chinese text, owner decision 2026-12-19)
+- `vectorai.lemo-opuscar`: Published as version 1.0.1, VectorAI's revision of the upstream version 1.0.0, so installed copies are offered the edit.
 
 <details><summary>License text <code>14c9ff6f14bf</code></summary>
 
@@ -3701,7 +3722,7 @@ SOFTWARE.
 
 | Pack | Version |
 |---|---|
-| `vectorai.agency-agents` | 1.0.2 |
+| `vectorai.agency-agents` | 1.0.201 |
 | `vectorai.agency.academic-anthropologist` | 1.0.0 |
 | `vectorai.agency.academic-geographer` | 1.0.0 |
 | `vectorai.agency.academic-historian` | 1.0.0 |
@@ -3738,7 +3759,6 @@ SOFTWARE.
 | `vectorai.agency.engineering-ats-validator-architect` | 1.0.0 |
 | `vectorai.agency.engineering-autonomous-optimization-architect` | 1.0.0 |
 | `vectorai.agency.engineering-backend-architect` | 1.0.1 |
-| `vectorai.agency.engineering-china-network-engineer` | 1.0.0 |
 | `vectorai.agency.engineering-cms-developer` | 1.0.0 |
 | `vectorai.agency.engineering-code-reviewer` | 1.0.0 |
 | `vectorai.agency.engineering-codebase-onboarding-engineer` | 1.0.0 |
@@ -3758,9 +3778,8 @@ SOFTWARE.
 | `vectorai.agency.engineering-filament-optimization-specialist` | 1.0.0 |
 | `vectorai.agency.engineering-finops-engineer` | 1.0.0 |
 | `vectorai.agency.engineering-frontend-developer` | 1.0.1 |
-| `vectorai.agency.engineering-gaussdb-expert` | 1.0.0 |
 | `vectorai.agency.engineering-git-workflow-master` | 1.0.0 |
-| `vectorai.agency.engineering-i18n-engineer` | 1.0.0 |
+| `vectorai.agency.engineering-i18n-engineer` | 1.0.1 |
 | `vectorai.agency.engineering-identity-access-engineer` | 1.0.0 |
 | `vectorai.agency.engineering-incident-response-commander` | 1.0.0 |
 | `vectorai.agency.engineering-iot-fleet-engineer` | 1.0.0 |
@@ -3795,7 +3814,6 @@ SOFTWARE.
 | `vectorai.agency.engineering-video-streaming-engineer` | 1.0.0 |
 | `vectorai.agency.engineering-voice-ai-integration-engineer` | 1.0.0 |
 | `vectorai.agency.engineering-webassembly-engineer` | 1.0.0 |
-| `vectorai.agency.engineering-wechat-mini-program-developer` | 1.0.0 |
 | `vectorai.agency.engineering-wordpress-performance` | 1.0.0 |
 | `vectorai.agency.engineering-wordpress-shopping-cart` | 1.0.0 |
 | `vectorai.agency.esg-sustainability-officer` | 1.0.0 |
@@ -3822,13 +3840,11 @@ SOFTWARE.
 | `vectorai.agency.godot-gameplay-scripter` | 1.0.0 |
 | `vectorai.agency.godot-multiplayer-engineer` | 1.0.0 |
 | `vectorai.agency.godot-shader-developer` | 1.0.0 |
-| `vectorai.agency.government-digital-presales-consultant` | 1.0.0 |
 | `vectorai.agency.grant-writer` | 1.0.0 |
 | `vectorai.agency.healthcare-aging-parent-care-companion` | 1.0.0 |
 | `vectorai.agency.healthcare-clinical-evidence-agent` | 1.0.0 |
 | `vectorai.agency.healthcare-customer-service` | 1.0.0 |
 | `vectorai.agency.healthcare-innovation-strategist` | 1.0.0 |
-| `vectorai.agency.healthcare-marketing-compliance` | 1.0.0 |
 | `vectorai.agency.healthcare-sovereign-health-systems-agent` | 1.0.0 |
 | `vectorai.agency.hospitality-guest-services` | 1.0.0 |
 | `vectorai.agency.hr-onboarding` | 1.0.0 |
@@ -3846,27 +3862,17 @@ SOFTWARE.
 | `vectorai.agency.marketing-agentic-search-optimizer` | 1.0.0 |
 | `vectorai.agency.marketing-ai-citation-strategist` | 1.0.0 |
 | `vectorai.agency.marketing-app-store-optimizer` | 1.0.0 |
-| `vectorai.agency.marketing-baidu-seo-specialist` | 1.0.0 |
-| `vectorai.agency.marketing-bilibili-content-strategist` | 1.0.0 |
 | `vectorai.agency.marketing-book-co-author` | 1.0.0 |
 | `vectorai.agency.marketing-carousel-growth-engine` | 1.0.0 |
-| `vectorai.agency.marketing-china-ecommerce-operator` | 1.0.0 |
-| `vectorai.agency.marketing-china-market-localization-strategist` | 1.0.0 |
 | `vectorai.agency.marketing-content-creator` | 1.0.0 |
 | `vectorai.agency.marketing-cross-border-ecommerce` | 1.0.0 |
 | `vectorai.agency.marketing-developer-community-builder` | 1.0.0 |
-| `vectorai.agency.marketing-douyin-strategist` | 1.0.0 |
 | `vectorai.agency.marketing-email-strategist` | 1.0.0 |
 | `vectorai.agency.marketing-global-podcast-strategist` | 1.0.0 |
 | `vectorai.agency.marketing-growth-hacker` | 1.0.0 |
 | `vectorai.agency.marketing-instagram-curator` | 1.0.0 |
-| `vectorai.agency.marketing-kuaishou-strategist` | 1.0.0 |
 | `vectorai.agency.marketing-linkedin-content-creator` | 1.0.0 |
-| `vectorai.agency.marketing-livestream-commerce-coach` | 1.0.0 |
-| `vectorai.agency.marketing-multi-platform-publisher` | 1.0.0 |
-| `vectorai.agency.marketing-podcast-strategist` | 1.0.0 |
 | `vectorai.agency.marketing-pr-communications-manager` | 1.0.0 |
-| `vectorai.agency.marketing-private-domain-operator` | 1.0.0 |
 | `vectorai.agency.marketing-reddit-community-builder` | 1.0.0 |
 | `vectorai.agency.marketing-seo-specialist` | 1.0.0 |
 | `vectorai.agency.marketing-short-video-editing-coach` | 1.0.0 |
@@ -3874,11 +3880,7 @@ SOFTWARE.
 | `vectorai.agency.marketing-tiktok-strategist` | 1.0.0 |
 | `vectorai.agency.marketing-twitter-engager` | 1.0.0 |
 | `vectorai.agency.marketing-video-optimization-specialist` | 1.0.0 |
-| `vectorai.agency.marketing-wechat-official-account` | 1.0.0 |
-| `vectorai.agency.marketing-weibo-strategist` | 1.0.0 |
 | `vectorai.agency.marketing-x-twitter-intelligence-analyst` | 1.0.0 |
-| `vectorai.agency.marketing-xiaohongshu-specialist` | 1.0.0 |
-| `vectorai.agency.marketing-zhihu-strategist` | 1.0.0 |
 | `vectorai.agency.medical-billing-coding-specialist` | 1.0.0 |
 | `vectorai.agency.narrative-designer` | 1.0.0 |
 | `vectorai.agency.operations-manager` | 1.0.0 |
@@ -3905,7 +3907,6 @@ SOFTWARE.
 | `vectorai.agency.project-management-studio-producer` | 1.0.0 |
 | `vectorai.agency.project-manager-senior` | 1.0.0 |
 | `vectorai.agency.real-estate-buyer-seller` | 1.0.0 |
-| `vectorai.agency.recruitment-specialist` | 1.0.0 |
 | `vectorai.agency.report-distribution-agent` | 1.0.0 |
 | `vectorai.agency.research-synthesist` | 1.0.0 |
 | `vectorai.agency.resume-tailor` | 1.0.0 |
@@ -3954,7 +3955,6 @@ SOFTWARE.
 | `vectorai.agency.specialized-strategy-duel-agent` | 1.0.0 |
 | `vectorai.agency.specialized-workflow-architect` | 1.0.0 |
 | `vectorai.agency.study-abroad-advisor` | 1.0.0 |
-| `vectorai.agency.supply-chain-strategist` | 1.0.0 |
 | `vectorai.agency.support-analytics-reporter` | 1.0.0 |
 | `vectorai.agency.support-executive-summary-generator` | 1.0.0 |
 | `vectorai.agency.support-finance-tracker` | 1.0.1 |
@@ -3985,6 +3985,78 @@ SOFTWARE.
 | `vectorai.agency.xr-immersive-developer` | 1.0.0 |
 | `vectorai.agency.xr-interface-architect` | 1.0.0 |
 | `vectorai.agency.zk-steward` | 1.0.0 |
+
+Changed by VectorAI beyond the rename (each listed in the pack's `docs/NGUON-VECTORAI.md`):
+
+- `vectorai.agency-agents`: removed `agents/agency-engineering-china-network-engineer.md`: VectorAI ships no Chinese-market content and no Chinese text (owner decision, 2026-12-19): this agent's whole subject is the Chinese market (networks inside China: MLPS, ICP filing, the Great Firewall).
+- `vectorai.agency-agents`: removed `agents/agency-engineering-gaussdb-expert.md`: VectorAI ships no Chinese-market content and no Chinese text (owner decision, 2026-12-19): this agent's whole subject is the Chinese market (Huawei's GaussDB, a database built for the Chinese domestic IT program).
+- `vectorai.agency-agents`: removed `agents/agency-engineering-wechat-mini-program-developer.md`: VectorAI ships no Chinese-market content and no Chinese text (owner decision, 2026-12-19): this agent's whole subject is the Chinese market (WeChat Mini Programs).
+- `vectorai.agency-agents`: removed `agents/agency-marketing-baidu-seo-specialist.md`: VectorAI ships no Chinese-market content and no Chinese text (owner decision, 2026-12-19): this agent's whole subject is the Chinese market (Baidu search).
+- `vectorai.agency-agents`: removed `agents/agency-marketing-bilibili-content-strategist.md`: VectorAI ships no Chinese-market content and no Chinese text (owner decision, 2026-12-19): this agent's whole subject is the Chinese market (the Bilibili video platform).
+- `vectorai.agency-agents`: removed `agents/agency-marketing-china-ecommerce-operator.md`: VectorAI ships no Chinese-market content and no Chinese text (owner decision, 2026-12-19): this agent's whole subject is the Chinese market (Taobao, Tmall, Pinduoduo, JD).
+- `vectorai.agency-agents`: removed `agents/agency-marketing-china-market-localization-strategist.md`: VectorAI ships no Chinese-market content and no Chinese text (owner decision, 2026-12-19): this agent's whole subject is the Chinese market (localizing for the Chinese market).
+- `vectorai.agency-agents`: removed `agents/agency-marketing-kuaishou-strategist.md`: VectorAI ships no Chinese-market content and no Chinese text (owner decision, 2026-12-19): this agent's whole subject is the Chinese market (the Kuaishou video platform).
+- `vectorai.agency-agents`: removed `agents/agency-marketing-wechat-official-account.md`: VectorAI ships no Chinese-market content and no Chinese text (owner decision, 2026-12-19): this agent's whole subject is the Chinese market (WeChat Official Accounts).
+- `vectorai.agency-agents`: removed `agents/agency-marketing-xiaohongshu-specialist.md`: VectorAI ships no Chinese-market content and no Chinese text (owner decision, 2026-12-19): this agent's whole subject is the Chinese market (Xiaohongshu (RED)).
+- `vectorai.agency-agents`: removed `agents/agency-marketing-zhihu-strategist.md`: VectorAI ships no Chinese-market content and no Chinese text (owner decision, 2026-12-19): this agent's whole subject is the Chinese market (Zhihu).
+- `vectorai.agency-agents`: removed `agents/agency-marketing-multi-platform-publisher.md`: VectorAI ships no Chinese-market content and no Chinese text (owner decision, 2026-12-19): this agent's whole subject is the Chinese market (publishing to Chinese blog platforms: Zhihu, Xiaohongshu, CSDN, Bilibili, WeChat, Juejin).
+- `vectorai.agency-agents`: removed `agents/agency-supply-chain-strategist.md`: VectorAI ships no Chinese-market content and no Chinese text (owner decision, 2026-12-19): this agent's whole subject is the Chinese market (sourcing in China's manufacturing ecosystem, Chinese B2B platforms and trade fairs).
+- `vectorai.agency-agents`: removed `agents/agency-recruitment-specialist.md`: VectorAI ships no Chinese-market content and no Chinese text (owner decision, 2026-12-19): this agent's whole subject is the Chinese market (hiring through Chinese job platforms under Chinese labor law).
+- `vectorai.agency-agents`: removed `agents/agency-marketing-douyin-strategist.md`: VectorAI ships no Chinese-market content and no Chinese text (owner decision, 2026-12-19): this agent's whole subject is the Chinese market (Douyin, the Chinese TikTok).
+- `vectorai.agency-agents`: removed `agents/agency-marketing-weibo-strategist.md`: VectorAI ships no Chinese-market content and no Chinese text (owner decision, 2026-12-19): this agent's whole subject is the Chinese market (Sina Weibo).
+- `vectorai.agency-agents`: removed `agents/agency-marketing-private-domain-operator.md`: VectorAI ships no Chinese-market content and no Chinese text (owner decision, 2026-12-19): this agent's whole subject is the Chinese market (WeChat Work (WeCom) private-domain communities).
+- `vectorai.agency-agents`: removed `agents/agency-marketing-livestream-commerce-coach.md`: VectorAI ships no Chinese-market content and no Chinese text (owner decision, 2026-12-19): this agent's whole subject is the Chinese market (livestream selling on Douyin, Kuaishou, Taobao Live and WeChat Channels).
+- `vectorai.agency-agents`: removed `agents/agency-marketing-podcast-strategist.md`: VectorAI ships no Chinese-market content and no Chinese text (owner decision, 2026-12-19): this agent's whole subject is the Chinese market (the Chinese podcast market: Xiaoyuzhou, Ximalaya).
+- `vectorai.agency-agents`: removed `agents/agency-healthcare-marketing-compliance.md`: VectorAI ships no Chinese-market content and no Chinese text (owner decision, 2026-12-19): this agent's whole subject is the Chinese market (Chinese healthcare advertising law).
+- `vectorai.agency-agents`: removed `agents/agency-government-digital-presales-consultant.md`: VectorAI ships no Chinese-market content and no Chinese text (owner decision, 2026-12-19): this agent's whole subject is the Chinese market (selling to Chinese government digital programs (MLPS, Xinchuang)).
+- `vectorai.agency-agents`: `vectorai-pack.yaml`: `agency-engineering-china-network-engineer` is dropped (no Chinese-market content)
+- `vectorai.agency-agents`: `docs/NGUON.md`: `agency-engineering-china-network-engineer` is dropped (no Chinese-market content)
+- `vectorai.agency-agents`: `vectorai-pack.yaml`: `agency-engineering-gaussdb-expert` is dropped (no Chinese-market content)
+- `vectorai.agency-agents`: `docs/NGUON.md`: `agency-engineering-gaussdb-expert` is dropped (no Chinese-market content)
+- `vectorai.agency-agents`: `vectorai-pack.yaml`: `agency-engineering-wechat-mini-program-developer` is dropped (no Chinese-market content)
+- `vectorai.agency-agents`: `docs/NGUON.md`: `agency-engineering-wechat-mini-program-developer` is dropped (no Chinese-market content)
+- `vectorai.agency-agents`: `vectorai-pack.yaml`: `agency-marketing-baidu-seo-specialist` is dropped (no Chinese-market content)
+- `vectorai.agency-agents`: `docs/NGUON.md`: `agency-marketing-baidu-seo-specialist` is dropped (no Chinese-market content)
+- `vectorai.agency-agents`: `vectorai-pack.yaml`: `agency-marketing-bilibili-content-strategist` is dropped (no Chinese-market content)
+- `vectorai.agency-agents`: `docs/NGUON.md`: `agency-marketing-bilibili-content-strategist` is dropped (no Chinese-market content)
+- `vectorai.agency-agents`: `vectorai-pack.yaml`: `agency-marketing-china-ecommerce-operator` is dropped (no Chinese-market content)
+- `vectorai.agency-agents`: `docs/NGUON.md`: `agency-marketing-china-ecommerce-operator` is dropped (no Chinese-market content)
+- `vectorai.agency-agents`: `vectorai-pack.yaml`: `agency-marketing-china-market-localization-strategist` is dropped (no Chinese-market content)
+- `vectorai.agency-agents`: `docs/NGUON.md`: `agency-marketing-china-market-localization-strategist` is dropped (no Chinese-market content)
+- `vectorai.agency-agents`: `vectorai-pack.yaml`: `agency-marketing-kuaishou-strategist` is dropped (no Chinese-market content)
+- `vectorai.agency-agents`: `docs/NGUON.md`: `agency-marketing-kuaishou-strategist` is dropped (no Chinese-market content)
+- `vectorai.agency-agents`: `vectorai-pack.yaml`: `agency-marketing-wechat-official-account` is dropped (no Chinese-market content)
+- `vectorai.agency-agents`: `docs/NGUON.md`: `agency-marketing-wechat-official-account` is dropped (no Chinese-market content)
+- `vectorai.agency-agents`: `vectorai-pack.yaml`: `agency-marketing-xiaohongshu-specialist` is dropped (no Chinese-market content)
+- `vectorai.agency-agents`: `docs/NGUON.md`: `agency-marketing-xiaohongshu-specialist` is dropped (no Chinese-market content)
+- `vectorai.agency-agents`: `vectorai-pack.yaml`: `agency-marketing-zhihu-strategist` is dropped (no Chinese-market content)
+- `vectorai.agency-agents`: `docs/NGUON.md`: `agency-marketing-zhihu-strategist` is dropped (no Chinese-market content)
+- `vectorai.agency-agents`: `vectorai-pack.yaml`: `agency-marketing-multi-platform-publisher` is dropped (no Chinese-market content)
+- `vectorai.agency-agents`: `docs/NGUON.md`: `agency-marketing-multi-platform-publisher` is dropped (no Chinese-market content)
+- `vectorai.agency-agents`: `vectorai-pack.yaml`: `agency-supply-chain-strategist` is dropped (no Chinese-market content)
+- `vectorai.agency-agents`: `docs/NGUON.md`: `agency-supply-chain-strategist` is dropped (no Chinese-market content)
+- `vectorai.agency-agents`: `vectorai-pack.yaml`: `agency-recruitment-specialist` is dropped (no Chinese-market content)
+- `vectorai.agency-agents`: `docs/NGUON.md`: `agency-recruitment-specialist` is dropped (no Chinese-market content)
+- `vectorai.agency-agents`: `vectorai-pack.yaml`: `agency-marketing-douyin-strategist` is dropped (no Chinese-market content)
+- `vectorai.agency-agents`: `docs/NGUON.md`: `agency-marketing-douyin-strategist` is dropped (no Chinese-market content)
+- `vectorai.agency-agents`: `vectorai-pack.yaml`: `agency-marketing-weibo-strategist` is dropped (no Chinese-market content)
+- `vectorai.agency-agents`: `docs/NGUON.md`: `agency-marketing-weibo-strategist` is dropped (no Chinese-market content)
+- `vectorai.agency-agents`: `vectorai-pack.yaml`: `agency-marketing-private-domain-operator` is dropped (no Chinese-market content)
+- `vectorai.agency-agents`: `docs/NGUON.md`: `agency-marketing-private-domain-operator` is dropped (no Chinese-market content)
+- `vectorai.agency-agents`: `vectorai-pack.yaml`: `agency-marketing-livestream-commerce-coach` is dropped (no Chinese-market content)
+- `vectorai.agency-agents`: `docs/NGUON.md`: `agency-marketing-livestream-commerce-coach` is dropped (no Chinese-market content)
+- `vectorai.agency-agents`: `vectorai-pack.yaml`: `agency-marketing-podcast-strategist` is dropped (no Chinese-market content)
+- `vectorai.agency-agents`: `docs/NGUON.md`: `agency-marketing-podcast-strategist` is dropped (no Chinese-market content)
+- `vectorai.agency-agents`: `vectorai-pack.yaml`: `agency-healthcare-marketing-compliance` is dropped (no Chinese-market content)
+- `vectorai.agency-agents`: `docs/NGUON.md`: `agency-healthcare-marketing-compliance` is dropped (no Chinese-market content)
+- `vectorai.agency-agents`: `vectorai-pack.yaml`: `agency-government-digital-presales-consultant` is dropped (no Chinese-market content)
+- `vectorai.agency-agents`: `docs/NGUON.md`: `agency-government-digital-presales-consultant` is dropped (no Chinese-market content)
+- `vectorai.agency-agents`: `vectorai-pack.yaml`: 262 agents once the Chinese-market ones are dropped
+- `vectorai.agency-agents`: `vectorai-pack.yaml`: 262 agents once the Chinese-market ones are dropped
+- `vectorai.agency-agents`: `agents/agency-engineering-i18n-engineer.md`: Chinese text translated or removed (VectorAI ships no Chinese text, owner decision 2026-12-19)
+- `vectorai.agency-agents`: Published as version 1.0.201, VectorAI's revision of the upstream version 1.0.2, so installed copies are offered the edit.
+- `vectorai.agency.engineering-i18n-engineer`: `agents/agency-engineering-i18n-engineer.md`: Chinese text translated or removed (VectorAI ships no Chinese text, owner decision 2026-12-19)
+- `vectorai.agency.engineering-i18n-engineer`: Published as version 1.0.1, VectorAI's revision of the upstream version 1.0.0, so installed copies are offered the edit.
 
 <details><summary>License text <code>9a45258434d5</code></summary>
 
@@ -4022,7 +4094,7 @@ SOFTWARE.
 
 | Pack | Version |
 |---|---|
-| `vectorai.ui-ux-pro-max` | 1.0.0 |
+| `vectorai.ui-ux-pro-max` | 1.0.1 |
 
 Other license files inside these packs, shipped unchanged:
 
@@ -4031,6 +4103,11 @@ Other license files inside these packs, shipped unchanged:
 Parts of these packs under another license than the pack's:
 
 - `vectorai.ui-ux-pro-max`: `skills/ui-styling/**` is under Apache-2.0, from https://github.com/anthropics/skills (canvas-design). The folder ships the Apache-2.0 text as skills/ui-styling/LICENSE.txt although the skill's frontmatter says MIT; its canvas fonts and canvas design system come from Anthropic's Apache-2.0 canvas-design skill.
+
+Changed by VectorAI beyond the rename (each listed in the pack's `docs/NGUON-VECTORAI.md`):
+
+- `vectorai.ui-ux-pro-max`: `skills/ui-ux-pro-max/data/styles.csv`: Chinese text translated or removed (VectorAI ships no Chinese text, owner decision 2026-12-19)
+- `vectorai.ui-ux-pro-max`: Published as version 1.0.1, VectorAI's revision of the upstream version 1.0.0, so installed copies are offered the edit.
 
 Fonts under the SIL Open Font License 1.1, each with its `*OFL*.txt` file in the zip:
 
@@ -4310,7 +4387,7 @@ SOFTWARE.
 |---|---|
 | `vectorai.hermes-ai-agents` | 1.0.0 |
 | `vectorai.hermes-apple` | 1.0.0 |
-| `vectorai.hermes-creative` | 1.0.0 |
+| `vectorai.hermes-creative` | 1.0.1 |
 | `vectorai.hermes-debug` | 1.0.0 |
 | `vectorai.hermes-dev` | 1.0.0 |
 | `vectorai.hermes-inbox-web` | 1.0.0 |
@@ -4333,6 +4410,16 @@ Parts of these packs under another license than the pack's:
 
 - `vectorai.hermes-creative`: `skills/baoyu-infographic/**` is under MIT, Copyright (c) 2026 Jim Liu, from https://github.com/JimLiu/baoyu-skills (v1.56.1). Nous Research ported this skill and copied its 45 reference files verbatim (PORT_NOTES.md); the MIT text is in skills/baoyu-infographic/LICENSE-baoyu-skills.
 - `vectorai.hermes-creative`: `skills/popular-web-designs/templates/**` is under MIT, Copyright (c) 2026 VoltAgent, from https://github.com/VoltAgent/awesome-design-md. The design files are sourced from awesome-design-md (SKILL.md author line); the MIT text is in skills/popular-web-designs/LICENSE-awesome-design-md.
+
+Changed by VectorAI beyond the rename (each listed in the pack's `docs/NGUON-VECTORAI.md`):
+
+- `vectorai.hermes-creative`: `skills/baoyu-infographic/SKILL.md`: Chinese text translated or removed (VectorAI ships no Chinese text, owner decision 2026-12-19)
+- `vectorai.hermes-creative`: `skills/baoyu-infographic/SKILL.md`: Chinese text translated or removed (VectorAI ships no Chinese text, owner decision 2026-12-19)
+- `vectorai.hermes-creative`: `skills/baoyu-infographic/SKILL.md`: Chinese text translated or removed (VectorAI ships no Chinese text, owner decision 2026-12-19)
+- `vectorai.hermes-creative`: `skills/baoyu-infographic/SKILL.md`: Chinese text translated or removed (VectorAI ships no Chinese text, owner decision 2026-12-19)
+- `vectorai.hermes-creative`: `skills/baoyu-infographic/SKILL.md`: Chinese text translated or removed (VectorAI ships no Chinese text, owner decision 2026-12-19)
+- `vectorai.hermes-creative`: `skills/baoyu-infographic/references/layouts/dense-modules.md`: Chinese text translated or removed (VectorAI ships no Chinese text, owner decision 2026-12-19)
+- `vectorai.hermes-creative`: Published as version 1.0.1, VectorAI's revision of the upstream version 1.0.0, so installed copies are offered the edit.
 
 <details><summary>License text <code>821556e63367</code></summary>
 
@@ -4524,7 +4611,13 @@ SOFTWARE.
 
 | Pack | Version |
 |---|---|
-| `vectorai.planning-with-files` | 1.0.0 |
+| `vectorai.planning-with-files` | 1.0.1 |
+
+Changed by VectorAI beyond the rename (each listed in the pack's `docs/NGUON-VECTORAI.md`):
+
+- `vectorai.planning-with-files`: `skills/planning-with-files/scripts/set-active-plan.sh`: Chinese text translated or removed (VectorAI ships no Chinese text, owner decision 2026-12-19)
+- `vectorai.planning-with-files`: `skills/planning-with-files/scripts/set-active-plan.sh`: Chinese text translated or removed (VectorAI ships no Chinese text, owner decision 2026-12-19)
+- `vectorai.planning-with-files`: Published as version 1.0.1, VectorAI's revision of the upstream version 1.0.0, so installed copies are offered the edit.
 
 <details><summary>License text <code>4f2e5ecfaa4e</code></summary>
 

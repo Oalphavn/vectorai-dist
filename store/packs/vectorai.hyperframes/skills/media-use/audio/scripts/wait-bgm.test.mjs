@@ -32,7 +32,7 @@ test("reads a log once without a separate pathname check", () => {
 });
 
 test("preserves UTF-16 character tail boundaries and zero-length tails", () => {
-  const txt = "🎵日本語".repeat(2000);
+  const txt = "🎵Hát".repeat(2000);
   const read = load(() => txt);
   assert.equal(read("log"), txt.slice(-6000));
   assert.equal(read("log", 0), "");

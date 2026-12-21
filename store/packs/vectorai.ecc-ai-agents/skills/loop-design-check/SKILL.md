@@ -148,4 +148,4 @@ The naive loop and the reviewed loop differ by four lines of constraint — and 
 
 *Mô tả gốc:*
 
-> Design a goal-oriented agent loop or review one for failure modes: spinning, Goodhart-gaming the verifier, or running a wrong answer to completion. Covers machine-decidable goals, loop types, plan/build/judge skeletons, and runaway prevention; mechanism wiring lives in autonomous-loops. Use when designing, writing, or checking an agent loop. 中文触发：写 loop、设计 loop、做一个 loop、检查 loop 对不对、loop 体检、loop 会不会跑飞、可判定目标、五个崩法、plan build judge。
+> Design a goal-oriented agent loop or review one for failure modes: spinning, Goodhart-gaming the verifier, or running a wrong answer to completion. Covers machine-decidable goals, loop types, plan/build/judge skeletons, and runaway prevention; mechanism wiring lives in autonomous-loops. Use when designing, writing, or checking an agent loop. Từ khoá tiếng Việt: viết loop, thiết kế loop, làm một loop, kiểm tra loop có đúng không, loop kiểm tra sức khoẻ, loop có chạy mất kiểm soát không, mục tiêu máy quyết định được, năm kiểu hỏng, plan build judge.

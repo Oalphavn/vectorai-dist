@@ -35,10 +35,10 @@ Original concept: Chris Muller (Pro Hub Challenge)
 | de-DE | DD.MM.YYYY | 14.04.2026 |
 | fr-FR | DD/MM/YYYY | 14/04/2026 |
 | es-ES | DD/MM/YYYY | 14/04/2026 |
-| ja-JP | YYYY/MM/DD or YYYY年MM月DD日 | 2026/04/14 |
+| ja-JP | YYYY/MM/DD, or the long form with the kanji for year, month and day after each number | 2026/04/14 |
 | pt-BR | DD/MM/YYYY | 14/04/2026 |
 | ko-KR | YYYY.MM.DD | 2026.04.14 |
-| zh-CN | YYYY年MM月DD日 | 2026年04月14日 |
+| zh-CN | YYYY, MM and DD, each followed by the Chinese character for year, month or day | 2026/04/14, written with those characters |
 
 ## Currency Formats
 
@@ -63,7 +63,7 @@ Original concept: Chris Muller (Pro Hub Challenge)
 | UK | Street, City, Postcode | 10 Downing St, London, SW1A 2AA |
 | DE/AT | Street Nr, PLZ City | Hauptstr. 1, 10115 Berlin |
 | FR | Street, Code Postal City | 1 Rue de Rivoli, 75001 Paris |
-| JP | Postal City District Street | 〒100-0001 東京都千代田区千代田1-1 |
+| JP | Postal City District Street | 〒100-0001 Tokyo-to Chiyoda-ku Chiyoda 1-1 |
 
 ## Phone Formats
 

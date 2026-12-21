@@ -63,7 +63,7 @@ Original concept: Chris Muller (Pro Hub Challenge)
 | Trust Signals | Company longevity, ISO certifications, endorsements from recognized institutions. |
 | Legal | APPI (Act on Protection of Personal Information). Tokutei Shotorihiki law. |
 | Number Format | 1,000 (comma for thousands, no decimal in most contexts) |
-| Date Format | YYYY/MM/DD or YYYY年MM月DD日 |
+| Date Format | YYYY/MM/DD, or the long form with the kanji for year, month and day after each number |
 | Currency | JPY (no decimals) |
 | Color Symbolism | White = purity, Red = vitality/celebration, Black = formality |
 | Brand Substitution | Amazon → Rakuten, Google Shopping → Yahoo! Shopping Japan |
